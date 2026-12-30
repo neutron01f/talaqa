@@ -34,6 +34,8 @@ private const val GOOD = "#10B981"
 private const val BAD = "#EF4444"
 private const val SPEAK_REQ = 7
 private const val PICK_REQ = 8
+/** الاختبارات تطفئه حتى لا تسأل الإنترنت. */
+internal var autoUpdate = System.getProperty("shots.dir") == null
 
 class MainActivity : Activity() {
     private lateinit var topics: List<Topic>
@@ -111,6 +113,7 @@ class MainActivity : Activity() {
         home()
         Thread { dict.size; pages.size }.start()
         if (savedInstanceState == null) { receive(intent); openReport(intent) }
+        if (autoUpdate) lookForUpdate()
     }
 
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); receive(intent); openReport(intent) }
@@ -139,7 +142,7 @@ class MainActivity : Activity() {
         }.start()
     }
 
-    override fun onDestroy() { player.onState = null; player.onLost = null; leave?.invoke(); window.decorView.removeCallbacks(clock); ListenService.host = null; if (ListenService.on) ListenService.stop(this); player.release(); prefs.unregisterOnSharedPreferenceChangeListener(prefsListener); thumbs.shutdown(); super.onDestroy() }
+    override fun onDestroy() { Updates.onChange = null; player.onState = null; player.onLost = null; leave?.invoke(); window.decorView.removeCallbacks(clock); ListenService.host = null; if (ListenService.on) ListenService.stop(this); player.release(); prefs.unregisterOnSharedPreferenceChangeListener(prefsListener); thumbs.shutdown(); super.onDestroy() }
     /** قراءة القصة أو المحادثة مستمرة والتطبيق ليس في المقدمة (الشاشة مطفية). */
     private var inBack = false
     override fun onPause() {
@@ -156,6 +159,7 @@ class MainActivity : Activity() {
         super.onResume()
         inBack = false; ListenService.host = null; if (ListenService.on) ListenService.stop(this)
         window.decorView.removeCallbacks(clock); window.decorView.postDelayed(clock, 15_000)
+        Updates.onChange?.invoke() // قد يكون راجعًا من صفحة السماح بالتثبيت
     }
 
     /** ما يعرضه إشعار التشغيل وما تفعله أزراره وأزرار السماعة. */
@@ -302,7 +306,7 @@ class MainActivity : Activity() {
         }
         addView(tile(res, color, back, look != null))
         addView(LinearLayout(this@MainActivity).apply {
-            orientation = LinearLayout.VERTICAL; setPadding(dp(14), 0, 0, 0)
+            orientation = LinearLayout.VERTICAL; setPadding(dp(14), 0, dp(14), 0)
             addView(titled(title, 17f, TEXT))
             addView(text(note, 13f, DIM).apply { textDirection = View.TEXT_DIRECTION_RTL })
         }, LinearLayout.LayoutParams(0, -2, 1f))
@@ -799,6 +803,7 @@ class MainActivity : Activity() {
         hero.addView(text("اليوم: $finishedSteps من ${steps.size} خطوات • أخضر جيد، أصفر متوسط، أحمر ضعيف", 11f, "#C9D3E6").apply { gravity = Gravity.CENTER }, lp(8))
         if (current < steps.size) hero.addView(button("ابدأ الآن", "#FFFFFF", PRIMARY) { steps[current].go() }, lp(18))
         col.addView(hero, LinearLayout.LayoutParams(-1, -2).apply { setMargins(-dp(16), -dp(8), -dp(16), 0) })
+        Updates.fresh(this)?.let { r -> col.addView(row("New version ${r.number}|نسخة جديدة ${r.number}", "أكو تحديث للتطبيق، اضغط حتى تحدّث", look = Triple(R.drawable.ic_update, "#FFFFFF", "#0F766E")) { updateApp(::home) }, lp(16)) }
         heading("Today's steps|خطوات اليوم")
         steps.forEachIndexed { i, step ->
             val open = Plan.open(i, state)
@@ -2074,6 +2079,9 @@ class MainActivity : Activity() {
         col.addView(row(" Upload photos and notes|ارفع لي صورًا وملاحظات", "صور دروس المعهد أو التعديلات التي تريدها") { inbox() }, lp(12))
         col.addView(row("Daily log|السجل اليومي", "شنو أنجزت كل يوم وأداؤك") { dailyLog() }, lp(10))
         col.addView(row("Weekly report|تقرير الأسبوع", "أيامك وكلماتك ونطقك، ووين تحسنت", look = Triple(R.drawable.ic_report, "#14305C", "#E4E9F2")) { weekly() }, lp(10))
+        val fresh = Updates.fresh(this)
+        col.addView(row("Update the app|تحديث التطبيق", if (fresh == null) "نسختك ${Updates.mine(this).removeSuffix(".0")}" else "أكو نسخة جديدة: ${fresh.number}", look = if (fresh == null) Triple(R.drawable.ic_update, "#14305C", "#E4E9F2") else Triple(R.drawable.ic_update, "#FFFFFF", "#0F766E")) { updateApp() }, lp(10))
+        col.addView(row("Share the app|مشاركة التطبيق", "باركود أو رابط للتنزيل", look = Triple(R.drawable.ic_share, "#14305C", "#E4E9F2")) { shareApp() }, lp(10))
         fun stepper(title: String, key: String, def: Int, range: IntRange, show: (Int) -> String, changed: () -> Unit = {}) {
             val value = text(show(prefs.getInt(key, def)), 18f, PRIMARY, true).apply { gravity = Gravity.CENTER }
             fun move(d: Int) { val v = (prefs.getInt(key, def) + d).coerceIn(range.first, range.last); prefs.edit().putInt(key, v).apply(); value.text = show(v); changed() }
@@ -2128,6 +2136,80 @@ class MainActivity : Activity() {
             prefs.edit().putInt("sound", 0).apply(); Toast.makeText(this, "عادت مرحلة الأصوات، ودروسك السابقة محفوظة", Toast.LENGTH_LONG).show(); home()
         }, lp(16))
         col.addView(button("تصفير كل شيء والبدء من الصفر", "#FEE2E2", BAD) { askReset() }, lp(24))
+    }
+
+    // ---------- التحديث والمشاركة ----------
+    /** يسأل GitHub بهدوء؛ فإن وجد نسخة جديدة ظهرت بطاقتها في الرئيسية والإعدادات. */
+    private fun lookForUpdate() {
+        val before = Updates.fresh(this)?.tag
+        if (before == null) Updates.clean(this)
+        Updates.check(this, true) {
+            if (isDestroyed || Updates.fresh(this)?.tag == before) return@check
+            dirty.fill(true); if (shellShown && section in listOf(0, 3)) tabFn(section)
+        }
+    }
+
+    private fun updateApp(backTo: () -> Unit = ::settings) {
+        screen("App update|تحديث التطبيق", backTo)
+        val box = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        col.addView(box, lp(0))
+        val bar = android.widget.ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply { max = 1000; layoutDirection = View.LAYOUT_DIRECTION_RTL; progressTintList = ColorStateList.valueOf(Color.parseColor(PRIMARY)) }
+        val say = text("", 15f, TEXT).apply { gravity = Gravity.CENTER }
+        var drawn = ""
+        fun paint() {
+            if (!box.isAttachedToWindow && drawn.isNotEmpty()) return // خرج إلى شاشة أخرى
+            val r = Updates.fresh(this); val file = r?.let { Updates.ready(this, it) }; val now = Updates.now
+            if (now == Updates.Now.DOWNLOADING) {
+                val all = Updates.total.coerceAtLeast(1); bar.isIndeterminate = false; bar.progress = (Updates.got * 1000 / all).toInt()
+                say.text = "نزل ${Updates.got / 1_000_000} من ${all / 1_000_000} ميغا"
+            } else if (now != Updates.Now.IDLE) { bar.isIndeterminate = true; say.text = if (now == Updates.Now.CHECKING) "أسأل GitHub..." else "أفحص الملف وأجهّز التثبيت..." }
+            keepAwake(now == Updates.Now.DOWNLOADING || now == Updates.Now.PREPARING)
+            val state = "$now ${r?.tag} ${file != null} ${Updates.mayInstall(this)} ${Updates.error}"
+            if (state == drawn) return
+            drawn = state; box.removeAllViews()
+            listOf(bar, say).forEach { (it.parent as? android.view.ViewGroup)?.removeView(it) }
+            val mine = Updates.mine(this).removeSuffix(".0")
+            box.addView(card(text(if (r == null) "نسختك $mine" else "النسخة ${r.number} جاهزة", 21f, TEXT, true).apply { gravity = Gravity.CENTER },
+                text(if (r != null) "نسختك الحالية $mine" else if (Updates.known(this) == null) "بعدني ما سألت عن الجديد" else "عندك آخر نسخة", 15f, DIM).apply { gravity = Gravity.CENTER; setPadding(0, dp(4), 0, 0) }), lp(16))
+            if (r != null && r.notes.isNotEmpty()) box.addView(card(text("الجديد بيها", 16f, TEXT, true), text(r.notes, 15f, TEXT).apply { textDirection = View.TEXT_DIRECTION_FIRST_STRONG_RTL; setPadding(0, dp(6), 0, 0) }), lp(10))
+            Updates.error?.let { box.addView(text(it, 15f, BAD, true).apply { gravity = Gravity.CENTER }, lp(14)) }
+            if (now != Updates.Now.IDLE) {
+                box.addView(card(say, bar), lp(12))
+                if (now == Updates.Now.DOWNLOADING) box.addView(button("إيقاف", "#E4E9F2", TEXT) { Updates.pause() }, lp(12))
+            } else if (r == null) box.addView(button("شوف إذا أكو نسخة جديدة") { Updates.check(this, false) { dirty.fill(true) } }, lp(14))
+            else {
+                val part = Updates.partial(this, r)
+                if (file != null && !Updates.mayInstall(this)) {
+                    box.addView(text("النسخة نزلت. أندرويد يريد سماحك مرة وحدة: افتح الصفحة، فعّل «السماح من هذا المصدر»، وارجع لهنا.", 15f, TEXT).apply { gravity = Gravity.CENTER }, lp(14))
+                    box.addView(button("افتح صفحة السماح") {
+                        try { startActivity(Updates.permission(this)) } catch (_: ActivityNotFoundException) { Toast.makeText(this, "افتح إعدادات التلفون ثم التطبيقات ثم طلاقة", Toast.LENGTH_LONG).show() }
+                    }, lp(12))
+                } else box.addView(button(if (file != null) "ثبّت التحديث" else if (part > 0) "كمّل التنزيل (باقي ${(r.size - part).coerceAtLeast(0) / 1_000_000} ميغا)" else "نزّل التحديث (${r.mb} ميغا)") { Updates.download(this, r) }, lp(14))
+            }
+            box.addView(text(if (r == null) "التطبيق يسأل وحده من تفتحه، وإذا صدرت نسخة جديدة يخبرك بالصفحة الأولى." else "الأفضل على واي فاي. إذا انقطع الاتصال يكمل من مكانه، وتقدمك ودروسك تبقى مثل ما هي.", 13f, DIM).apply { gravity = Gravity.CENTER }, lp(14))
+        }
+        Updates.onChange = ::paint
+        paint()
+    }
+
+    private fun shareApp(ask: Boolean = true) {
+        screen("Share the app|مشاركة التطبيق", ::settings)
+        val url = Updates.link(this); val here = col
+        // الرابط لآخر نسخة منشورة: نتأكد منه، ونرسم الشاشة من جديد إن تغيّر
+        if (ask && autoUpdate) Updates.check(this, true, force = true) { if (!isDestroyed && col === here && Updates.link(this) != url) shareApp(false) }
+        val code = ImageView(this).apply { adjustViewBounds = true; contentDescription = "باركود تنزيل طلاقة"; setImageBitmap(Qr.bitmap(url, Color.parseColor(PRIMARY)) ?: Qr.bitmap(Updates.PAGE, Color.parseColor(PRIMARY))) }
+        val card1 = card(text("الباركود", 17f, TEXT, true), text("خلّي صاحبك يوجّه كاميرا تلفونه عليه، ويفتح له رابط التنزيل.", 14f, DIM)).apply {
+            gravity = Gravity.CENTER_HORIZONTAL; addView(code, LinearLayout.LayoutParams(dp(250), dp(250)).apply { topMargin = dp(6) })
+        }
+        col.addView(card1, lp(16))
+        val copy = button("انسخ الرابط", "#E4E9F2", TEXT) { b ->
+            getSystemService(android.content.ClipboardManager::class.java).setPrimaryClip(android.content.ClipData.newPlainText("طلاقة", url)); b.text = "انتسخ ✓"
+        }
+        val send = button("أرسل الرابط") {
+            startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "تطبيق «طلاقة» لتعلّم الإنكليزية، للأندرويد:\n$url"), null))
+        }
+        col.addView(card(text("الرابط", 17f, TEXT, true), text(url, 14f, DIM).apply { textDirection = View.TEXT_DIRECTION_LTR; gravity = Gravity.LEFT; setTextIsSelectable(true); setPadding(0, dp(6), 0, dp(10)) }, columns(listOf(send, copy))), lp(12))
+        col.addView(text("للأندرويد فقط. إذا التلفون سأل عن السماح بالتثبيت من هذا المصدر، يوافق.", 13f, DIM).apply { gravity = Gravity.CENTER }, lp(12))
     }
 
     /** يمسح الإنجازات والقراءات والإعدادات بعد إدخال الرمز؛ صورك المرفوعة تبقى. */

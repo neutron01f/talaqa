@@ -154,6 +154,49 @@ class ScreensTest {
         assertTrue("" + got.filter { it.startsWith("server") }, got.none { it.startsWith("server") })
     }
 
+    /** GitHub وهمي يعلن نسخة 93: بطاقة في الرئيسية، ثم تنزيل، ثم السماح، ثم التثبيت؛ والباركود من الرابط نفسه. */
+    @Test fun updatingAndSharing() {
+        val file = ByteArray(400_000) { (it % 251).toByte() }; val gate = java.util.concurrent.Semaphore(0)
+        val sha = java.security.MessageDigest.getInstance("SHA-256").digest(file).joinToString("") { "%02x".format(it) }
+        val url = "https://github.com/neutron01f/talaqa/releases/download/v93/English-93.0.apk"
+        var json = """{"tag_name":"v93","body":"زر التحديث صار داخل التطبيق\nأصوات جديدة","assets":[{"name":"English-93.0.apk","state":"uploaded","size":264000000,"digest":"sha256:$sha","browser_download_url":"$url"}]}"""
+        app.getSharedPreferences("upd", 0).edit().clear().commit(); Updates.clean(app, null); Updates.verify = { _, _ -> null }
+        try {
+            a = Robolectric.buildActivity(MainActivity::class.java).setup().get(); idle()
+            assertTrue("لا بطاقة قبل السؤال", !has("New version")); call("settings"); assertTrue(has("Update the app") && has("Share the app")); shot("8_settings")
+            tap("Update the app"); shot("8_update_none")
+            Updates.open = { _, _ -> throw java.io.IOException() }; tap("شوف إذا أكو"); until("رسالة الاتصال") { has("ما اكو اتصال") }
+            Updates.open = { u, from -> if (u.startsWith("https://api")) Updates.Conn(200, -1, json.byteInputStream()) else Updates.Conn(200, file.size.toLong(), object : java.io.InputStream() {
+                var at = 0; override fun read() = -1
+                override fun read(b: ByteArray, off: Int, len: Int): Int { if (at == file.size) return -1; if (at in 190_000..260_000) gate.acquire(); val n = minOf(len, file.size - at); file.copyInto(b, off, at, at + n); at += n; return n }
+            }) }
+            tap("شوف إذا أكو"); until("النسخة الجديدة") { has("النسخة 93 جاهزة") }; assertTrue(has("أصوات جديدة")); shot("8_update_found")
+            call("home"); assertTrue(has("New version 93")); shot("8_home_banner"); tap("New version 93"); assertTrue(has("نزّل التحديث"))
+            shadowOf(app.packageManager).setCanRequestPackageInstalls(false)
+            tap("نزّل التحديث"); until("التنزيل") { has("نزل 0 من 0 ميغا") && has("إيقاف") }
+            run { // أرقام ملف حقيقي للصورة فقط
+                val f = { n: String -> Updates::class.java.getDeclaredField(n).apply { isAccessible = true } }
+                val old = f("got").getLong(null) to f("total").getLong(null)
+                f("got").setLong(null, 121_000_000); f("total").setLong(null, 264_000_000); Updates.onChange!!(); assertTrue(has("نزل 121 من 264 ميغا")); shot("8_update_progress"); f("got").setLong(null, old.first); f("total").setLong(null, old.second)
+            }; gate.release(10)
+            until("السماح") { has("افتح صفحة السماح") }; shot("8_update_allow"); tap("افتح صفحة السماح")
+            assertEquals(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, shadowOf(a).nextStartedActivity.action)
+            shadowOf(app.packageManager).setCanRequestPackageInstalls(true); Updates.onChange!!(); idle(); assertTrue(has("ثبّت التحديث")); shot("8_update_install")
+            val got = java.util.concurrent.atomic.AtomicInteger(-1); app.packageManager.packageInstaller.registerSessionCallback(object : android.content.pm.PackageInstaller.SessionCallback() {
+                override fun onCreated(id: Int) { got.set(id) }; override fun onBadgingChanged(id: Int) {}; override fun onActiveChanged(id: Int, on: Boolean) {}; override fun onProgressChanged(id: Int, p: Float) {}; override fun onFinished(id: Int, ok: Boolean) {}
+            }, android.os.Handler(Looper.getMainLooper()))
+            tap("ثبّت التحديث"); until("جلسة التثبيت") { got.get() >= 0 && Updates.now == Updates.Now.IDLE }; assertTrue("${Updates.error}", Updates.error == null)
+            // أندرويد يطلب موافقة المستخدم: المستقبل يفتح نافذته
+            UpdateReceiver().onReceive(app, android.content.Intent().putExtra(android.content.pm.PackageInstaller.EXTRA_STATUS, android.content.pm.PackageInstaller.STATUS_PENDING_USER_ACTION).putExtra(android.content.Intent.EXTRA_INTENT, android.content.Intent("ask.user")))
+            assertTrue("نافذة التثبيت", generateSequence { shadowOf(app).nextStartedActivity }.any { it.action == "ask.user" })
+            call("settings"); assertTrue(has("أكو نسخة جديدة: 93")); tap("Share the app"); assertTrue(has(url)); shot("8_share")
+            autoUpdate = true; json = json.replace("93", "94"); call("settings"); tap("Share the app"); until("رابط النسخة الأحدث") { has(url.replace("93", "94")) }; json = json.replace("94", "93"); call("settings"); tap("Share the app"); until("الرابط") { has(url) }
+            tap("انسخ الرابط"); assertTrue(has("انتسخ")); assertEquals(url, app.getSystemService(android.content.ClipboardManager::class.java).primaryClip!!.getItemAt(0).text.toString())
+            tap("أرسل الرابط"); val sent = generateSequence { shadowOf(a).nextStartedActivity }.first { it.action == android.content.Intent.ACTION_CHOOSER }.getParcelableExtra(android.content.Intent.EXTRA_INTENT, android.content.Intent::class.java)!!
+            assertTrue(sent.getStringExtra(android.content.Intent.EXTRA_TEXT)!!.endsWith(url))
+        } finally { autoUpdate = false; gate.release(10); Updates.open = Updates::http; Updates.verify = Updates::inspect; Updates.clean(app, null); Updates.onChange = null; app.getSharedPreferences("upd", 0).edit().clear().commit() }
+    }
+
     @Test fun listeningGoesOnWithTheScreenOff() {
         val c = Robolectric.buildActivity(MainActivity::class.java).setup(); a = c.get(); idle()
         val st = Library.stories(app.assets.open("stories.txt").bufferedReader().readText()).sortedBy { it.level }.first(); call("story", st)
