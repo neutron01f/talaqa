@@ -1,0 +1,43 @@
+@A Day at the Market|يوم في السوق|3|/ʌ/
+P: Every Wednesday, Sam goes to the market. He gets up early and puts on his jacket.
+P: At the market, he buys fresh vegetables, some bread, and a bunch of grapes. He meets his friend next to a small café.
+P: They sit at a table and drink tea. Sam tells his friend about his new job. He feels happy because he has a good manager.
+P: After that, they go home. Sam says, "It was a great day!"
+K: Wednesday|a day of the week
+K: jacket|a coat
+K: market|a place to buy things
+K: vegetables|fresh food
+K: bread|baked food
+K: friend|someone you know
+K: job|work
+K: happy|feeling good
+Q: Where does Sam go every Wednesday?|He goes to the market.|market
+Q: What does he buy at the market?|He buys fresh vegetables, some bread, and a bunch of grapes.|vegetables bread grapes
+Q: Who does he meet there?|He meets his friend.|friend
+Q: How does Sam feel?|He feels happy.|happy
+Q: What does Sam say at the end?|He says, "It was a great day!"|great day
+
+@Travelling Made Easy|السفر بسهولة|0|-
+P: Travelling can be an exciting experience, but good preparation is important before starting any journey. Last summer, Daniel decided to travel to another country with his family.
+P: First, he packed his clothes, comfortable shoes, and a warm jacket because the weather could change. He also put his passport, tickets, and some money in a small travel bag. His mother reminded him to bring his phone charger, headphones, and a power bank so he could use his phone during the journey.
+P: They also prepared a small backpack with some snacks, water, tissues, and personal items. Daniel wanted to take his camera because he planned to photograph interesting places and beautiful landscapes.
+P: At the airport, the family checked their luggage and went through security. They arrived at the departure gate early and waited for their flight.
+P: Daniel was excited because it was his first time visiting that country. He realized that travelling is not only about visiting new places, but also about discovering different cultures and meeting new people.
+K: Journey|Trip
+K: Passport|ID document
+K: Luggage|Suitcase
+K: Travel bag|Carry-on bag
+K: Charger|Phone charger
+K: Power bank|Portable charger
+K: Headphones|Earphones
+Q: What do you need before traveling?|You need a passport, tickets, some money and clothes.|passport tickets
+Q: What do flight attendants do?|They help passengers and serve food and drinks on the plane.|help passengers
+Q: What do you say when you need help on a plane?|Excuse me, could you help me, please?|help
+Q: How do you ask for directions?|Excuse me, how can I get to the airport?|how
+Q: What transport do you prefer?|I prefer to travel by plane.|prefer
+Q: What do you say when checking in?|Hello, I would like to check in for my flight.|check
+Q: How do you order food?|I would like some tea and a sandwich, please.|like
+Q: How do you ask about price?|How much is this, please?|much
+Q: How do you ask for size?|Do you have this in a larger size?|size
+Q: What do you say when bargaining?|Could you give me a better price, please?|price
+Q: How do you return an item?|I would like to return this, please. Here is my receipt.|return

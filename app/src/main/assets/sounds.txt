@@ -1,0 +1,140 @@
+@Sound 1|القصيرة a - e - i
+V: a|e|i
+C: Sat|Set|Sit
+C: Bat|Bet|Bit
+C: Lad|Led|Lid
+C: Bag|Beg|Big
+C: Pan|Pen|Pin
+S: The cat sat on a bag.
+S: Ten red pens.
+S: Sit in the big ship.
+@Sound 2|القصيرة o - u - a
+V: o|u|a
+C: Hot|Hut|Hat
+C: Cop|Cup|Cap
+C: Lock|Luck|Lack
+C: Not|Nut|Nat
+C: Dog|Dug|Dag
+S: The dog is in the hut.
+S: A hot cup of milk.
+S: Mum got a cap.
+@Sound 3|الحرفان p و b
+V: p|b
+C: Pin|Bin
+C: Pat|Bat
+C: Park|Bark
+C: Cap|Cab
+C: Pig|Big
+S: Put the pen in the box.
+S: Bob has a big cap.
+S: The baby plays in the park.
+@Sound 4|الصوتان f و v
+V: f|v
+C: Fan|Van
+C: Fine|Vine
+C: Fast|Vast
+C: Leaf|Leave
+C: Safe|Save
+S: Five vans are very fast.
+S: Save the file, please.
+S: I feel fine.
+@Sound 5|المركبان sh و ch
+V: sh|ch
+C: Ship|Chip
+C: Shop|Chop
+C: Share|Chair
+C: Wash|Watch
+C: Sheep|Cheap
+S: She has a cheap watch.
+S: The sheep is in the shed.
+S: Children like chicken.
+@Sound 6|الصوتان th و t
+V: th|t
+C: Thin|Tin
+C: Three|Tree
+C: Thank|Tank
+C: Bath|Bat
+C: Math|Mat
+S: Thank you for the three books.
+S: This thing is thin.
+S: I think that tree is tall.
+@Sound 7|الحرف e الصامت مع a
+V: a|a
+C: Cap|Cape
+C: Mad|Made
+C: Hat|Hate
+C: Tap|Tape
+C: Plan|Plane
+S: I made a cake.
+S: The plane is late.
+S: Take the tape and the map.
+@Sound 8|الحرف e الصامت مع i و o
+V: i|i
+C: Bit|Bite
+C: Kit|Kite
+C: Fin|Fine
+C: Pin|Pine
+C: Rid|Ride
+S: I like to ride a bike.
+S: The kite is mine.
+S: Nine white mice.
+@Sound 9|الصوتان e و ee
+V: e|ee
+C: Met|Meet
+C: Fed|Feed
+C: Red|Reed
+C: Ten|Teen
+C: Bet|Beet
+S: I see a green tree.
+S: We meet every week.
+S: Please sit on this seat.
+@Sound 10|الصوتان a و ai
+V: a|ai
+C: Pan|Pain
+C: Ran|Rain
+C: Mad|Maid
+C: Plan|Plain
+C: Pad|Paid
+S: The rain came today.
+S: I paid for the train.
+S: Wait for me, please.
+@Sound 11|الصوتان o و oa
+V: o|oa
+C: Cot|Coat
+C: Got|Goat
+C: Rod|Road
+C: Sock|Soak
+C: Cost|Coast
+S: The boat is on the road.
+S: Put on your coat.
+S: The goat eats oats.
+@Sound 12|الصوتان oo و ou
+V: oo|ou
+C: Boot|Bout
+C: Shoot|Shout
+C: Noon|Noun
+C: Food|Foul
+C: Loot|Lout
+S: The moon is round.
+S: Do not shout in the house.
+S: Good food for you.
+@Sound 13|الأصوات ar - or - ir
+V: ar|or|ir
+C: Far|For|Fir
+C: Bar|Bore|Bird
+C: Card|Cord|Curd
+C: Star|Store|Stir
+C: Barn|Born|Burn
+S: The car is far from the store.
+S: The bird is on the barn.
+S: She was born in March.
+@Sound 14|النهايات ck - ng - nk
+V: ck|ng|nk
+C: Sick|Sing|Sink
+C: Thick|Thing|Think
+C: Rick|Ring|Rink
+C: Wick|Wing|Wink
+C: Pick|Ping|Pink
+S: I think the ring is pink.
+S: Sing a long song.
+S: Put the sticks in the sink.

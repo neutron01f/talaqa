@@ -1,0 +1,935 @@
+@2|Short Vowels /a/ /e/ /i/|الأصوات القصيرة a و e و i
+H: تعرّف على الأصوات القصيرة
+E: أصوات العلة القصيرة في الإنكليزية هنا هي: /a/ و /e/ و /i/
+E: تختلف بحسب مقدار فتح الفم وارتفاع اللسان.
+E: كلها أصوات قصيرة وسريعة، لا نمدّها ولا نضغط عليها.
+W: Sat|Set|Sit
+H: الصوت القصير /a/
+E: الفم: مفتوح بشكل واسع.
+E: اللسان: منخفض ومسطّح.
+E: الفك: نازل إلى الأسفل.
+E: رمزه السلحفاة 🐢 لأنه أبطأ وأمدّ قليلاً من غيره.
+W: Bad|Pan|Sat
+W: Fat|Tan|Ran
+E: كلمة Car تبدأ بها الأمثلة في الكتاب، لكن صوت a فيها طويل /ɑː/ بسبب حرف r.
+W: Car|Fat|Sat
+H: جمل على صوت a
+E: اقرأ كل جملة ببطء أولاً، ثم بشكل طبيعي.
+S: Sam and Dad are on the mat.
+S: Dad and Sam pack the bag.
+S: Pam and Dad pat the cat.
+H: الصوت القصير /e/
+E: الفم: مفتوح قليلاً.
+E: اللسان: في ارتفاع متوسط ومتجه إلى الأمام.
+E: الشفتان: مرتاحتان.
+E: صوت قصير وسريع يتجه إلى الأسفل، ورمزه الفهد 🐆 ليذكّرك بسرعته.
+W: Ten|Bed|Leg
+W: Led|Pen|Set
+W: Net|Get|Fed
+E: المعاني: Net شبكة، Get يحصل، Fed أطعم.
+H: جمل على صوت e
+E: انتبه لصوت e في كل كلمة تحتوي عليه.
+S: Ted and Ben get fed.
+S: Ben is on the bed.
+S: Meg has a net.
+S: The hen is on the bed.
+H: الصوت القصير /i/
+E: الفم: ابتسامة صغيرة.
+E: اللسان: مرتفع ومتجه إلى الأمام.
+E: شكل الفم في هذا الصوت يشبه وضع الابتسامة.
+W: Sit|Bit
+W: Lid|Big
+H: جمل على صوت i
+E: ركّز على صوت i القصير.
+S: Tim and Liz sit on the rim.
+S: Tim and Liz sit and sip.
+S: Dan will sit next to the bed.
+S: Liz is big.
+H: ميّز بين a و e و i
+E: انطق كل صف من اليسار إلى اليمين ولاحظ تغيّر شكل الفم.
+W: Sat|Set|Sit
+W: Bat|Bet|Bit
+W: Lad|Led|Lid
+W: Rag|Reg|Rig
+W: Bag|Beg|Big
+H: استمع واختبر أذنك
+E: استمع إلى الكلمات وحاول أن تعرف أيّها نُطقت.
+W: Fast|Fest
+W: Pan|Pen
+W: Sat|Set
+W: Dad|Led|Fed
+W: Leg|Sat
+H: اقرأ بصوت عالٍ
+E: هذه الجمل تجمع الأصوات الثلاثة.
+S: Jack will sit next to the bed.
+S: Liz can hit the big red ship.
+S: Siz and Liz sit on the rim.
+S: Jack and Siz will sit next to the old man in the ship.
+Q: أي كلمة فيها نفس صوت العلة في cat؟|bag|sit|bed
+Q: أي كلمة فيها نفس صوت العلة في pen؟|ten|pan|tin
+Q: أي كلمة فيها نفس صوت العلة في sit؟|win|set|sat
+Q: صوت العلة في cat و bag متشابه.|True|False|لا يوجد صوت علة
+Q: صوت العلة في bed و sit متشابه.|False|True|لا يوجد صوت علة
+Q: صوت العلة في pin و win متشابه.|True|False|لا يوجد صوت علة
+Q: أكمل الكلمة V_n لتصبح van (شاحنة صغيرة).|a|e|i
+Q: أكمل الكلمة L_g لتصبح leg (ساق).|e|a|i
+Q: أكمل الكلمة B_d لتصبح bed (سرير).|e|a|i
+Q: أي صوت يكون فيه الفم مفتوحاً بشكل واسع؟|/a/|/e/|/i/
+Q: أي صوت يشبه فيه الفم وضع الابتسامة؟|/i/|/a/|/e/
+@3|The Short Vowel /ʌ/|الصوت القصير /ʌ/
+H: ما هو صوت /ʌ/؟
+E: صوت علة قصير يُنطق من وسط الفم.
+E: لا يُنطق مثل a ولا مثل o.
+E: يكون مرتاحاً وقصيراً.
+W: Cup|Sun|Up
+H: كيف تنطقه
+E: الفم: مفتوح قليلاً وليس بشكل واسع، مع إنزال بسيط للفك.
+E: اللسان: في الوسط ومرتاح.
+E: الشفتان: محايدتان، غير مدوّرتين.
+E: المدة: قصيرة جداً.
+W: Up|Cup
+H: كلمات على صوت /ʌ/
+E: انطق الكلمات وركّز على الصوت /ʌ/، وقد يُكتب بالحرف u أو o.
+W: Jump|Rub|Sun
+W: Cup|Come|Done
+W: Money|Up|Fun
+H: الفرق بين /ʌ/ و /a/
+E: في /ʌ/ الفم مفتوح قليلاً، واللسان مرتاح في الوسط، والصوت قصير وسريع.
+E: في /a/ ينفتح الفم أكثر وينخفض اللسان.
+W: Luck|Lack
+W: Cut|Cat
+W: Cup|Cap
+E: قارن أيضاً بين Luck و Lag.
+W: Luck|Lag
+H: جمل للقراءة
+E: ركّز على الحروف التي تُنطق /ʌ/.
+S: The sun is up.
+S: Come and have some fun.
+S: She runs under the sun.
+Q: أي كلمة فيها صوت /ʌ/؟|cup|cap|keep
+Q: أي كلمة فيها صوت /ʌ/؟ (المجموعة الثانية)|sun|seen|sand
+Q: نطق صوت العلة في cup و sun متشابه.|True|False|لا يوجد صوت علة
+Q: صوت العلة في cap و cup متشابه.|False|True|لا يوجد صوت علة
+Q: كيف يكون اللسان عند نطق /ʌ/؟|في الوسط ومرتاح|مرتفع في الأمام|مرتفع في الخلف
+Q: كيف تكون الشفتان في صوت /ʌ/؟|محايدتان|مدوّرتان بقوة|مشدودتان بابتسامة
+Q: ما مدة صوت /ʌ/؟|قصيرة جداً|طويلة|طويلة جداً
+Q: أي كلمة تقابل cat بصوت /ʌ/؟|cut|cap|kit
+Q: أي كلمة يُنطق فيها الحرف o بصوت /ʌ/؟|come|dog|hot
+@4|The Short Vowel /ɒ/ (o)|الصوت القصير o
+H: كيف تنطق صوت /ɒ/
+E: اللسان: منخفض وإلى الخلف داخل الفم.
+E: الشفتان: مدوّرتان.
+E: الفك: مفتوح، أنزله قليلاً مع تدوير الشفتين.
+E: الصوت مجهور: تهتز معه الأوتار الصوتية.
+W: Hot|Dog
+H: تدريب على الكلمات
+E: انطق كل كلمة بصوت o قصير.
+W: Hot|Dog|Box
+W: Pot|Rock
+H: تدريب على عبارات قصيرة
+E: اربط الكلمات ببعضها قبل قراءة الجمل الكاملة.
+W: Hot|Pot
+W: Dog|Box
+S: A hot pot.
+S: A dog in a box.
+H: تدريب على الجمل
+E: اقرأ بصوت عالٍ، وانتبه إلى أن do و joking لا تُنطقان بصوت /ɒ/.
+S: The dog is hot.
+S: I put the pot on the box.
+S: You do not stop joking.
+S: The rock is in the box.
+Q: أي كلمة فيها صوت /ɒ/ القصير؟|hot|home|hat
+Q: كيف تكون الشفتان في صوت /ɒ/؟|مدوّرتان|مبتسمتان|مغلقتان
+Q: أين يكون اللسان في صوت /ɒ/؟|منخفض وإلى الخلف|مرتفع وإلى الأمام|بين الأسنان
+Q: كيف يكون الفك في صوت /ɒ/؟|مفتوح|مغلق|ثابت ومطبق
+Q: هل تهتز الأوتار الصوتية في صوت /ɒ/؟|نعم|لا|أحياناً مع الهمس فقط
+Q: أي كلمة تعني صندوق؟|box|pot|rock
+Q: أكمل الجملة: The dog is ___.|hot|box|put
+Q: أكمل الجملة: The rock is in the ___.|box|hot|stop
+Q: أي كلمة لا تحتوي صوت /ɒ/؟|put|pot|dog
+@5|Long /i:/ and Short /i/|الصوت الطويل /i:/ والقصير /i/
+H: الصوت الطويل /i:/
+E: الفم: ابتسامة.
+E: اللسان: مرتفع ومشدود.
+E: الشفتان: ممدودتان.
+E: المدة: طويلة.
+W: Sheep|Seat|Feel
+H: الصوت القصير /i/
+E: الفم: فتحة صغيرة.
+E: اللسان: مرتفع لكنه مرتاح.
+E: الشفتان: محايدتان.
+E: المدة: قصيرة.
+W: Ship|Sit|Fill
+H: مقارنة بين الصوتين
+E: القصير /ɪ/: اللسان بين الوسط والأمام، الفك نصف مغلق، الشفتان مرتاحتان.
+E: الطويل /i:/: اللسان في الأمام، الفك مغلق تقريباً، الشفتان ممدودتان.
+W: Sheep|Ship
+H: أزواج الكلمات
+E: الكلمة الأولى بصوت طويل والثانية بصوت قصير.
+W: Steal|Still
+W: Feel|Fill
+W: Sheep|Ship
+W: Seat|Sit
+W: Beat|Bit
+W: Reach|Rich
+H: تدريب على الجمل
+E: انتبه للفرق بين الطويل والقصير داخل الجملة.
+S: I live near the big hill.
+S: Please, leave the keys here.
+S: The ship is in the sea.
+H: قصة صوتية
+E: اقرأ القصة القصيرة بصوت عالٍ.
+S: Tim will sit in the big green seat.
+S: He sees a sheep in the field.
+S: The sheep eats green leaves.
+S: Tim feels happy.
+H: قراءة نص
+E: ركّز على كلمات الصوتين الطويل والقصير.
+S: Tim lives in a small city.
+S: Every weekend, he visits the Green Tree near the river.
+S: He likes to sit beside the big tree and read a short story.
+S: This week, Tim is reading a book about a sheep that cannot sleep.
+S: While he is reading, a little fish jumps from the water.
+S: Tim slips a bit, but he quickly stands up and laughs.
+S: He feels free when he sits near the tree, even if the wind is a little chilly.
+S: When he finishes reading, Tim drinks sweet tea, then leaves the Green Tree feeling calm and happy.
+Q: هل نطق heat و hit متشابه؟|False|True|متشابه في الجمل فقط
+Q: هل نطق leap و lip متشابه؟|False|True|متشابه في الجمل فقط
+Q: هل نطق teen و tin متشابه؟|False|True|متشابه في الجمل فقط
+Q: هل نطق leak و lick متشابه؟|False|True|متشابه في الجمل فقط
+Q: هل نطق wheel و will متشابه؟|False|True|متشابه في الجمل فقط
+Q: أي كلمة فيها الصوت الطويل /i:/؟|sheep|ship|sit
+Q: أي كلمة فيها الصوت القصير /i/؟|rich|reach|read
+Q: كيف تكون الشفتان في الصوت الطويل /i:/؟|ممدودتان|مدوّرتان|مغلقتان
+Q: كيف يكون اللسان في الصوت القصير /i/؟|مرتفع ومرتاح|مرتفع ومشدود|منخفض ومسطّح
+Q: ماذا يأكل الخروف في القصة؟|green leaves|sweet tea|a little fish
+@6|Long /u:/ and Short /ʊ/|الصوت الطويل /u:/ والقصير /ʊ/
+H: الصوت الطويل /u:/
+E: صوت طويل ومشدود مع تدوير الشفتين.
+E: الشفتان: مدوّرتان بقوة.
+E: اللسان: مرتفع من الخلف.
+E: المدة: طويلة.
+E: يُكتب غالباً بالحروف: ew و oo و ou و ue
+W: New|Boot|Soup|Blue
+H: كلمات الصوت الطويل
+E: لاحظ الحروف التي تعطي صوت /u:/ في كل مجموعة.
+W: New|Grew|Few
+W: Boot|Food|Shoot
+W: Soup|Blue
+W: Glue|Sue
+H: الصوت القصير /ʊ/
+E: الشفتان: أقل تدويراً.
+E: اللسان: مرتفع من الخلف لكنه مرتاح.
+E: المدة: قصيرة.
+E: يُكتب غالباً بالحروف: u و oo و ou
+W: Push|Pull|Cook
+W: Good|Book|Foot
+H: قارن بين الطويل والقصير
+E: في الكلمات التالية يختلف طول الصوت من كلمة إلى أخرى.
+W: Pull|Full|Good|Look
+W: Fool|Pool|Food
+W: Moon|Cool
+W: Full|Fool
+W: Pull|Pool
+H: تدريب على الجمل
+E: اقرأ وانتبه لطول الصوت.
+S: The pool is full.
+S: I ate good food.
+S: Luke read a book in his room.
+H: قصة صوتية
+E: اقرأ القصة بصوت عالٍ.
+S: The moon is full.
+S: Luke took a good book and sat near the pool.
+S: He looked at the blue moon and felt cool.
+Q: أي كلمة نطقها مختلف: spoon، foot، put؟|spoon|foot|put
+Q: أي كلمة نطقها مختلف: could، fool، would؟|fool|could|would
+Q: أي كلمة نطقها مختلف: moon، school، book؟|book|moon|school
+Q: أي كلمة نطقها مختلف: choose، mood، put؟|put|choose|mood
+Q: أي صوت طويل ومشدود مع تدوير الشفتين؟|/u:/|/ʊ/|/ʌ/
+Q: أي كلمة فيها الصوت القصير /ʊ/؟|cook|food|blue
+Q: أي كلمة فيها الصوت الطويل /u:/؟|moon|push|good
+Q: أي حروف تعطي غالباً الصوت الطويل /u:/؟|ew و ue|a و e|i و y
+Q: كيف تكون الشفتان في /ʊ/ مقارنة بـ /u:/؟|أقل تدويراً|أكثر تدويراً|مغلقتان تماماً
+@7|The Consonants /p/ and /b/|الفرق بين /p/ و /b/
+H: ما الفرق بينهما؟
+E: كلا الصوتين ينطق بضمّ الشفتين ثم فتحهما.
+E: /p/ مهموس: لا تهتز معه الأوتار الصوتية ويخرج معه دفع هواء.
+E: /b/ مجهور: تهتز معه الأوتار الصوتية ولا يخرج معه هواء قوي.
+W: Pen|Ben
+H: كيف تنطق /p/
+E: الشفتان: أغلقهما ثم أطلق الهواء بنفخة قوية.
+E: الصوت: بلا اهتزاز.
+E: الهواء: قوي.
+W: Pat|Cap
+W: Pan|Pack
+H: كيف تنطق /b/
+E: الشفتان: مغلقتان ثم تنفتحان.
+E: الصوت: مع اهتزاز.
+E: الهواء: ضعيف.
+W: Big|Bag|Ball
+H: قارن بين الكلمات
+E: قل الكلمات بصوت عالٍ ولاحظ الهواء والاهتزاز.
+W: Pink|Big
+W: Pen|Bag
+W: Back|Peak
+H: تدريب على الجمل
+E: ميّز بين p و b في كل جملة.
+S: Ben put the pan on the big pot.
+S: The boy bought a pink pen.
+S: Pam packed a black bag.
+H: قصة صوتية
+E: اقرأ القصة بصوت عالٍ.
+S: Ben and Pam play in the park.
+S: Pam has a pink bag.
+S: Ben puts a big ball in the bag and jumps back.
+Q: أي كلمة تختلف في صوتها الأول: Pen، Back، Pull؟|Back|Pen|Pull
+Q: أي كلمة تختلف في صوتها الأول: Peak، Bike، Pit؟|Bike|Peak|Pit
+Q: أي كلمة تختلف في صوتها الأول: Pencil، Book، Pink؟|Book|Pencil|Pink
+Q: أي كلمة تختلف في صوتها الأول: Back، Peach، Black؟|Peach|Back|Black
+Q: أي الصوتين تهتز معه الأوتار الصوتية؟|/b/|/p/|لا هذا ولا ذاك
+Q: أي الصوتين يخرج معه هواء قوي؟|/p/|/b/|لا هذا ولا ذاك
+Q: بماذا يُنطق الصوتان /p/ و /b/؟|بالشفتين|بطرف اللسان|بالحلق
+Q: ماذا يضع Ben في الحقيبة؟|a big ball|a pink pen|a black pot
+Q: ما لون حقيبة Pam في القصة؟|pink|black|blue
+@8|Consonants /t/ and /d/|الصوتان الساكنان t و d
+H: الفرق بين /t/ و /d/
+E: الصوت /t/ مهموس (لا تهتز فيه الأوتار الصوتية)، حاد ونظيف.
+E: الصوت /d/ مجهور (تهتز فيه الأوتار الصوتية) وألين قليلاً.
+E: كلاهما وقفة لثوية: طرف اللسان يلمس اللثة العليا خلف الأسنان (alveolar ridge).
+W: team|dine
+H: كيف تنطق /t/
+E: 1. اللسان: يلمس اللثة العليا خلف الأسنان.
+E: 2. الصوت: مغلق، فلا تهتز الأوتار.
+E: 3. الهواء: يخرج بقوة.
+W: team|Tim|ten
+H: كيف تنطق /d/
+E: 1. وضع الفم نفسه كما في /t/.
+E: 2. الصوت: مفتوح، فتهتز الأوتار.
+E: 3. الهواء: يخرج بضعف.
+W: dine|Dan|did
+H: تدريب على الكلمات
+E: قل هذه الكلمات بصوت عالٍ وانتبه للصوت الأول.
+W: time|dime
+W: tie|die
+W: tin|din
+W: tear|deer
+W: do|two
+H: الأزواج المتقاربة
+E: قل كل زوج بصوت عالٍ وفرّق بين /t/ و /d/.
+W: two|do
+W: ten|den
+W: taught|dot
+W: tidy|did he
+H: تدريب على الجمل
+S: Tom told Dan to do the task.
+S: Tim had ten red dots.
+S: Dan did it in time.
+H: قصة صوتية
+S: Tim and Dan sat on a red mat.
+S: Tim had ten dots on his tin.
+S: Dan did the task and told Tim to do it too.
+Q: أي الصوتين مهموس؟|/t/|/d/|كلاهما
+Q: أي الصوتين تهتز فيه الأوتار الصوتية؟|/d/|/t/|لا أحد منهما
+Q: أين يكون طرف اللسان عند نطق /t/ و /d/؟|على اللثة العليا|بين الأسنان|على الشفة السفلى
+Q: كيف يخرج الهواء في /t/؟|بقوة|بضعف|من الأنف
+Q: اختر الكلمة المختلفة في النطق: Two, Twice, Did|Did|Two|Twice
+Q: اختر الكلمة المختلفة في النطق: Do, Die, Tie|Tie|Do|Die
+Q: اختر الكلمة المختلفة في النطق: Tick, Title, Dome|Dome|Tick|Title
+Q: اختر الكلمة المختلفة في النطق: Dot, Den, Ten|Ten|Dot|Den
+Q: أي كلمة تبدأ بالصوت /d/؟|deer|tear|tin
+@9|Consonants /k/ and /g/|الصوتان الساكنان k و g
+H: الفرق بين /k/ و /g/
+E: الصوت /k/ مهموس: لا تهتز فيه الأوتار الصوتية.
+E: الصوت /g/ مجهور: تهتز فيه الأوتار الصوتية.
+E: صوت /g/ يختلف قليلاً عن العربية: ليس كافاً مكسورة ولا گاف عراقية تماماً.
+E: اختبار: ضع يدك على حلقك. يهتز مع /g/ ولا يهتز مع /k/.
+H: كيف تنطق /k/
+E: 1. مؤخرة اللسان تحبس الهواء ثم تطلقه.
+E: 2. بلا صوت، فلا تهتز الأوتار.
+E: 3. دفعة الهواء أقوى من /g/.
+W: cap|car|coat
+H: كيف تنطق /g/
+E: 1. وضع اللسان نفسه كما في /k/.
+E: 2. مع صوت، فتهتز الأوتار.
+E: 3. دفعة الهواء أضعف.
+W: gap|garden|goat
+H: متى يُنطق الحرف C مثل /k/
+E: قبل الحروف a و o و u:
+W: cat|car|cup|cold
+E: قبل حرف ساكن:
+W: class|clean|cross
+E: في آخر الكلمة:
+W: music|public|basic
+E: في وسط الكلمة إذا تبعه a أو o أو u:
+W: because|become|record
+H: قواعد إملائية: kn و g و gh و gn
+E: في kn لا يُنطق الحرف k:
+W: knew|knight
+E: الحرف g يُنطق /g/ في كلمات مثل:
+W: go|game|gone
+E: ويُنطق مثل الجيم في كلمات مثل:
+W: giraffe|giant|gym
+E: أحياناً تُنطق gh مثل /f/:
+W: laugh|cough
+E: في gn بأول الكلمة أو آخرها لا يُنطق g:
+W: gnat|gnome|gnaw
+H: تدريب على الكلمات والأزواج المتقاربة
+E: قل كل زوج بصوت عالٍ.
+W: cap|gap
+W: car|garden
+W: coat|goat
+W: core|gore
+W: coal|goal
+W: came|game
+H: تدريب على الجمل
+S: The car goes to the garden.
+S: Ken got a big green coat.
+S: The goat came back again.
+H: قصة صوتية
+S: Ken came back with a big green coat.
+S: A goat ran to Ken's garden.
+S: Ken gave the goat a cake.
+Q: أي الصوتين تهتز فيه الأوتار الصوتية؟|/g/|/k/|لا أحد منهما
+Q: أي جزء من اللسان يحبس الهواء في /k/؟|مؤخرة اللسان|طرف اللسان|جانبا اللسان
+Q: كيف يُنطق C في كلمة cat؟|/k/|/s/|لا يُنطق
+Q: أي حرف لا يُنطق في كلمة knight من بدايتها؟|k|n|t
+Q: كيف تُنطق gh في كلمة laugh؟|/f/|/g/|/k/
+Q: أي حرف لا يُنطق في كلمة gnome؟|g|n|m
+Q: أي كلمة يُنطق فيها g مثل الجيم؟|giant|game|gone
+Q: أي كلمة تبدأ بالصوت /g/؟|goal|coal|came
+Q: في أي كلمة يُنطق C مثل /k/ في آخرها؟|music|nice|face
+@10|Consonants /f/ and /v/|الصوتان الساكنان f و v
+H: كيف تنطق /f/
+E: 1. الأسنان العليا تلمس الشفة السفلى.
+E: 2. يمر الهواء بلا اهتزاز.
+E: 3. صوت مستمر.
+W: fan|fine|five
+H: كيف تنطق /v/
+E: 1. وضع الفم نفسه كما في /f/.
+E: 2. مع اهتزاز الأوتار الصوتية.
+E: 3. صوت مستمر.
+W: van|vine|voice
+H: تذكّر الفرق بين F و V
+E: ضع أصابعك على حلقك: إذا اهتز الصوت فهو /v/.
+E: F = نفخة.
+E: V = نفخة + اهتزاز.
+H: تدريب على الكلمات
+E: قل هذه الكلمات بصوت عالٍ.
+W: five|voice
+W: laugh|fix
+W: dove|love
+H: أزواج الكلمات
+E: قل كل زوج وفرّق بين الصوتين.
+W: fan|van
+W: fine|vine
+W: fail|veil
+W: ferry|very
+W: leaf|leave
+W: fat|vat
+H: تدريب على الجمل
+S: The van is very fast.
+S: I have five books.
+S: He left the leaf on the vine.
+H: قصة صوتية
+S: Five very fine vans drove fast on the valley road.
+S: A fat man left a leaf on the vine and waved at them.
+Q: ماذا تلمس الأسنان العليا عند نطق /f/؟|الشفة السفلى|اللسان|اللثة السفلى
+Q: أي الصوتين تهتز فيه الأوتار الصوتية؟|/v/|/f/|كلاهما
+Q: كيف تعرف أنك تنطق /v/؟|يهتز الحلق|يخرج الهواء من الأنف|تنطبق الشفتان
+Q: أي كلمة تبدأ بالصوت /v/؟|van|fan|fine
+Q: أي كلمة تبدأ بالصوت /f/؟|ferry|very|veil
+Q: أي كلمة تنتهي بالصوت /v/؟|leave|leaf|laugh
+Q: أي كلمة تنتهي بالصوت /f/؟|leaf|love|five
+Q: أكمل الجملة: The ___ is very fast.|van|fan|leaf
+Q: ما عدد الكتب في الجملة I have five books؟|خمسة|أربعة|سبعة
+@11|Consonants /s/ and /z/|الصوتان الساكنان s و z
+H: الفرق بين /s/ و /z/
+E: الصوت /s/ مهموس وحاد يشبه الفحيح.
+E: الصوت /z/ مجهور وأنعم.
+E: يشبهان السين والزاي، لكنهما يكثران في وسط الكلمة وآخرها فيسببان أخطاء.
+E: تلميح: /s/ صوت الأفعى، و /z/ صوت النحلة.
+S: Zara sees seven snakes.
+H: كيف تنطق /s/
+E: 1. اللسان قريب من اللثة العليا.
+E: 2. يمر الهواء بسرعة.
+E: 3. بلا اهتزاز.
+W: sit|sip|set
+H: كيف تنطق /z/
+E: 1. شكل اللسان نفسه كما في /s/.
+E: 2. مع اهتزاز الأوتار الصوتية.
+E: 3. مجرى الهواء نفسه.
+W: bees|seas|leaves
+H: أمور يجب تذكرها حول الحرف s
+E: كثير من الكلمات تنتهي بالحرف s لكنه يُنطق /z/.
+E: الحرف s بين حرفي علة يصبح غالباً /z/، وكذلك في is:
+W: is|houses|roses
+E: الحرف s قبل حرف ساكن مهموس أو بعده يبقى /s/:
+W: stop|cats|snake
+H: تدريب على الجمل
+S: His bags are in the bus.
+S: The bees buzz near the trees.
+S: Sam sees the boys on the grass.
+H: قصة صوتية
+S: Sam sees six bees.
+S: The bees buzz near his face.
+S: He sits on the grass and listens as the bees rise up to the trees.
+Q: أي الصوتين مجهور؟|/z/|/s/|كلاهما
+Q: أي صوت يشبه صوت النحلة؟|/z/|/s/|/f/
+Q: اختر الكلمة المختلفة: Plus, Bees, Car|Car|Plus|Bees
+Q: اختر الكلمة المختلفة: Cats, Feels, Cup|Cup|Cats|Feels
+Q: اختر الكلمة المختلفة: Bus, His, Clock|Clock|Bus|His
+Q: اختر الكلمة المختلفة في النطق: Boys, Shocks, City|Boys|Shocks|City
+Q: صح أم خطأ: آخر حرف في bus يُنطق /z/|خطأ|صح|لا يُنطق
+Q: صح أم خطأ: آخر حرف في bees يُنطق /z/|صح|خطأ|لا يُنطق
+Q: صح أم خطأ: آخر حرف في books يُنطق /s/|صح|خطأ|لا يُنطق
+@12|Consonants /l/ and /r/|الصوتان الساكنان l و r
+H: كيف تنطق /l/
+E: 1. طرف اللسان يلمس اللثة العليا.
+E: 2. يمر الهواء من جانبي اللسان.
+E: 3. صوت واضح.
+W: law|light|later
+H: كيف تنطق /r/
+E: 1. اللسان ينثني قليلاً إلى الخلف.
+E: 2. لا يلمس سقف الفم.
+E: 3. الشفتان مدورتان قليلاً.
+E: 4. لا تكرّر الصوت مثل الراء العربية.
+W: room|red|round
+H: تدريب على الكلمات
+E: قل هذه الكلمات بصوت عالٍ.
+W: later|light|park
+W: red|round|wrong
+W: hair|star|rubbish
+H: الأزواج المتقاربة
+E: قل كل زوج وركّز على /l/ و /r/.
+W: light|right
+W: led|red
+W: lake|rake
+W: long|wrong
+W: glass|grass
+H: تدريب على الجمل
+S: The red road leads to the long river.
+S: Ron likes the green grass.
+S: Lisa left her red ruler in the room.
+H: قصة صوتية
+S: Ron and Lily walk along the road.
+S: Lily sees red roses near the river.
+S: Ron brings a large ruler and draws a red line.
+Q: أين يكون طرف اللسان عند نطق /l/؟|على اللثة العليا|لا يلمس شيئاً|على الشفة السفلى
+Q: من أين يمر الهواء في /l/؟|من جانبي اللسان|من الأنف|من بين الشفتين المغلقتين
+Q: هل يلمس اللسان سقف الفم في /r/؟|لا|نعم، بقوة|نعم، مرتين
+Q: كيف تكون الشفتان في /r/؟|مدورتين قليلاً|مغلقتين تماماً|مشدودتين إلى الأسنان
+Q: أي كلمة تعني عكس «خطأ» وتبدأ بالصوت /r/؟|right|light|wrong
+Q: أي كلمة تبدأ بالصوت /l/؟|lake|rake|red
+Q: أي كلمة فيها الصوت /r/؟|grass|glass|long
+Q: أكمل الجملة: Ron likes the green ___.|grass|glass|lake
+@13|The TH Sounds: /θ/ and /ð/|صوتا th: المهموس /θ/ والمجهور /ð/
+H: كيف ننطق الصوت /θ/
+E: ضع طرف اللسان بين الأسنان.
+E: دع الهواء يخرج.
+E: لا يوجد اهتزاز في الحنجرة، فالصوت مهموس (voiceless).
+E: هو صوت أسناني (dental): يشترك فيه اللسان والأسنان العليا.
+W: thick|think|thin
+H: كيف ننطق الصوت /ð/
+E: وضعية الفم نفسها المستعملة في /θ/.
+E: الفرق أن الصوت مجهور (voiced): تهتز الحنجرة.
+E: هو أيضًا صوت أسناني (dental): اللسان مع الأسنان العليا.
+W: these|this|that
+H: اختبار اهتزاز الحنجرة
+E: ضع يدك على حنجرتك وانطق الصوتين.
+E: لا يوجد اهتزاز ← الصوت /θ/.
+E: يوجد اهتزاز ← الصوت /ð/.
+W: think|this
+W: thin|then
+H: متى تنطق th بصوت /ð/
+E: القاعدة 1: إذا جاءت th بجانب حرف علة أو بين حرفي علة تُنطق /ð/.
+W: this|mother|other
+E: القاعدة 2: في أغلب الكلمات الوظيفية تُنطق th بصوت /ð/.
+W: the|this|that|these
+W: those|there|then
+H: متى تنطق th بصوت /θ/
+E: القاعدة 3: قبل صوت ساكن أو بعده تُنطق th بصوت /θ/.
+W: think|three|length
+E: القاعدة 4: في آخر الكلمة بعد حرف علة قصير أو طويل تُنطق /θ/.
+W: bath|tooth
+H: تدريب على الكلمات
+W: this|that|with|mother
+W: think|thin|tooth|mouth
+W: math|cloth|this|them
+W: with|bath
+H: تدريب على الجمل
+E: اقرأ الجمل بصوت عالٍ.
+S: This is the bath with thick clothes.
+S: They think that the math test is easy.
+S: Then the three boys went with them.
+H: قصة صوتية
+E: اقرأ القصة بصوت عالٍ.
+S: Beth thinks that the math test is easy.
+S: Then she sees three thin cats with their mother.
+S: They all sit with them in the bath.
+H: تمارين الأزواج المتقاربة
+E: صنّف هذه الكلمات حسب الصوت /ð/ أو /θ/.
+W: this|bath|then
+W: think|thunder|thousands
+E: انطق كل زوج بصوت عالٍ ولاحظ الفرق.
+W: thin|then
+W: thought|though
+W: thank|than
+Q: أي صوت مهموس لا تهتز معه الحنجرة؟|/θ/|/ð/|كلاهما
+Q: إذا شعرت باهتزاز في حنجرتك فأنت تنطق الصوت|/ð/|/θ/|/t/
+Q: أين يكون طرف اللسان عند نطق th؟|بين الأسنان|خلف الفم عند الحنك الرخو|بعيدًا عن الأسنان تمامًا
+Q: كيف تنطق th في كلمة mother؟|/ð/|/θ/|/d/
+Q: كيف تنطق th في آخر كلمة tooth؟|/θ/|/ð/|/t/
+Q: أي كلمة تبدأ بالصوت /ð/؟|those|think|three
+Q: أي كلمة تبدأ بالصوت /θ/؟|thunder|then|them
+Q: أي كلمة تنتمي إلى مجموعة الصوت /ð/؟|then|bath|thousands
+Q: الكلمات الوظيفية مثل the و that تنطق th فيها غالبًا|/ð/|/θ/|/s/
+Q: Which word has the sound /θ/?|length|there|these
+@14|The Sounds /ʃ/ and /tʃ/|الصوتان /ʃ/ و /tʃ/
+H: مميزات الصوت /ʃ/
+E: صوت «sh» طويل.
+E: صوت مستمر مثل قولنا لشخص «Shhhh!» أو صوت تهدئة الطفل.
+E: يشبه صوت التشويش في التلفاز (مستمر).
+W: she|ship
+H: مميزات الصوت /tʃ/
+E: صوت مركب (affricate): «t» قصيرة مع «sh» معًا.
+E: أقصر وأكثر حدة، مثل العطسة «achoo!» أو انطلاق القطار «ch-ch-ch».
+E: يشبه صوت غالق الكاميرا: قصير ونقري.
+W: chip|chalk
+H: كيف ننطق الصوت /ʃ/
+E: 1. دوّر الشفتين قليلًا.
+E: 2. أخرج الهواء باستمرار.
+E: 3. لا تقطع الهواء.
+E: صفاته: مهموس (unvoiced)، لثوي حنكي (postalveolar)، احتكاكي (fricative).
+W: she|share|wish
+H: كيف ننطق الصوت /tʃ/
+E: 1. يلمس اللسان اللثة خلف الأسنان كما في /t/.
+E: 2. ثم ينفرج إلى صوت /ʃ/.
+E: 3. فيتكون صوت مركب من الاثنين.
+W: chip|chair|watch
+H: الحروف التي تعطي الصوتين
+E: الصوت /ʃ/ تعطيه: sh و tion و sion.
+W: she|nation|profession
+E: الصوت /tʃ/ تعطيه: ch و ture.
+W: chalk|future
+H: تدريب على الكلمات
+W: ship|chip
+W: sheep|watch
+W: wish|witch
+W: share|chair
+H: تدريب على الجمل
+E: اقرأ الجمل بصوت عالٍ.
+S: The sheep eats cheap chips.
+S: She will wash the white chair.
+S: The child chose a shiny ship.
+H: قصة صوتية
+E: اقرأ القصة بصوت عالٍ.
+S: Sheila bought cheap chips and shared them with the children.
+S: The children chose a shiny ship toy and wished to go on a trip.
+H: تمارين
+E: اختر الكلمة المختلفة في النطق من كل مجموعة.
+W: ship|chip|sheep
+W: charge|sharp|chin
+W: she|sharp|watch
+E: اقرأ الأزواج المتقاربة بصوت عالٍ.
+W: shop|chop
+W: she|chill
+W: shock|chalk
+W: mash|match
+Q: اختر الكلمة المختلفة في النطق: ship, chip, sheep|chip|ship|sheep
+Q: اختر الكلمة المختلفة في النطق: charge, sharp, chin|sharp|charge|chin
+Q: اختر الكلمة المختلفة في النطق: she, sharp, watch|watch|she|sharp
+Q: أي صوت مستمر مثل «Shhhh»؟|/ʃ/|/tʃ/|/t/
+Q: أي صوت قصير ومركب يشبه العطسة «achoo»؟|/tʃ/|/ʃ/|/s/
+Q: ما الصوت الذي يعطيه المقطع tion في nation؟|/ʃ/|/tʃ/|/t/
+Q: ما الصوت الذي يعطيه المقطع ture في future؟|/tʃ/|/ʃ/|/t/
+Q: أي كلمة تحتوي على الصوت /tʃ/؟|chair|share|wish
+Q: أي كلمة تحتوي على الصوت /ʃ/؟|profession|chalk|watch
+Q: يبدأ نطق الصوت /tʃ/ بوضعية تشبه الصوت|/t/|/m/|/f/
+@15|The Sounds /dʒ/ and /ʒ/|الصوتان /dʒ/ و /ʒ/
+H: يجب أن تعرف
+E: حسب الأبجدية الصوتية الدولية (IPA)، الصوت /dʒ/ قريب من «ج» العربية، لكنهما ليسا متطابقين دائمًا.
+E: الصوت /ʒ/ قريب من «ژ» الموجودة في الفارسية والكردية، ولا يوجد في اللهجة العراقية.
+W: job|measure
+H: الفرق بين الصوتين
+E: /dʒ/: صوت مجهور لثوي حنكي مركب (affricate).
+E: /ʒ/: «ج» لينة غير انفجارية تشبه j الفرنسية كما في genre.
+E: /ʒ/: صوت مجهور احتكاكي (fricative): ناعم بلا توقف.
+W: job|genre
+H: كيف ننطق الصوت /dʒ/
+E: 1. ابدأ كأنك تنطق /d/.
+E: 2. ثم انفرج إلى /ʒ/.
+E: 3. الصوت الناتج أقوى.
+W: job|giant|jump
+H: كيف ننطق الصوت /ʒ/
+E: 1. ارفع اللسان قليلًا.
+E: 2. لا تقطع الهواء.
+E: 3. الصوت مجهور.
+E: 4. صوت ناعم مستمر.
+E: قارن: /ʃ/ مهموس كما في shirt و crash، و /ʒ/ مجهور كما في pleasure.
+W: shirt|crash|pleasure
+H: الحروف التي تعطي الصوت /dʒ/
+E: حرف j.
+W: job|June
+E: حرف g قبل e أو i أو y.
+W: giant|general|gym
+E: المقطع dge، وكذلك age.
+W: bridge|village|age|cage
+H: الحروف التي تعطي الصوت /ʒ/
+E: المقطعان sion و sure.
+W: vision|measure
+E: المقطعان si و su.
+W: usually|Asia
+E: المقطع ge في بعض الكلمات.
+W: mirage|garage
+H: تدريب على الجمل
+E: اقرأ الجمل بصوت عالٍ.
+S: Jane had a huge job in June.
+S: The vision of the treasure gave her pleasure.
+S: The giant jumped over the large rock.
+H: تمارين
+E: حدد الكلمة المختلفة في صوتها /dʒ/ أو /ʒ/.
+W: garage|just|measure
+W: gesture|treasure|measure
+W: treasure|January|job
+W: jump|pleasure|vision
+E: اقرأ الأزواج المتقاربة بصوت عالٍ.
+W: major|measure
+W: region|vision
+Q: صح أم خطأ: في garage, just, measure الكلمة المختلفة هي garage|خطأ|صح|لا توجد كلمة مختلفة
+Q: صح أم خطأ: في gesture, treasure, measure الكلمة المختلفة هي gesture|صح|خطأ|لا توجد كلمة مختلفة
+Q: صح أم خطأ: في treasure, January, job الكلمة المختلفة هي job|خطأ|صح|لا توجد كلمة مختلفة
+Q: صح أم خطأ: في jump, pleasure, vision الكلمة المختلفة هي vision|خطأ|صح|لا توجد كلمة مختلفة
+Q: أي صوت لا يوجد في اللهجة العراقية؟|/ʒ/|/dʒ/|/d/
+Q: يبدأ نطق الصوت /dʒ/ مثل الصوت|/d/|/s/|/m/
+Q: أي كلمة تحتوي على الصوت /ʒ/؟|pleasure|bridge|job
+Q: أي كلمة تحتوي على الصوت /dʒ/؟|gym|vision|measure
+Q: ما الصوت الذي يعطيه المقطع dge في bridge؟|/dʒ/|/ʒ/|/g/
+Q: ما الصوت الذي يعطيه المقطع sion في vision؟|/ʒ/|/dʒ/|/s/
+@16|The Nasal Sound /ŋ/|الصوت الأنفي /ŋ/
+H: يجب أن تعرف
+E: يشبه الصوت العربي «انغ» لكن دون حرف الغين.
+E: يأتي دائمًا في آخر المقطع.
+W: sing|long|wing|bring
+H: ملاحظة حول الصوت /ŋ/
+E: هو صوت أنفي مجهور يخرج من مؤخرة اللسان مع الحنك الرخو (velar nasal).
+E: لا يُنطق بعده /g/ في آخر الكلمة مثل sing.
+E: يُسمع /g/ بعده في بعض الكلمات الأطول مثل anger و finger.
+W: sing|anger|finger
+H: كيف ننطق الصوت /ŋ/
+E: 1. يلمس مؤخر اللسان الحنك الرخو.
+E: 2. يخرج الهواء من الأنف.
+E: 3. لا يوجد انفجار عند انتهاء الصوت.
+E: 4. الشفتان في وضع طبيعي.
+W: song|king
+H: مقارنة بين n و ŋ
+E: الصوت /n/ يُنطق بمقدمة اللسان.
+E: الصوت /ŋ/ يُنطق بمؤخرة اللسان.
+E: نصيحة: يأتي /ŋ/ غالبًا مع ng و ing و ong.
+W: sin|sing
+W: ran|rang
+H: تدريب على الكلمات
+E: انطق الكلمات بصوت عالٍ.
+W: sing|wing|long
+W: strong|bring|hungry
+H: تدريب على الجمل
+E: اقرأ الجمل بصوت عالٍ.
+S: The strong king sang a long song.
+S: I am hungry and bring food with me.
+S: The bird with the long wing can fly high.
+H: تمارين
+E: اختر الكلمة المختلفة في النطق من كل مجموعة.
+W: sing|long|sin
+W: finger|longer|moon
+W: nice|song|finger
+E: اقرأ الأزواج المتقاربة بصوت عالٍ.
+W: sin|sing
+W: win|wing
+W: ran|rang
+W: bag|bang
+W: log|long
+Q: اختر الكلمة المختلفة في النطق: sing, long, sin|sin|sing|long
+Q: اختر الكلمة المختلفة في النطق: finger, longer, moon|moon|finger|longer
+Q: اختر الكلمة المختلفة في النطق: nice, song, finger|nice|song|finger
+Q: من أين يخرج الهواء عند نطق /ŋ/؟|من الأنف|من الفم فقط|لا يخرج هواء
+Q: أي جزء من اللسان يعمل عند نطق /ŋ/؟|مؤخرة اللسان|طرف اللسان|جانب اللسان فقط
+Q: أي كلمة تنتهي بالصوت /ŋ/؟|wing|win|sin
+Q: في أي كلمة يُسمع /g/ بعد /ŋ/؟|finger|sing|wing
+Q: أين يأتي الصوت /ŋ/؟|في آخر المقطع|في أول الكلمة دائمًا|في أول المقطع دائمًا
+Q: Which word has the sound /ŋ/?|bang|bag|ran
+Q: الصوت /n/ يُنطق بمقدمة اللسان، أما /ŋ/ فيُنطق|بمؤخرة اللسان|بالشفتين|بالأسنان
+@17|Nasal Sounds /m/ and /n/|الأصوات الأنفية /m/ و /n/
+H: ما هي الأصوات الأنفية؟
+E: الصوتان /m/ و /n/ صوتان ساكنان أنفيان.
+E: أي أن الهواء يخرج من الأنف وليس من الفم.
+E: صوت /m/ يُنطق والشفتان مغلقتان.
+E: صوت /n/ يُنطق بلمس اللسان خلف الأسنان.
+H: نطق صوت /m/
+E: الشفتان: مغلقتان تماماً.
+E: الأسنان: لا تُستخدم.
+E: الهواء: يخرج من الأنف.
+E: الصوت: الحبال الصوتية تهتز (صوت مجهور).
+E: قل ممم واشعر بالاهتزاز في أنفك.
+H: نطق صوت /n/
+E: الشفتان: مفتوحتان.
+E: اللسان: يلمس اللثة خلف الأسنان العلوية.
+E: الهواء: يخرج من الأنف.
+E: الصوت: الحبال الصوتية تهتز.
+E: قل ننن ولاحظ موضع اللسان.
+W: mode|neck
+H: الفرق بين /m/ و /n/
+E: الشفتان: في /m/ مغلقتان، وفي /n/ مفتوحتان.
+E: اللسان: في /m/ منخفض، وفي /n/ يلمس اللثة خلف الأسنان العلوية.
+E: الهواء: يخرج من الأنف في الصوتين.
+E: اهتزاز الصوت: موجود في الصوتين.
+H: تدريب الكلمات
+E: كلمات فيها صوت /m/، قلها بصوت عالٍ:
+W: man|moon|milk|map
+W: time|name|home|smile
+E: كلمات فيها صوت /n/، قلها بصوت عالٍ:
+W: nose|net|sun|ten
+W: nice|pen|run|can
+H: قارن بين الأصوات
+E: انطق المجموعات التالية ولاحظ الفرق:
+W: man|moon|milk
+W: nose|net|night
+W: ram|ran
+W: sum|sun
+H: تدريب الجمل
+S: The man has a map.
+S: The sun is in the sky.
+S: The moon is nice tonight.
+S: I ran to the mall.
+S: My name is Sam.
+H: قصة صوتية للتدريب
+E: اقرأ القصة بصوت عالٍ:
+S: Sam is a nice man.
+S: He has a map and a pen.
+S: In the morning, he runs in the garden.
+S: At night, he sees the moon and smiles.
+Q: أي كلمة تختلف في صوت بدايتها؟|Nice|Moon|Milk
+Q: أي كلمة تبدأ بصوت مختلف عن الأخريين؟|Might|Night|Neck
+Q: أي كلمة تختلف في صوت نهايتها؟|Foam|Fun|Spoon
+Q: من أين يخرج الهواء عند نطق /m/ و /n/؟|من الأنف|من الفم فقط|لا يخرج هواء
+Q: كيف تكون الشفتان عند نطق /m/؟|مغلقتين تماماً|مفتوحتين|مدورتين ومفتوحتين
+Q: أين يكون اللسان عند نطق /n/؟|يلمس اللثة خلف الأسنان العلوية|منخفضاً في أسفل الفم|بين الأسنان
+Q: أي كلمة تنتهي بصوت /m/؟|sum|sun|ran
+Q: أي كلمة تبدأ بصوت /n/؟|net|map|moon
+Q: هل تهتز الحبال الصوتية في /m/ و /n/؟|نعم في الصوتين|في /m/ فقط|في /n/ فقط
+@18|Silent Letters (t, b, g, k, w)|الحروف الصامتة (t, b, g, k, w)
+H: ما هو الحرف الصامت؟
+E: الحرف الصامت حرف يظهر في كتابة الكلمة لكنه لا يُنطق.
+E: ليس له صوت.
+E: يفيد في الإملاء وليس في النطق.
+E: الحروف الصامتة شائعة جداً في الإنكليزية.
+H: حرف T الصامت
+E: استمع وكرر، ولاحظ أن حرف t لا يُنطق بصوته المعتاد:
+W: listen|fasten|castle
+W: whistle|match|watch
+H: حرف B الصامت
+E: لا ننطق حرف b في هذه الكلمات:
+W: bomb|comb|lamb
+W: climb|thumb|dumb
+H: حرف G الصامت
+E: حرف g صامت قبل حرف n.
+E: النمط: gn في أول الكلمة أو في آخرها.
+W: gnome|gnat|gnaw
+W: sign|design|foreign
+H: حرف K الصامت
+E: حرف k صامت قبل n في أول الكلمة.
+E: النمط: kn في بداية الكلمة.
+W: know|knife|knee
+W: knock|knight
+H: حرف W الصامت
+E: لا ننطق حرف w في هذه الكلمات التي تبدأ بـ wr:
+W: write|wrong|wrap
+W: wrist|wreck
+H: تدريب الجمل
+E: اقرأ الجمل بصوت عالٍ وانتبه للحروف الصامتة:
+S: I know the answer.
+S: She listens carefully.
+S: He wrote a letter.
+Q: أي كلمة فيها حرف k صامت؟|know|cat|kite
+Q: أي كلمة فيها حرف w صامت؟|write|wet|window
+Q: أي كلمة فيها حرف g صامت؟|sign|giant|go
+Q: أي كلمة فيها حرف b صامت؟|climb|boy|book
+Q: أي كلمة فيها حرف t صامت؟|listen|fast|ten
+Q: ما هو الحرف الصامت؟|حرف يُكتب ولا يُنطق|حرف يُنطق ولا يُكتب|حرف يُنطق مرتين
+Q: ما الحرف الصامت في كلمة lamb؟|b|l|m
+Q: ما الحرف الصامت في كلمة wrist؟|w|r|t
+Q: متى يكون حرف k صامتاً؟|قبل n في أول الكلمة|في آخر كل كلمة|قبل a دائماً
+@19|Plural Endings /s/, /z/, /iz/|نطق نهايات الجمع /s/ و /z/ و /iz/
+H: نهاية الجمع لها ثلاثة أصوات
+E: نهاية الجمع s أو es تُنطق بإحدى ثلاث طرق:
+E: /s/ أو /z/ أو /iz/.
+E: الصوت الأخير في الكلمة المفردة هو الذي يحدد الطريقة.
+H: صوت /s/
+E: ننطق /s/ بعد الأصوات المهموسة (التي لا تهتز معها الحبال الصوتية) مثل /p/ و /t/ و /k/ و /f/.
+W: cats|fats|clicks
+H: صوت /z/
+E: ننطق /z/ بعد الأصوات المجهورة (التي تهتز معها الحبال الصوتية) مثل /g/ و /b/ و /r/، وبعد حروف العلة.
+W: dogs|bags|chairs
+H: صوت /iz/
+E: ننطق /iz/ بعد أصوات الصفير مثل /s/ و /z/ و /ʃ/ و /tʃ/ و /dʒ/.
+E: هنا تضيف النهاية مقطعاً جديداً إلى الكلمة.
+W: watches|dishes|buses
+H: مقارنة سريعة
+E: اقرأ كل صف وقارن بين النهايات الثلاث:
+W: cats|dogs|watches
+W: clicks|bags|dishes
+W: fats|chairs|buses
+Q: الكلمات dogs, bags, chairs تنتهي بصوت ...|/z/|/s/|/iz/
+Q: الكلمات cats, fats, clicks تنتهي بصوت ...|/s/|/z/|/iz/
+Q: الكلمات watches, dishes, buses تنتهي بصوت ...|/iz/|/s/|/z/
+Q: كيف تُنطق نهاية كلمة cats؟|/s/|/z/|/iz/
+Q: كيف تُنطق نهاية كلمة dogs؟|/z/|/s/|/iz/
+Q: كيف تُنطق نهاية كلمة dishes؟|/iz/|/s/|/z/
+Q: أي كلمة تنتهي بصوت /iz/؟|buses|bags|cats
+Q: أي كلمة تنتهي بصوت /z/؟|chairs|clicks|watches
+Q: أي كلمة تنتهي بصوت /s/؟|clicks|dogs|dishes
+@20|The Past Tense with -ed|الماضي بإضافة ed
+H: القاعدة الأساسية
+E: في الأفعال المنتظمة نصنع الماضي بإضافة ed إلى أصل الفعل.
+E: أصل الفعل + ed = الماضي البسيط.
+W: work|worked
+W: play|played
+W: call|called
+W: clean|cleaned
+W: watch|watched
+H: أفعال تنتهي بحرف e
+E: إذا انتهى الفعل بحرف e نضيف d فقط.
+E: النمط: الفعل + d.
+W: love|loved
+W: like|liked
+W: live|lived
+H: أفعال تنتهي بساكن + y
+E: إذا انتهى الفعل بحرف ساكن ثم y، نقلب y إلى i ثم نضيف ed.
+E: النمط: ساكن + y تصبح ied.
+W: study|studied
+W: carry|carried
+W: hurry|hurried
+W: try|tried
+H: أفعال تنتهي بعلة + y
+E: إذا انتهى الفعل بحرف علة ثم y، لا نغيّر y.
+W: play|played
+W: enjoy|enjoyed
+H: مضاعفة الحرف الأخير
+E: في أفعال قصيرة تنتهي بساكن ثم علة ثم ساكن، نضاعف الحرف الأخير قبل ed.
+W: stop|stopped
+W: plan|planned
+W: drop|dropped
+W: rub|rubbed
+H: مراجعة
+E: قل الفعل ثم ماضيه بصوت عالٍ:
+W: work|worked
+W: stop|stopped
+W: laugh|laughed
+W: wash|washed
+Q: ما ماضي الفعل work؟|worked|workd|workied
+Q: ما ماضي الفعل love؟|loved|loveed|lovied
+Q: ما ماضي الفعل study؟|studied|studyed|studed
+Q: ما ماضي الفعل enjoy؟|enjoyed|enjoied|enjoyyed
+Q: ما ماضي الفعل stop؟|stopped|stoped|stopied
+Q: ما ماضي الفعل try؟|tried|tryed|tryd
+Q: ما ماضي الفعل plan؟|planned|planed|planied
+Q: ما ماضي الفعل like؟|liked|likeed|likked
+Q: ماذا نفعل إذا انتهى الفعل بساكن + y؟|نقلب y إلى i ونضيف ed|نضيف d فقط|نضاعف y

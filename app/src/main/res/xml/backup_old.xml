@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- مفتاح جمناي يبقى في هذا الهاتف وحده ولا يدخل في النسخ الاحتياطي -->
+<full-backup-content><exclude domain="sharedpref" path="gk.xml"/></full-backup-content>

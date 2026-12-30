@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نماذج أيقونات الشريط السفلي</title>
+<style>
+body{margin:0;background:#E9ECF2;font-family:system-ui,"IBM Plex Sans Arabic",Tahoma,sans-serif;color:#1c2540;padding:16px}
+h1{font-size:18px;margin:6px 0 14px}
+.opt{max-width:430px;margin:0 auto 22px}
+.opt h2{font-size:15px;margin:0 0 4px}.opt p{margin:0 0 8px;font-size:13px;color:#596172}
+.bar{background:#fff;border-radius:22px;box-shadow:0 6px 24px rgba(20,48,92,.14);display:flex;padding:12px 6px 10px}
+.it{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11px;color:#8B93A3;font-weight:600}
+.it.on{color:#14305C}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+/* A: flat + navy pill */
+.A .ic{width:46px;height:34px;border-radius:17px;display:grid;place-items:center;color:#8B93A3}
+.A .on .ic{background:#14305C;color:#fff}
+/* B: duotone tinted circles */
+.B .ic{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--bg);color:var(--c)}
+.B .it:not(.on) .ic{opacity:.75;transform:scale(.88)}
+.B .on .ic{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--c)}
+/* C: glass tiles with colored glyph */
+.C .ic{width:44px;height:44px;border-radius:15px;display:grid;place-items:center;color:var(--c);
+ background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(235,240,250,.9));border:1px solid rgba(20,48,92,.1);box-shadow:0 4px 10px rgba(20,48,92,.12), inset 0 1px 0 #fff}
+.C .on .ic{background:linear-gradient(145deg,#fff,var(--bg));box-shadow:0 8px 16px color-mix(in srgb,var(--c) 35%,transparent), inset 0 1px 0 #fff;transform:translateY(-4px)}
+/* D: gradient glyph, dot indicator */
+.D .ic{width:38px;height:38px;display:grid;place-items:center;position:relative}
+.D .ic svg{width:27px;height:27px;stroke:url(#g);stroke-width:2.2}
+.D .it .ic svg{stroke:#9AA3B5}
+.D .on .ic svg{stroke:var(--c);filter:drop-shadow(0 3px 4px color-mix(in srgb,var(--c) 45%,transparent))}
+.D .on .ic::after{content:"";position:absolute;bottom:-5px;width:6px;height:6px;border-radius:50%;background:var(--c)}
+</style></head><body>
+<h1>اختر شكل أيقونات الشريط السفلي</h1>
+<svg width="0" height="0"><defs>
+<symbol id="today" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="lib" viewBox="0 0 24 24"><path d="M5 4v16M10 4v16M15 5l4 15"/></symbol>
+<symbol id="dict" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></symbol>
+<symbol id="inst" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5zM7 11.5V16c3 2 7 2 10 0v-4.5"/></symbol>
+<symbol id="set" viewBox="0 0 24 24"><path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/></symbol>
+</defs></svg>
+
+<div class="opt A"><h2>أ — مسطّح بحبّة كحلية</h2><p>خطوط نظيفة؛ المختار داخل كبسولة كحلية.</p>
+<div class="bar">
+<div class="it on"><div class="ic"><svg><use href="#today"/></svg></div>اليوم</div>
+<div class="it"><div class="ic"><svg><use href="#lib"/></svg></div>المكتبة</div>
+<div class="it"><div class="ic"><svg><use href="#dict"/></svg></div>القاموس</div>
+<div class="it"><div class="ic"><svg><use href="#inst"/></svg></div>المعهد</div>
+<div class="it"><div class="ic"><svg><use href="#set"/></svg></div>الإعدادات</div></div></div>
+
+<div class="opt B"><h2>ب — دوائر ناعمة بلون كل قسم</h2><p>خلفية فاتحة ورمز ملوّن؛ المختار بإطار.</p>
+<div class="bar">
+<div class="it on" style="--c:#1F5FBF;--bg:#E3EDFB"><div class="ic"><svg><use href="#today"/></svg></div>اليوم</div>
+<div class="it" style="--c:#0F7F73;--bg:#DDF4F0"><div class="ic"><svg><use href="#lib"/></svg></div>المكتبة</div>
+<div class="it" style="--c:#B8325F;--bg:#FBE3EC"><div class="ic"><svg><use href="#dict"/></svg></div>القاموس</div>
+<div class="it" style="--c:#6A3FC6;--bg:#EBE3FA"><div class="ic"><svg><use href="#inst"/></svg></div>المعهد</div>
+<div class="it" style="--c:#4A6483;--bg:#E4EAF1"><div class="ic"><svg><use href="#set"/></svg></div>الإعدادات</div></div></div>
+
+<div class="opt C"><h2>ج — زجاجي هادئ</h2><p>بلاطات بيضاء لامعة بدون تدرجات قوية؛ المختار يرتفع بظل ملوّن.</p>
+<div class="bar">
+<div class="it on" style="--c:#1F5FBF;--bg:#DCE8FB"><div class="ic"><svg><use href="#today"/></svg></div>اليوم</div>
+<div class="it" style="--c:#0F7F73;--bg:#D5F1EC"><div class="ic"><svg><use href="#lib"/></svg></div>المكتبة</div>
+<div class="it" style="--c:#B8325F;--bg:#F9DCE7"><div class="ic"><svg><use href="#dict"/></svg></div>القاموس</div>
+<div class="it" style="--c:#6A3FC6;--bg:#E6DCF8"><div class="ic"><svg><use href="#inst"/></svg></div>المعهد</div>
+<div class="it" style="--c:#4A6483;--bg:#DEE5EE"><div class="ic"><svg><use href="#set"/></svg></div>الإعدادات</div></div></div>
+
+<div class="opt D"><h2>د — رموز ملوّنة بلا إطار</h2><p>رموز رمادية، والمختار بلون قسمه مع ظل ونقطة تحته.</p>
+<div class="bar">
+<div class="it on" style="--c:#1F5FBF"><div class="ic"><svg><use href="#today"/></svg></div>اليوم</div>
+<div class="it" style="--c:#0F7F73"><div class="ic"><svg><use href="#lib"/></svg></div>المكتبة</div>
+<div class="it" style="--c:#B8325F"><div class="ic"><svg><use href="#dict"/></svg></div>القاموس</div>
+<div class="it" style="--c:#6A3FC6"><div class="ic"><svg><use href="#inst"/></svg></div>المعهد</div>
+<div class="it" style="--c:#4A6483"><div class="ic"><svg><use href="#set"/></svg></div>الإعدادات</div></div></div>
+</body></html>

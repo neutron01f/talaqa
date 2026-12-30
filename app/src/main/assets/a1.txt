@@ -1,0 +1,630 @@
+@التعارف|فعل الكون: am / is / are
+G: نستعمل am مع I، و is مع he / she / it، و are مع you / we / they.
+W: name|اسم
+W: from|من
+W: live|يسكن
+W: job|عمل
+W: student|طالب
+W: happy|سعيد
+W: nice|لطيف
+W: meet|يلتقي
+S: My name is Sami.|اسمي سامي.
+S: I am from Iraq.|أنا من العراق.
+S: I live in Baghdad.|أسكن في بغداد.
+S: She is a student.|هي طالبة.
+S: We are happy today.|نحن سعداء اليوم.
+S: Nice to meet you.|سررت بلقائك.
+R: Hello. My name is Sami. I am from Iraq. I live in Baghdad. I am a student. My friend is Omar. He is from Basra. We are happy.
+Q: Where is Sami from?|Iraq|Egypt|Jordan
+Q: Who is from Basra?|Omar|Sami|The teacher
+Q: Sami is a ...|student|doctor|driver
+T: عرّف بنفسك بصوت عالٍ لمدة دقيقة: اسمك، من أين أنت، أين تسكن.
+@عائلتي|ضمائر الملكية: my / your / his / her
+G: my لي، your لك، his له، her لها. تأتي قبل الاسم مباشرة: my father.
+W: father|أب
+W: mother|أم
+W: brother|أخ
+W: sister|أخت
+W: young|صغير السن
+W: old|كبير السن
+W: kind|طيب
+W: together|معًا
+S: This is my family.|هذه عائلتي.
+S: His name is Ali.|اسمه علي.
+S: Her mother is a teacher.|أمها معلمة.
+S: My brother is young.|أخي صغير.
+S: Your father is very kind.|أبوك طيب جدًا.
+S: We eat together.|نأكل معًا.
+R: This is my family. My father is a driver. His name is Karim. My mother is a teacher. Her name is Huda. My sister is young. We eat together every night.
+Q: What is the father's job?|A driver|A teacher|A doctor
+Q: Who is Huda?|The mother|The sister|The friend
+Q: When do they eat together?|Every night|Every Friday|Every morning
+T: صف عائلتك: من هم، أسماؤهم، وعملهم.
+@هذا وذاك|this / that / these / those
+G: this للقريب المفرد، that للبعيد المفرد، these للقريب الجمع، those للبعيد الجمع.
+W: book|كتاب
+W: phone|هاتف
+W: key|مفتاح
+W: chair|كرسي
+W: new|جديد
+W: here|هنا
+W: there|هناك
+W: what|ماذا
+S: What is this?|ما هذا؟
+S: This is my new phone.|هذا هاتفي الجديد.
+S: That is a chair.|ذاك كرسي.
+S: These are my keys.|هذه مفاتيحي.
+S: Those books are old.|تلك الكتب قديمة.
+S: The phone is here.|الهاتف هنا.
+R: This is my room. That is my bed. These are my books. Those are old chairs. My new phone is here on the table. My keys are there, near the door.
+Q: Where is the phone?|On the table|On the bed|Near the door
+Q: Where are the keys?|Near the door|In the bag|On the chair
+Q: The chairs are ...|old|new|small
+T: أشر إلى خمسة أشياء حولك وقل ما هي بالإنكليزية.
+@روتيني اليومي|المضارع البسيط
+G: للعادات: I wake up. ومع he / she نضيف s للفعل: He wakes up.
+W: wake up|يستيقظ
+W: wash|يغسل
+W: breakfast|فطور
+W: work|يعمل
+W: study|يدرس
+W: sleep|ينام
+W: early|مبكرًا
+W: every day|كل يوم
+S: I wake up early.|أستيقظ مبكرًا.
+S: I wash my face.|أغسل وجهي.
+S: He eats breakfast at seven.|يتناول الفطور في السابعة.
+S: She works every day.|هي تعمل كل يوم.
+S: I study English at night.|أدرس الإنكليزية ليلًا.
+S: We sleep at ten.|ننام في العاشرة.
+R: Ahmed wakes up early. He washes his face and eats breakfast. He goes to work at eight. In the evening he studies English. He sleeps at eleven.
+Q: When does Ahmed go to work?|At eight|At seven|At eleven
+Q: What does he study?|English|Math|Science
+Q: He wakes up ...|early|late|at noon
+T: احكِ ماذا تفعل من الصباح حتى النوم.
+@الوقت|السؤال عن الساعة
+G: What time is it? ونجيب: It is five o'clock. و half past للنصف، و quarter للربع.
+W: time|وقت
+W: hour|ساعة
+W: minute|دقيقة
+W: half|نصف
+W: quarter|ربع
+W: morning|صباح
+W: evening|مساء
+W: late|متأخر
+S: What time is it?|كم الساعة؟
+S: It is half past six.|الساعة السادسة والنصف.
+S: The lesson starts at nine.|يبدأ الدرس في التاسعة.
+S: I am late.|أنا متأخر.
+S: See you in the evening.|أراك في المساء.
+S: Wait five minutes, please.|انتظر خمس دقائق من فضلك.
+R: The shop opens at nine in the morning. It closes at half past ten at night. On Friday it opens late, at four in the evening.
+Q: When does the shop open?|At nine|At four|At ten
+Q: When does it open late?|On Friday|On Sunday|Every day
+Q: It closes at ...|half past ten|nine|four
+T: انظر إلى الساعة خمس مرات اليوم وقل الوقت بالإنكليزية.
+@الطعام|some / any
+G: some في الجملة المثبتة، و any في النفي والسؤال.
+W: bread|خبز
+W: rice|رز
+W: chicken|دجاج
+W: vegetables|خضروات
+W: fruit|فاكهة
+W: water|ماء
+W: hungry|جائع
+W: thirsty|عطشان
+S: I am hungry.|أنا جائع.
+S: I want some water.|أريد بعض الماء.
+S: Do you have any bread?|هل عندك خبز؟
+S: There is not any milk.|لا يوجد حليب.
+S: We have rice and chicken.|عندنا رز ودجاج.
+S: Fruit is good for you.|الفاكهة مفيدة لك.
+R: Sara is hungry. In the kitchen there is some rice and some chicken. There are some vegetables too. There is not any bread, so she goes to the shop.
+Q: Why does Sara go to the shop?|To get bread|To get rice|To get water
+Q: Is there any chicken?|Yes|No|Only fish
+Q: Sara is ...|hungry|tired|cold
+T: قل ماذا أكلت اليوم وماذا تحب أن تأكل.
+@أحب ولا أحب|like + اسم أو فعل بـ ing
+G: I like tea. وللفعل: I like reading. وللنفي: I do not like. ومع he / she: does not.
+W: like|يحب
+W: love|يعشق
+W: tea|شاي
+W: coffee|قهوة
+W: football|كرة القدم
+W: swimming|السباحة
+W: music|موسيقى
+W: favourite|المفضل
+S: I like tea.|أحب الشاي.
+S: I do not like coffee.|لا أحب القهوة.
+S: He likes playing football.|يحب لعب كرة القدم.
+S: Do you like swimming?|هل تحب السباحة؟
+S: My favourite food is fish.|طعامي المفضل السمك.
+S: She does not like noise.|هي لا تحب الضجيج.
+R: Noor likes reading and drawing. She does not like football. Her brother loves football and plays every Friday. Noor's favourite drink is tea.
+Q: What does Noor not like?|Football|Reading|Tea
+Q: When does her brother play?|Every Friday|Every day|On Monday
+Q: Noor's favourite drink is ...|tea|coffee|milk
+T: اذكر ثلاثة أشياء تحبها واثنين لا تحبهما.
+@البيت|there is / there are
+G: there is للمفرد، و there are للجمع.
+W: kitchen|مطبخ
+W: bedroom|غرفة نوم
+W: bathroom|حمام
+W: garden|حديقة
+W: window|نافذة
+W: small|صغير
+W: big|كبير
+W: clean|نظيف
+S: There is a big garden.|توجد حديقة كبيرة.
+S: There are two bedrooms.|توجد غرفتا نوم.
+S: The kitchen is small.|المطبخ صغير.
+S: Is there a bathroom here?|هل يوجد حمام هنا؟
+S: Open the window, please.|افتح النافذة من فضلك.
+S: My room is clean.|غرفتي نظيفة.
+R: Our house is not big. There are three rooms and a small kitchen. There is a garden with two trees. I like my room because there is a big window.
+Q: How many rooms are there?|Three|Two|Five
+Q: What is in the garden?|Two trees|A car|A pool
+Q: Why does the writer like the room?|It has a big window|It is very big|It is new
+T: صف بيتك غرفة غرفة.
+@أين الشيء؟|in / on / under / next to / behind
+G: in داخل، on فوق، under تحت، next to بجانب، behind خلف.
+W: in|في
+W: on|على
+W: under|تحت
+W: next to|بجانب
+W: behind|خلف
+W: bag|حقيبة
+W: box|صندوق
+W: where|أين
+S: Where is my bag?|أين حقيبتي؟
+S: It is under the bed.|إنها تحت السرير.
+S: The pen is in the box.|القلم في الصندوق.
+S: The shop is next to the school.|المحل بجانب المدرسة.
+S: The car is behind the house.|السيارة خلف البيت.
+S: Your phone is on the chair.|هاتفك على الكرسي.
+R: I cannot find my keys. They are not on the table and not in my bag. My sister looks under the bed. The keys are behind the door.
+Q: Where are the keys?|Behind the door|Under the bed|On the table
+Q: Who helps?|The sister|The father|The friend
+Q: Are the keys in the bag?|No|Yes|Maybe
+T: ضع شيئًا في أماكن مختلفة وقل أين هو كل مرة.
+@القدرة|can / cannot
+G: can تعني يستطيع، وبعدها الفعل بلا إضافة: He can swim.
+W: can|يستطيع
+W: speak|يتكلم
+W: drive|يقود
+W: cook|يطبخ
+W: swim|يسبح
+W: help|يساعد
+W: a little|قليلًا
+W: well|جيدًا
+S: I can speak a little English.|أستطيع التكلم بالإنكليزية قليلًا.
+S: Can you help me?|هل يمكنك مساعدتي؟
+S: He cannot drive.|لا يستطيع القيادة.
+S: She cooks very well.|هي تطبخ جيدًا جدًا.
+S: Can you say that again?|هل يمكنك قول ذلك مرة أخرى؟
+S: I cannot understand.|لا أستطيع الفهم.
+R: Mustafa can drive and he can cook a little. He cannot swim. His wife can swim very well. She helps him on Friday at the pool.
+Q: What can Mustafa not do?|Swim|Drive|Cook
+Q: Who swims well?|His wife|His son|Mustafa
+Q: When does she help him?|On Friday|On Monday|At night
+T: قل خمسة أشياء تستطيعها وثلاثة لا تستطيعها.
+@ماذا تفعل الآن؟|المضارع المستمر
+G: للذي يحدث الآن: am / is / are + الفعل بـ ing.
+W: now|الآن
+W: reading|يقرأ الآن
+W: writing|يكتب الآن
+W: watching|يشاهد الآن
+W: waiting|ينتظر الآن
+W: talking|يتحدث الآن
+W: busy|مشغول
+W: quiet|هادئ
+S: What are you doing?|ماذا تفعل؟
+S: I am reading a book.|أنا أقرأ كتابًا.
+S: She is talking on the phone.|هي تتحدث بالهاتف.
+S: They are waiting for the bus.|هم ينتظرون الحافلة.
+S: I am busy now.|أنا مشغول الآن.
+S: Be quiet, the baby is sleeping.|اهدأ، الطفل نائم.
+R: It is evening. Father is watching the news. Mother is cooking dinner. Ali is writing his homework and his sister is talking to her friend.
+Q: What is mother doing?|Cooking|Watching|Writing
+Q: Who is writing?|Ali|His sister|Father
+Q: It is ...|evening|morning|noon
+T: انظر حولك وقل ماذا يفعل كل شخص الآن.
+@في السوق|how much / how many
+G: how much للسعر ولما لا يعد، و how many لما يعد.
+W: price|سعر
+W: cheap|رخيص
+W: expensive|غالٍ
+W: buy|يشتري
+W: sell|يبيع
+W: money|مال
+W: shirt|قميص
+W: size|قياس
+S: How much is this shirt?|بكم هذا القميص؟
+S: It is too expensive.|إنه غالٍ جدًا.
+S: Do you have a cheaper one?|هل عندك أرخص؟
+S: I will take it.|سآخذه.
+S: What size do you want?|أي قياس تريد؟
+S: How many do you need?|كم واحدًا تحتاج؟
+R: Zainab wants to buy a shirt. The blue shirt is twenty dollars. It is expensive. The white shirt is cheap, only eight dollars, so she buys two.
+Q: How much is the blue shirt?|Twenty dollars|Eight dollars|Two dollars
+Q: Which one does she buy?|The white one|The blue one|None
+Q: How many does she buy?|Two|One|Eight
+T: مثّل حوار شراء: اسأل عن السعر والقياس ثم اشترِ.
+@الاتجاهات|صيغة الأمر
+G: لإعطاء التعليمات نبدأ بالفعل مباشرة: Go straight. Turn left.
+W: left|يسار
+W: right|يمين
+W: straight|إلى الأمام
+W: turn|انعطف
+W: street|شارع
+W: near|قريب
+W: far|بعيد
+W: corner|زاوية
+S: Excuse me, where is the bank?|عفوًا، أين المصرف؟
+S: Go straight and turn left.|اذهب للأمام ثم انعطف يسارًا.
+S: It is on the corner.|إنه عند الزاوية.
+S: Is it far from here?|هل هو بعيد من هنا؟
+S: No, it is very near.|لا، إنه قريب جدًا.
+S: Thank you for your help.|شكرًا لمساعدتك.
+R: The library is not far. Go straight along this street. Turn right at the school. The library is on the left, next to a small park.
+Q: Where do you turn right?|At the school|At the park|At the bank
+Q: The library is next to ...|a park|a bank|a market
+Q: Is the library far?|No|Yes|Very far
+T: صف الطريق من بيتك إلى أقرب محل.
+@الطقس والفصول|it is + صفة
+G: للطقس نستعمل it: It is hot. It is raining.
+W: weather|طقس
+W: hot|حار
+W: cold|بارد
+W: rain|مطر
+W: wind|ريح
+W: summer|صيف
+W: winter|شتاء
+W: spring|ربيع
+S: How is the weather today?|كيف الطقس اليوم؟
+S: It is very hot.|الجو حار جدًا.
+S: It is raining now.|إنها تمطر الآن.
+S: I love spring.|أحب الربيع.
+S: Take your coat, it is cold.|خذ معطفك، الجو بارد.
+S: Summer is long in Iraq.|الصيف طويل في العراق.
+R: In Iraq the summer is very hot and long. Winter is short and sometimes cold. People love spring because the weather is nice and the gardens are green.
+Q: How is summer in Iraq?|Hot and long|Cold and short|Rainy
+Q: Why do people love spring?|The weather is nice|It is very hot|It snows
+Q: Winter is ...|short|long|hot
+T: صف طقس اليوم والفصل الذي تحبه ولماذا.
+@أمس|الماضي لفعل الكون: was / were
+G: was مع I / he / she / it، و were مع you / we / they.
+W: yesterday|أمس
+W: was|كان
+W: were|كانوا
+W: tired|متعب
+W: at home|في البيت
+W: last week|الأسبوع الماضي
+W: ill|مريض
+W: fine|بخير
+S: Where were you yesterday?|أين كنت أمس؟
+S: I was at home.|كنت في البيت.
+S: She was ill last week.|كانت مريضة الأسبوع الماضي.
+S: We were very tired.|كنا متعبين جدًا.
+S: The film was good.|كان الفيلم جيدًا.
+S: Now I am fine.|الآن أنا بخير.
+R: Yesterday was Friday. I was at home with my family. My uncle and his children were with us. The food was great and we were all happy.
+Q: What day was yesterday?|Friday|Saturday|Sunday
+Q: Who visited?|The uncle|The teacher|The neighbour
+Q: How was the food?|Great|Bad|Cold
+T: احكِ أين كنت أمس ومع من.
+@ماذا فعلت؟|الماضي البسيط المنتظم: +ed
+G: أغلب الأفعال نضيف لها ed: play ← played، visit ← visited.
+W: visited|زار
+W: played|لعب
+W: watched|شاهد
+W: cleaned|نظّف
+W: walked|مشى
+W: cooked|طبخ
+W: finished|أنهى
+W: started|بدأ
+S: I visited my grandfather.|زرت جدي.
+S: We watched a match.|شاهدنا مباراة.
+S: She cooked a delicious meal.|طبخت وجبة لذيذة.
+S: He finished his work early.|أنهى عمله مبكرًا.
+S: They walked to the park.|مشوا إلى الحديقة.
+S: The class started at eight.|بدأ الصف في الثامنة.
+R: Last Thursday Hassan finished work early. He walked to the market and then visited his friend. They played chess and watched a match. He returned home at ten.
+Q: Where did Hassan walk?|To the market|To the school|To the hospital
+Q: What did they play?|Chess|Football|Cards
+Q: When did he return?|At ten|At eight|At noon
+T: احكِ ثلاثة أشياء فعلتها الأسبوع الماضي.
+@أفعال الماضي الشاذة|went / ate / saw
+G: بعض الأفعال تتغير: go ← went، eat ← ate، see ← saw، have ← had، buy ← bought.
+W: went|ذهب
+W: ate|أكل
+W: saw|رأى
+W: bought|اشترى
+W: had|كان عنده
+W: came|جاء
+W: took|أخذ
+W: made|صنع
+S: I went to Karbala.|ذهبت إلى كربلاء.
+S: We ate fish by the river.|أكلنا السمك قرب النهر.
+S: He saw a big bird.|رأى طائرًا كبيرًا.
+S: She bought a new bag.|اشترت حقيبة جديدة.
+S: My friend came late.|جاء صديقي متأخرًا.
+S: I took many photos.|التقطت صورًا كثيرة.
+R: Last month we went to the north. We saw mountains and rivers. We ate good food and my father bought apples. I took many photos and we had a great time.
+Q: Where did they go?|To the north|To the south|To the sea
+Q: What did the father buy?|Apples|Fish|Photos
+Q: What did they see?|Mountains and rivers|The sea|A desert
+T: احكِ عن رحلة قمت بها.
+@السؤال بالماضي|did / didn't
+G: للسؤال والنفي نستعمل did ويرجع الفعل لأصله: Did you go? I did not go.
+W: did|للسؤال بالماضي
+W: call|يتصل
+W: send|يرسل
+W: message|رسالة
+W: forget|ينسى
+W: remember|يتذكر
+W: why|لماذا
+W: because|لأن
+S: Did you call your mother?|هل اتصلت بأمك؟
+S: I did not forget.|لم أنسَ.
+S: Why did you leave early?|لماذا غادرت مبكرًا؟
+S: Because I was tired.|لأنني كنت متعبًا.
+S: Did he send the message?|هل أرسل الرسالة؟
+S: I do not remember.|لا أتذكر.
+R: Omar did not come to class yesterday. His teacher called him. Omar was ill. He did not send a message because his phone was broken.
+Q: Why did Omar not come?|He was ill|He was busy|He forgot
+Q: Who called him?|The teacher|His friend|His father
+Q: Why no message?|His phone was broken|He forgot|He was asleep
+T: اسأل نفسك خمسة أسئلة عن أمس وأجب عنها.
+@المستقبل|going to / will
+G: going to لخطة قررتها، و will لقرار الآن أو لوعد.
+W: tomorrow|غدًا
+W: next|القادم
+W: plan|خطة
+W: travel|يسافر
+W: will|سوف
+W: going to|سـ (ناوٍ)
+W: soon|قريبًا
+W: promise|يعد
+S: I am going to travel next month.|سأسافر الشهر القادم.
+S: What are you going to do tomorrow?|ماذا ستفعل غدًا؟
+S: I will call you soon.|سأتصل بك قريبًا.
+S: I will not be late.|لن أتأخر.
+S: We are going to study together.|سندرس معًا.
+S: I promise I will try.|أعدك أنني سأحاول.
+R: Tomorrow Rana is going to start a new job. She is going to wake up early. She will take the bus. She says she will call her mother after work.
+Q: What starts tomorrow?|A new job|A new school|A trip
+Q: How will she go?|By bus|By car|On foot
+Q: Who will she call?|Her mother|Her boss|Her sister
+T: اذكر خطتك ليوم غد من الصباح إلى الليل.
+@المقارنة|أكبر: bigger / more
+G: للقصيرة نضيف er: bigger. وللطويلة more: more important. ثم than.
+W: than|مِن (للمقارنة)
+W: faster|أسرع
+W: taller|أطول
+W: better|أفضل
+W: worse|أسوأ
+W: easier|أسهل
+W: important|مهم
+W: difficult|صعب
+S: Baghdad is bigger than Najaf.|بغداد أكبر من النجف.
+S: English is easier than you think.|الإنكليزية أسهل مما تظن.
+S: My brother is taller than me.|أخي أطول مني.
+S: Health is more important than money.|الصحة أهم من المال.
+S: Today is better than yesterday.|اليوم أفضل من أمس.
+S: This exam was more difficult.|كان هذا الامتحان أصعب.
+R: I have two ways to go to work. The bus is cheaper than a taxi, but the taxi is faster. In summer the bus is worse because it is hotter.
+Q: Which is cheaper?|The bus|The taxi|Both the same
+Q: Which is faster?|The taxi|The bus|Walking
+Q: Why is the bus worse in summer?|It is hotter|It is slower|It is expensive
+T: قارن بين شيئين تعرفهما بخمس جمل.
+@الأفضل|the biggest / the most
+G: للأعلى: the + est للقصيرة، و the most للطويلة.
+W: best|الأفضل
+W: biggest|الأكبر
+W: longest|الأطول
+W: most|الأكثر
+W: world|العالم
+W: country|بلد
+W: river|نهر
+W: famous|مشهور
+S: He is my best friend.|هو أعز أصدقائي.
+S: This is the longest day.|هذا أطول يوم.
+S: Which is the biggest city?|ما أكبر مدينة؟
+S: The Tigris is a famous river.|دجلة نهر مشهور.
+S: It is the most beautiful place.|إنه أجمل مكان.
+S: My country is the best to me.|بلدي هو الأفضل عندي.
+R: Iraq has two great rivers, the Tigris and the Euphrates. The Euphrates is the longest. Baghdad is the biggest city and it is famous for its history.
+Q: Which river is the longest?|The Euphrates|The Tigris|The Nile
+Q: What is Baghdad?|The biggest city|A river|A small village
+Q: It is famous for its ...|history|snow|sea
+T: تكلم عن أفضل صديق وأجمل مكان تعرفه.
+@عند الطبيب|have / should
+G: I have a headache. وللنصيحة should: You should rest.
+W: headache|صداع
+W: fever|حمى
+W: cough|سعال
+W: medicine|دواء
+W: rest|يرتاح
+W: should|ينبغي
+W: doctor|طبيب
+W: pain|ألم
+S: I have a bad headache.|عندي صداع شديد.
+S: What is wrong?|ما بك؟
+S: You should see a doctor.|ينبغي أن ترى طبيبًا.
+S: Take this medicine twice a day.|خذ هذا الدواء مرتين يوميًا.
+S: You should not go to work.|لا ينبغي أن تذهب للعمل.
+S: I feel better now.|أشعر بتحسن الآن.
+R: Ali has a fever and a cough. The doctor says he should rest for two days, drink warm water and take medicine. He should not play outside.
+Q: What does Ali have?|A fever and a cough|A broken hand|Toothache
+Q: How long should he rest?|Two days|A week|One hour
+Q: What should he drink?|Warm water|Cold juice|Coffee
+T: مثّل حوارًا بين مريض وطبيب.
+@في المطعم|I would like
+G: للطلب المهذب: I would like... أو Can I have...?
+W: menu|قائمة الطعام
+W: order|يطلب
+W: would like|أودّ
+W: bill|الحساب
+W: delicious|لذيذ
+W: soup|شوربة
+W: salad|سلطة
+W: enough|يكفي
+S: Can I see the menu, please?|هل أرى قائمة الطعام؟
+S: I would like some soup.|أود بعض الشوربة.
+S: Are you ready to order?|هل أنت مستعد للطلب؟
+S: The food is delicious.|الطعام لذيذ.
+S: That is enough, thank you.|هذا يكفي، شكرًا.
+S: Can we have the bill?|هل لنا بالحساب؟
+R: Two friends go to a restaurant. One would like fish and salad. The other orders soup and bread. The food is delicious. At the end they ask for the bill and pay together.
+Q: What does the other friend order?|Soup and bread|Fish|Chicken
+Q: How is the food?|Delicious|Bad|Cold
+Q: Who pays?|Both of them|One of them|Nobody
+T: اطلب وجبة كاملة كأنك في مطعم.
+@العمل|always / usually / sometimes / never
+G: ظروف التكرار تأتي قبل الفعل: I always pray. وبعد فعل الكون.
+W: always|دائمًا
+W: usually|عادة
+W: sometimes|أحيانًا
+W: never|أبدًا
+W: office|مكتب
+W: meeting|اجتماع
+W: manager|مدير
+W: tired|متعب
+S: I usually start at eight.|أبدأ عادة في الثامنة.
+S: We sometimes have a meeting.|أحيانًا يكون عندنا اجتماع.
+S: He is never late.|لا يتأخر أبدًا.
+S: My manager is always busy.|مديري مشغول دائمًا.
+S: How often do you travel?|كم مرة تسافر؟
+S: I work in a small office.|أعمل في مكتب صغير.
+R: Maryam works in an office. She usually arrives early and she is never late. On Sunday there is always a meeting. Sometimes she works at home.
+Q: When is the meeting?|On Sunday|On Friday|Every day
+Q: Is Maryam late?|Never|Always|Sometimes
+Q: Where does she sometimes work?|At home|At school|In a shop
+T: قل ماذا تفعل دائمًا وعادة وأحيانًا ولا تفعله أبدًا.
+@على الهاتف|could you...?
+G: could أكثر تهذيبًا من can: Could you repeat that?
+W: could|هل يمكن
+W: repeat|يكرر
+W: slowly|ببطء
+W: later|لاحقًا
+W: number|رقم
+W: hold on|انتظر
+W: hear|يسمع
+W: speaking|المتكلم
+S: Hello, this is Sami speaking.|مرحبًا، معك سامي.
+S: Could you speak slowly, please?|هل يمكنك التكلم ببطء؟
+S: I cannot hear you well.|لا أسمعك جيدًا.
+S: Hold on a moment.|انتظر لحظة.
+S: Can I call you later?|هل أتصل بك لاحقًا؟
+S: What is your phone number?|ما رقم هاتفك؟
+R: Sami calls a hotel. He asks for a room for two nights. He cannot hear well, so he asks the man to repeat the price slowly. He will call again later.
+Q: Who does Sami call?|A hotel|A doctor|A school
+Q: How many nights?|Two|Three|One
+Q: Why repeat?|He cannot hear well|He forgot|He is busy
+T: مثّل مكالمة هاتفية كاملة من التحية إلى الوداع.
+@السفر|have to
+G: have to تعني يجب، ومع he / she: has to.
+W: passport|جواز سفر
+W: ticket|تذكرة
+W: flight|رحلة طيران
+W: luggage|أمتعة
+W: have to|يجب
+W: arrive|يصل
+W: leave|يغادر
+W: gate|بوابة
+S: You have to show your passport.|يجب أن تظهر جوازك.
+S: When does the flight leave?|متى تغادر الرحلة؟
+S: We arrive at six.|نصل في السادسة.
+S: Where is gate four?|أين البوابة أربعة؟
+S: This is my luggage.|هذه أمتعتي.
+S: I have to buy a ticket.|يجب أن أشتري تذكرة.
+R: Huda has to be at the airport at five. She has two bags. Her flight leaves at seven from gate three. She has to show her passport and ticket.
+Q: When does the flight leave?|At seven|At five|At three
+Q: Which gate?|Three|Five|Seven
+Q: How many bags?|Two|One|Three
+T: تخيل أنك في المطار واسأل ثلاثة أسئلة.
+@تجاربي|المضارع التام: have + التصريف الثالث
+G: لتجربة حدثت دون تحديد وقت: I have visited Basra. و ever للسؤال.
+W: ever|سبق أن
+W: already|بالفعل
+W: yet|بعد
+W: been|كان/ذهب
+W: seen|رأى (ثالث)
+W: eaten|أكل (ثالث)
+W: experience|تجربة
+W: once|مرة
+S: Have you ever been to Basra?|هل سبق أن ذهبت للبصرة؟
+S: I have been there once.|ذهبت هناك مرة.
+S: I have never seen snow.|لم أرَ الثلج قط.
+S: She has already finished.|لقد أنهت بالفعل.
+S: He has not arrived yet.|لم يصل بعد.
+S: It was a great experience.|كانت تجربة رائعة.
+R: Karim has travelled to three countries. He has seen the sea many times, but he has never seen snow. He has not visited Europe yet.
+Q: How many countries?|Three|Two|Ten
+Q: What has he never seen?|Snow|The sea|A river
+Q: Has he visited Europe?|Not yet|Yes, once|Many times
+T: اذكر شيئين جربتهما وشيئين لم تجربهما.
+@رأيي|I think / because
+G: لإبداء الرأي: I think... ثم because لذكر السبب. وللموافقة: I agree.
+W: think|يعتقد
+W: agree|يوافق
+W: opinion|رأي
+W: useful|مفيد
+W: boring|ممل
+W: interesting|ممتع
+W: but|لكن
+W: also|أيضًا
+S: I think English is useful.|أعتقد أن الإنكليزية مفيدة.
+S: In my opinion, it is important.|برأيي هذا مهم.
+S: I agree with you.|أتفق معك.
+S: I do not agree, sorry.|لا أتفق، آسف.
+S: It is difficult but interesting.|إنه صعب لكنه ممتع.
+S: I also like it because it is fun.|أحبه أيضًا لأنه مسلٍّ.
+R: Some people think phones are bad. I think they are useful because we can learn with them. But we should not use them all night. Sleep is also important.
+Q: Why are phones useful?|We can learn with them|They are cheap|They help us sleep
+Q: What should we not do?|Use them all night|Learn with them|Sleep
+Q: What is also important?|Sleep|Money|Games
+T: قل رأيك في الهاتف ثلاث دقائق مع ذكر السبب.
+@إذا|الشرط الأول: if ... will
+G: If + مضارع، ثم will: If it rains, I will stay.
+W: if|إذا
+W: stay|يبقى
+W: pass|ينجح
+W: practise|يتمرن
+W: improve|يتحسن
+W: success|نجاح
+W: try|يحاول
+W: give up|يستسلم
+S: If it rains, I will stay home.|إذا أمطرت سأبقى في البيت.
+S: If you practise, you will improve.|إذا تمرنت ستتحسن.
+S: I will help you if I can.|سأساعدك إن استطعت.
+S: If he studies, he will pass.|إذا درس سينجح.
+S: Do not give up.|لا تستسلم.
+S: Try again and again.|حاول مرة بعد مرة.
+R: Yasir wants to speak English. If he practises every day, he will improve. If he makes a mistake, he will not stop. He knows that success needs time.
+Q: What will happen if he practises?|He will improve|He will stop|He will forget
+Q: If he makes a mistake, he will ...|not stop|give up|sleep
+Q: Success needs ...|time|money|luck
+T: قل خمس جمل تبدأ بـ If.
+@مراجعة ومحادثة|اجمع ما تعلمته
+G: اليوم تتكلم عن نفسك بكل الأزمنة: الحاضر والماضي والمستقبل.
+W: already know|أعرف مسبقًا
+W: learn|يتعلم
+W: month|شهر
+W: proud|فخور
+W: continue|يستمر
+W: goal|هدف
+W: confident|واثق
+W: fluently|بطلاقة
+S: I have learned a lot this month.|تعلمت الكثير هذا الشهر.
+S: I am proud of myself.|أنا فخور بنفسي.
+S: I will continue every day.|سأستمر كل يوم.
+S: My goal is to speak fluently.|هدفي أن أتكلم بطلاقة.
+S: Last month I could not say this.|الشهر الماضي لم أستطع قول هذا.
+S: Now I feel more confident.|الآن أشعر بثقة أكبر.
+R: One month ago, Ali knew only a few words. Now he can talk about his family, his day and his plans. He is not fluent yet, but he is confident and he will continue.
+Q: What can Ali talk about now?|His family and plans|Only colours|Nothing
+Q: Is he fluent?|Not yet|Yes|He stopped
+Q: What will he do?|Continue|Give up|Travel
+T: تكلم ثلاث دقائق متواصلة عن نفسك: ماضيك ويومك وخططك.

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><meta charset="utf-8"><title>نماذج الحركة</title>
+<style>
+body{margin:0;background:#F4F5F8;font-family:Segoe UI,Tahoma,sans-serif;color:#171C26;padding:20px}
+h1{font-size:20px;margin:0 0 4px}h2{font-size:16px;margin:26px 0 10px;color:#14305C}
+p{margin:0 0 6px;color:#596172;font-size:13px}
+.row{display:flex;flex-wrap:wrap;gap:16px;direction:ltr}
+.card{background:#fff;border-radius:18px;padding:10px;box-shadow:0 1px 4px #0001;width:auto;text-align:center;box-sizing:border-box}
+.card b{display:block;margin:8px 0 2px;font-size:14px}.card span{font-size:12px;color:#596172}
+canvas{border-radius:14px;display:block;margin:auto}
+.dock{background:linear-gradient(90deg,#F7F8FF,#E3E2FF,#CFE3FF);border-radius:40px;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.btn{width:40px;height:40px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:#3D5AF1;font-size:14px;box-shadow:0 2px 6px #0002}
+.play{background:#3D5AF1;color:#fff;box-shadow:0 4px 14px #3D5AF188}
+</style>
+<h1>نماذج الحركة قبل التنفيذ</h1><p>كلها منتظمة بإيقاع ثابت، بلا عشوائية. اختر رقمًا من كل قسم.</p>
+
+<h2>أ) حركة رأس الصفحة الرئيسية</h2>
+<div class="row" id="heroes"></div>
+
+<h2>ب) دائرة الصوت (تظهر وقت التشغيل فقط)</h2>
+<div class="row" id="orbs"></div>
+
+<script>
+const NAVY='#14305C';
+function mk(parent,title,desc,w,h,draw,dock){
+  const d=document.createElement('div');d.className='card';
+  d.innerHTML=`<canvas width="${w*2}" height="${h*2}" style="width:${w}px;height:${h}px"></canvas><b>${title}</b><span>${desc}</span>`;
+  parent.appendChild(d);
+  if(dock){const k=document.createElement('div');k.className='dock';k.innerHTML='<div class="btn">T</div><div style="width:'+(h+6)+'px"></div><div class="btn play">▶</div>';d.insertBefore(k,d.querySelector('b'));
+    const c=d.querySelector('canvas');k.children[1].appendChild(c);c.style.margin='-'+(h/2+6)+'px 0';c.parentElement.style.position='relative';c.parentElement.style.height='40px';}
+  const c=d.querySelector('canvas'),x=c.getContext('2d');x.scale(2,2);
+  (function f(ms){const t=ms/1000;x.clearRect(0,0,w,h);draw(x,t,w,h);requestAnimationFrame(f)})(0);
+}
+function hero(x,w,h){const g=x.createLinearGradient(0,0,w*.35,h);g.addColorStop(0,'#2a4a80');g.addColorStop(.45,NAVY);g.addColorStop(1,'#0e2243');x.fillStyle=g;x.fillRect(0,0,w,h);
+  x.fillStyle='#fff';x.font='bold 22px Segoe UI';x.fillText('Institute lesson',96,62);x.font='12px Segoe UI';x.fillStyle='#C9D3E6';x.fillText('Next step',100,38);
+  x.strokeStyle='#ffffff55';x.lineWidth=7;x.beginPath();x.arc(52,52,28,0,6.28);x.stroke();x.strokeStyle='#fff';x.beginPath();x.arc(52,52,28,-1.57,-1.57+6.28*2/7);x.stroke();
+  for(let i=0;i<7;i++){x.fillStyle=i==1||i==2?'#6EE7A8':'#2C4A7C';x.beginPath();x.roundRect(24+i*44,150,22,70,11);x.fill();}
+}
+const H=document.getElementById('heroes');
+mk(H,'1 — حلقات من الحلقة','ثلاث حلقات تنتشر من حلقة التقدم كل 7 ثوانٍ',340,250,(x,t,w,h)=>{hero(x,w,h);x.lineWidth=1;for(let r=0;r<3;r++){const p=((t/7.5)+r/3)%1,e=1-(1-p)*(1-p);x.strokeStyle=`rgba(255,255,255,${.22*(1-p)*(1-p)})`;x.beginPath();x.arc(52,52,26+250*e,0,6.28);x.stroke();}});
+mk(H,'2 — موجات ماء','طبقات موجات بيضاء شفافة بسرعات هادئة',340,250,(x,t,w,h)=>{hero(x,w,h);[.5,.64,.78].forEach((b,k)=>{x.beginPath();x.moveTo(0,h);for(let i=0;i<=w;i+=4){x.lineTo(i,h*b+6*Math.sin(i/70*(1+k*.3)+t*(.6+k*.2)*(k%2?-1:1)))}x.lineTo(w,h);x.fillStyle=`rgba(255,255,255,${.05+k*.02})`;x.fill();});});
+mk(H,'3 — شفق متدرج','لونان كبيران يتبدلان ببطء بخط مستقيم (لا أشكال)',340,250,(x,t,w,h)=>{hero(x,w,h);const a=.5+.5*Math.sin(t*.25);const g=x.createLinearGradient(w*a,0,w*(1-a)+w*.4,h);g.addColorStop(0,'rgba(80,140,255,.35)');g.addColorStop(.5,'rgba(60,200,190,.18)');g.addColorStop(1,'rgba(150,120,255,0)');x.fillStyle=g;x.fillRect(0,0,w,h);});
+mk(H,'4 — شبكة نقاط وموجة ضوء','نقاط دقيقة منتظمة تمر عليها موجة قطرية',340,250,(x,t,w,h)=>{hero(x,w,h);for(let i=0;i<14;i++)for(let j=0;j<10;j++){const px=12+i*24,py=12+j*24;const wv=.5+.5*Math.sin((px+py)/90-t*1.2);x.fillStyle=`rgba(255,255,255,${.04+.22*wv*wv})`;x.beginPath();x.arc(px,py,1.6+1.2*wv,0,6.28);x.fill();}});
+
+const O=document.getElementById('orbs');
+function disc(x,cx,cy,r){x.fillStyle='#fff';x.shadowColor='#0003';x.shadowBlur=14;x.beginPath();x.arc(cx,cy,r,0,6.28);x.fill();x.shadowBlur=0;}
+const B='#3D5AF1';
+mk(O,'1 — حلقات نقاط (الحالي)','نقاط على حلقات متحدة المركز وموجة من المركز للحافة',250,100,(x,t,w,h)=>{const cx=w/2,cy=h/2,R=44;disc(x,cx,cy,R+6);[[1,0],[6,.27],[12,.52],[18,.76]].forEach(([n,rr],ri)=>{const s=.5+.5*Math.sin(t*2.4-ri*1.05),e=s*s*(3-2*s);x.fillStyle=B;x.globalAlpha=.3+.7*e;for(let i=0;i<n;i++){const a=i*6.283/n-1.57;x.beginPath();x.arc(cx+Math.cos(a)*R*rr,cy+Math.sin(a)*R*rr,R*.1*(.3+.7*e),0,6.28);x.fill();}x.globalAlpha=1;});},true);
+mk(O,'2 — أعمدة دائرية','أعمدة قصيرة حول الدائرة تنبض بالتتابع مع عقارب الساعة',250,100,(x,t,w,h)=>{const cx=w/2,cy=h/2;disc(x,cx,cy,50);x.strokeStyle=B;x.lineCap='round';x.lineWidth=3.5;for(let i=0;i<24;i++){const a=i*6.283/24-1.57,s=.5+.5*Math.sin(t*3-i*.5),L=6+14*s*s;x.beginPath();x.moveTo(cx+Math.cos(a)*(18),cy+Math.sin(a)*18);x.lineTo(cx+Math.cos(a)*(18+L),cy+Math.sin(a)*(18+L));x.stroke();}},true);
+mk(O,'3 — حلقات نبض','ثلاث حلقات زرقاء تتسع وتخفت بتتابع، قلب ثابت',250,100,(x,t,w,h)=>{const cx=w/2,cy=h/2;disc(x,cx,cy,50);for(let r=0;r<3;r++){const p=((t/2.4)+r/3)%1;x.strokeStyle=`rgba(61,90,241,${.8*(1-p)})`;x.lineWidth=2;x.beginPath();x.arc(cx,cy,10+36*p,0,6.28);x.stroke();}x.fillStyle=B;x.beginPath();x.arc(cx,cy,7+1.5*Math.sin(t*2.4),0,6.28);x.fill();},true);
+mk(O,'4 — شبكة نقاط','شبكة 7×7 داخل الدائرة وموجة تمر من اليسار لليمين',250,100,(x,t,w,h)=>{const cx=w/2,cy=h/2;disc(x,cx,cy,50);for(let i=0;i<7;i++)for(let j=0;j<7;j++){const px=cx+(i-3)*10.5,py=cy+(j-3)*10.5;if(Math.hypot(px-cx,py-cy)>36)continue;const s=.5+.5*Math.sin(t*3-i*.8);x.fillStyle=B;x.globalAlpha=.25+.75*s;x.beginPath();x.arc(px,py,1.3+2.4*s,0,6.28);x.fill();}x.globalAlpha=1;},true);
+</script>

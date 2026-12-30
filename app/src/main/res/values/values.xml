@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">طلاقة</string>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F4F5F8</item>
+        <item name="android:statusBarColor">#F4F5F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#14305C</item>
+    </style>
+</resources>

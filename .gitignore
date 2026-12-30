@@ -1,0 +1,45 @@
+# ملفات البناء والإعدادات المحلية
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.log
+__pycache__/
+
+# نسخ صوت قديمة وملفات متصفح
+app/raw_hold/
+design/.edge/
+
+# نصوص الكتاب الأصلية وصور شاشة التلفون
+course_source/
+design/phone_*.png
+
+# حزم التسجيل المضغوطة (نصها موجود في المجلد وملف md)
+gemini_voice_Z*.zip
+
+# مجلد العمل على الصوت: السكربتات فقط، بلا تسجيلات خام
+voice_work/*
+!voice_work/*.py
+!voice_work/*.sh
+!voice_work/*.ps1
+!voice_work/z5_map.tsv
+!voice_work/say/
+voice_work/say/*
+!voice_work/say/*.py
+!voice_work/say/*.ps1
+!voice_work/align/
+voice_work/align/*
+!voice_work/align/*.py
+!voice_work/align/*.ps1
+!voice_work/fix89/
+voice_work/fix89/*
+!voice_work/fix89/*.py
+!voice_work/fix90/
+voice_work/fix90/*
+!voice_work/fix90/*.py
+!voice_work/fix90/names.json
+
+# سكربتات قديمة خاصة بهذه الحاسبة والتلفون
+voice_work/build_*.ps1
+voice_work/check86.sh

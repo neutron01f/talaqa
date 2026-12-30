@@ -1,0 +1,1337 @@
+@20
+L: Lesson 2
+T: Short vowels /a/ – /e/ - /i/
+H: 1. You should know
+P: English short vowels ➡ /a/, /e/, and /i/
+P: Are produced with different mouth openings
+P: and tongue heights. They are short, quick
+P: sounds—not long or stressed.
+H: 2. How to produce these sounds:
+P: How to produce these sounds:
+P: The distinction between these sounds
+P: depends on the degree of mouth opening
+P: and tongue height.
+P: {r:a}
+P: {b:شكل الفم في هذا الصوت}
+@30
+L: Lesson 2
+T: Short vowels /a/ – /e/ - /i/
+H: Short sound /a/
+P: {b:/a/}
+R: 1 | {b:Mouth:} wide open.
+R: 2 | {b:Tongue:} low, flat
+R: 3 | {b:Jaw:} lowered
+@40
+L: Lesson 2
+H: Listen and pronounce
+P: Say the following words aloud and focus on vowel sound \a\ :
+R: C{r:a}r | B{r:a}d | P{r:a}n
+R: S{r:a}t | F{r:a}t | T{r:a}n
+@50
+L: Lesson 2
+H: Sentence practice
+P: Say these sentences aloud slowly, then naturally:
+P: S{r:a}m and d{r:a}d are on the m{r:a}t.
+P: {p:A}
+P: {p:Sound}
+P: D{r:a}d and s{r:a}m p{r:a}ck the b{r:a}g.
+P: P{r:a}m and d{r:a}d p{r:a}t the c{r:a}t.
+@60
+L: Lesson 2
+P: To distinguish this sound from others, it is represented by
+P: a turtle, as it is slow and extended in pronunciation
+P: Means sound \a\ is slow
+H: Listen and practice
+R: R{b:a}n | F{b:a}t | S{b:a}t
+P: Replace symbol with suitable letter {r:(a,e,i )}
+R: V 🐢 n | L 🐢 d | L 🐢 g
+@70
+L: Lesson 2
+H: Short sound /e/
+H: How to produce this sound
+P: {b:/e/}
+R: 1 | {b:Mouth:} slightly open
+R: 2 | {b:Tongue:} mid-high, forward
+R: 3 | {b:Lips:} relaxed
+P: Short E looks like:
+@80
+L: Lesson 2
+H: Listen and pronounce
+P: Say these words aloud:
+R: T{r:e}n | B{r:e}d | L{r:e}g
+R: L{r:e}d | P{r:e}n | S{r:e}t
+@90
+L: Lesson 2
+H: Tips
+P: {p:1.} The /e/ sound is a short, quick, downward sound.
+P: {p:2.} We will use the cheetah symbol to help us remember it when reading words:
+H: Listen and pronounce
+P: Say these words aloud:
+R: N{b:e}T | G{b:e}t | F{b:e}d
+R: ( شبكة ) | ( يحصل ) | ( اطعم )
+P: Now, guess the missing letter {r:\ e,a,i\} :
+R: L 🐆 d | S 🐆 t | B 🐆 d
+@100
+L: Lesson 2
+H: Sentence practice
+P: Try to say these sentences aloud:
+P: {b:T}{r:e}{b:d and B}{r:e}{b:n g}{r:e}{b:t fed}
+P: {b:M}{r:e}{b:g has a n}{r:e}{b:t}
+P: Practice
+P: these
+P: sentences
+P: {b:B}{r:e}{b:n is on the b}{r:e}{b:d}
+P: {b:The h}{r:e}{b:n is on the b}{r:e}{b:d}
+@110
+H: Let`s check:
+P: Which words I pronounced?
+H: {b:Let`s check :}
+R: F{r:a}st - F{r:e}st
+R: P{r:a}n - P{r:e}n
+R: S{r:a}t - S{r:e}t
+H: {b:Let`s Check again: Listen and guess}
+P: {b:Which words I pronounced?}
+P: D{r:a}d-l{r:e}d-f{r:e}d
+P: l{r:e}g-s{r:a}t
+@120
+L: Lesson 2
+H: Short vowel /i/
+H: How to produce this sound
+P: {b:/i/}
+R: 1 | {b:Mouth:} small smile
+R: 2 | {b:Tongue:} high, forward
+P: Short I looks like:
+P: يشبه وضع الإبتسامة
+@130
+L: Lesson 2
+H: Listen and pronounce
+P: Say these words aloud and  focus on \i\
+R: S{r:i}t | B{r:i}t
+R: L{r:i}d | B{r:i}g
+@140
+L: Lesson 2
+H: Sentence practice
+P: Say  these sentences aloud  and focus on
+P: pronunciation of {p:\i\ :}
+P: {b:1.T}{r:i}{b:m and l}{r:i}{b:z s}{r:i}{b:t on the r}{r:i}{b:m}
+P: {b:2.T}{r:i}{b:m and l}{r:i}{b:z s}{r:i}{b:t and s}{r:i}{b:p}
+P: {b:3.D}{r:a}{b:n w}{r:i}{b:ll s}{r:i}{b:t n}{r:e}{b:xt to b}{r:e}{b:d}
+P: {b:4.L}{r:i}{b:z is b}{r:i}{b:g}
+@160
+L: Lesson 2
+H: Now, Let`s {p:distinguish}
+R: {r:A} | {r:E} | {r:I}
+R: S{r:a}t | S{r:e}t | S{r:i}t
+R: B{r:a}t | B{r:e}t | B{r:i}t
+R: L{r:a}d | L{r:e}d | L{r:i}d
+R: R{r:a}g | R{r:e}g | R{r:i}g
+R: B{r:a}g | B{r:e}g | B{r:i}g
+@170
+L: Lesson 2
+T: Exercises
+P: {p:A\} Choose the suitable word in pronunciation :
+P: {p:1. Which word has the}
+P: {p:same vowel sound as}
+P: cat{p:?}
+P: A) sit
+P: B) bed
+P: C) bag
+P: {p:2. Which word has the same}
+P: {p:vowel sound as} pen{p:?}
+P: A) pan
+P: B) ten
+P: C) tin
+P: {p:1. Which word has the}
+P: {p:same vowel sound as}
+P: sit{p:?}
+P: A) set
+P: B) sat
+P: C) win
+@180
+L: Lesson 2
+T: Exercises
+P: {p:B\Read the sentence aloud, then decide if}
+P: {p:the statement is correct.}
+P: 1. The vowel sound in {g:cat} and {g:bag} is the same.
+R: ☐ True | ☐ False
+P: 2. The vowel sound in {b:bed} and {b:sit} is the same.
+R: ☐ True | ☐ False
+P: 3. The vowel sound in {o:pin} and {o:win} is the same.
+R: ☐ True | ☐ False
+P: {p:C\ Read these sentences aloud:}
+P: 1. J{r:a}ck w{r:i}ll s{r:i}t n{r:e}xt to the b{r:e}d
+P: 2. S{r:i}z c{r:a}n h{r:i}t the b{r:i}g r{r:e}d sh{r:i}p
+P: 3. S{r:i}z {r:a}nd l{r:i}z s{r:i}t on the r{r:i}m
+P: 4. J{r:a}ck and S{r:i}z w{r:i}ll s{r:i}t n{r:e}xt to the old m{r:a}n
+P: {r:i}n the sh{r:i}p.
+@200
+L: Lesson 3
+T: Short vowels /ʌ/
+H: How to produce this sound :
+P: The vowel /ʌ/ is a mid, central short vowel.
+P: It is not pronounced as “{r:a}” or “{r:o}”.
+P: It is relaxed, short, and produced in the center of the mouth.
+P: /ʌ/
+P: Drop the jaw just a little
+P: and round the lips
+@210
+L: Lesson 3
+T: Short vowels /ʌ/
+H: How to produce this sound :
+P: {b:/ʌ/}
+R: 1 | {b:Mouth:} slightly open, not wide
+R: 2 | {b:Tongue:} central, relaxed
+R: 3 | {b:Lips:} neutral
+R: 3 | {b:Duration:} very short
+@220
+L: Lesson 3
+H: Listen and pronounce
+P: Say these words aloud focusing on \ ʌ\
+R: J{r:u}mp | R{r:u}b | S{r:u}n
+R: C{r:u}p | C{r:o}me | D{r:o}ne
+R: M{r:o}ney | {r:U}p | F{r:u}n
+@230
+L: Lesson 3
+H: Listen and practice the difference in pronunciation:
+R: L{r:u}ck | ➡ | L{b:a}g
+R: C{r:u}t | ➡ | C{b:a}t
+R: C{r:u}p | ➡ | C{b:a}p
+H: Notes:
+P: \ ʌ\  A short, central vowel, Mouth slightly open and Tongue relaxed and positioned
+P: in the center of the mouth.  Lips neutral (not rounded). Sound is short and quick.
+P: \ a\ is a  more open, back vowel. Mouth opens wider. Tongue is placed lower and far-
+P: ther back in the mouth. Lips slightly rounded (in British English).
+@240
+L: Lesson 3
+T: Exercises
+P: {p:A\} Choose the word with the {r:ʌ} sound.
+R: {p:1.} a) cap | b) cup | c) keep
+R: {p:2.} a) sun | b) seen | c) sand
+P: {p:B\ True or False}
+P: 1.The pronunciation of  {r:cup} and {r:sun} is the
+P: same.
+R: ☐ True | ☐ False
+P: 2. The vowel sound in {r:cap} and {r:cup} is the same.
+R: ☐ True | ☐ False
+P: {p:C\ Say these sentences aloud focusing on}
+P: {p:the pronunciation of the colored letters:}
+P: a. The s{r:u}n is {r:u}p.
+P: b. C{r:o}me and have s{r:o}me f{r:u}n.
+P: c. She r{r:u}ns {r:u}nder the s{r:u}n.
+@270
+L: Lesson 4
+T: {p:Word Practice}
+P: Say these words aloud
+R: H{r:o}t | D{r:o}g | B{r:o}x
+R: P{r:o}t | R{r:o}ck
+@280
+L: Lesson 4
+T: Practice these {b:sentences:}
+P: Practice saying these sentences aloud
+P: 1. The d{r:o}g is h{r:o}t.
+P: 2. I put the p{r:o}t on the b{r:o}x.
+P: 3. You do n{r:o}t st{r:o}p the j{r:o}king.
+P: 4. The r{r:o}ck is in the b{r:o}x.
+@320
+L: Lesson 5
+T: Long vowel / i: /
+H: How to produce this sound :
+P: {b:/i:/}
+R: 1 | {b:Mouth:} smile
+R: 2 | {b:Tongue:} high + tense
+R: 3 | {b:Lips:} spread
+R: 3 | {b:Duration:} long
+@330
+L: Lesson 5
+T: Short vowel / i /
+H: How to produce this sound :
+P: {b:/ i /}
+R: 1 | {b:Mouth:} small opening
+R: 2 | {b:Tongue:} high but relaxed
+R: 3 | {b:Lips:} neutral
+R: 3 | {b:Duration:} short
+@340
+L: Lesson 5
+T: Long Vowel /i:/ {p:vs} Short Vowel /i/
+R:  | Tongue | Jaw | Lips
+R: I | centre/front | mid-close | relaxed
+R: i: | front | close | spread
+@350
+L: Lesson 5
+T: {p:Word Practice}
+P: Say these words aloud focusing on the difference in pronunciation:
+R: St{r:ea}l | St{b:i}ll
+R: F{r:ee}l | F{b:i}ll
+R: Sh{r:ee}p | Sh{b:i}p
+R: S{r:ea}t | S{b:i}t
+R: B{r:ea}t | B{b:i}t
+R: R{r:ea}ch | R{b:i}ch
+@360
+L: Lesson 5
+T: Sentence {b:practice :}
+P: Say these sentences aloud
+P: 1. I l{b:i}ve n{r:ea}r the b{b:i}g
+P: h{b:i}ll.
+P: 2. Pl{r:ea}se, l{r:ea}ve the
+P: k{r:e}ys here.
+P: 3. The sh{b:i}p is in the
+P: s{r:ea}.
+@370
+L: Lesson 5
+T: {p:Phonic story practice}
+P: Say this Phonic short Story aloud:
+P: T{b:i}m w{b:i}ll s{b:i}t in the b{b:i}g gr{r:ee}n s{r:ea}t. He s{r:ee}s a sh{r:ee}p {b:i}n the f{r:ie}ld.
+P: The sh{r:ee}p {r:ea}ts gr{r:ee}n l{r:ea}ves. T{b:i}m f{r:ee}ls happy.
+@380
+L: Lesson 5
+T: Exercises
+P: {p:A\} These words have same
+P: pronunciation (true or false)
+R: 1. h{r:ea}t | - | h{b:i}t
+R: 2. l{r:ea}p | - | l{b:i}p
+R: 3. t{r:ee}n | - | t{b:i}n
+R: 4. l{r:ea}k | - | l{b:i}ck
+R: 5. wh{r:ee}l | - | w{b:i}ll
+@390
+L: Lesson 5
+T: Exercises
+P: {p:B\} Say aloud the text focusing on the
+P: colored words :
+P: {r:Tim lives in} a small city. Every {r:weekend}, he visits the {r:Green Tree near}
+P: the {r:river}. He likes to {r:sit} beside the {r:big tree} and {r:read} a short story. {r:This}
+P: {r:week} , {r:Tim is reading} a book about a {r:sheep} that cannot {r:sleep} .While
+P: he {r:is reading} , a little {r:fish} jumps from the water. {r:Tim slips} a {r:bit}, but he
+P: quickly stands up and laughs. He {r:feels free} when he {r:sits near} the {r:tree},
+P: {r:even if} the {r:wind is} a little {r:chilly}. When he finishes {r:reading}, {r:Tim drinks}
+P: {r:sweet tea} , then {r:leaves} the {r:Green  Tree feeling} calm and happy.
+@410
+L: Lesson 6
+T: {b:Long Vowel /u:/} {p:vs} {b:Short Vowel /ʊ/}
+H: {p:You should}
+H: {p:know}
+P: /{r:u:}/ is long and tense with rounded lips.
+P: Mostly, this sound found in these pairs
+P: of letters :
+P: Ew, oo, ou, ue
+@420
+L: Lesson 6
+T: {b:Long vowel / u :/}
+H: {p:How to produce this sound :}
+P: {b:/u:/}
+R: 1|{b:Lips:} strongly rounded
+R: 2|{b:Tongue:} high back
+R: 3|{b:Duration:} long
+R: centre/back|rounded|mid
+R: ||close
+@430
+L: Lesson 6
+T: {p:Word Practice}
+P: NEW
+R: N{r:ew}|Gr{r:ew}|F{r:ew}|B{r:oo}t|F{r:oo}d|Sh{r:oo}t
+R: S{r:ou}p|Bl{r:ue}|Gl{r:ue}|S{r:ue}
+@440
+L: Lesson 6
+T: {b:Short vowel /ʊ/}
+H: {p:How to produce this sound :}
+P: {b:/ʊ/}
+R: 1|{b:Lips:} less rounded
+R: 2|{b:Tongue:} high back but relaxed
+R: 3|{b:Duration:} short
+R: back|rounded|close
+@450
+L: Lesson 6
+T: {p:Note}
+P: {p:Mostly}, this sound found in these pairs of letters ( {r:u, oo,ou} )
+H: {p:Example :}
+R: P{r:u}sh|P{r:u}ll
+R: C{r:oo}k|G{r:oo}d
+R: B{r:oo}k|F{r:oo}t
+@460
+L: Lesson 6
+T: {p:Word Practice}
+H: Say these words aloud
+R: P{r:u}ll|F{r:u}ll|G{r:oo}d
+R: L{r:oo}k|F{r:oo}l|P{r:oo}l
+R: F{r:oo}d|M{r:oo}n|C{r:oo}l
+@470
+L: Lesson 6
+T: Sentence {b:practice :}
+H: Say these sentences aloud
+R: 1. The {r:pool} is {b:full}.|2. I ate a {b:good} {r:food}{b:.}|3. {r:Luke} read a {b:book}
+R: ||in his {r:room.}
+@480
+L: Lesson 6
+T: {p:Phonic story practice}
+H: Say this story aloud :
+P: The {r:moon} is {b:full}. {r:Luke} {b:took} a {b:good book} and {g:sat} near the {r:pool}.
+P: He {b:looked} {g:at} the {r:blue moon} and felt {r:cool}.
+@490
+L: Lesson 6
+T: {b:Exercises:}
+H: {p:Which word has different pronunciation?}
+P: {p:1.} Spoon \ foot \ put
+P: {p:2.} could \ Fool \ would
+P: {p:3.} Moon \ school \ book
+P: {p:4.} Choose \ mood \ put
+@510
+L: Lesson 7
+T: {b:Consonants /p/} {p:vs} {b:/b/}
+H: {p:You should}
+H: {p:know}
+P: {r:/p/} is voiceless, produced with a burst of air.
+P: {r:/b/} is voiced, no strong air burst.
+P: Both are bilabial stops (lips come together).
+@520
+L: Lesson 7
+T: {b:Consonant /p/}
+H: {p:How to produce this sound :}
+P: {b:/p/}
+R: 1|{b:Lips:} closed then release air
+R: |(strong puff)
+R: 2|{b:Voice:} off
+R: 3|{b:Air:} strong
+@530
+L: Lesson 7
+T: {p:/p/ examples}
+H: Say these words aloud
+R: {r:P}at|Ca{r:p}
+R: {r:P}an|{r:P}ack
+@540
+L: Lesson 7
+T: {b:Consonant /b/}
+H: {p:How to produce this sound :}
+P: {b:/b/}
+R: 1|{b:Lips:} Closed lips
+R: 2|{b:Voice:} ON (vibration)
+R: 3|{b:Air:} weak
+@570
+L: Lesson 7
+T: Sentence {b:practice :}
+H: Say these sentences aloud
+R: 1. {r:B}en {b:p}ut the {b:p}an|2. The {r:b}oy {r:b}ought a|3. {b:P}am {b:p}acked a
+R: on the {r:b}ig {b:p}ot.|{b:p}ink {b:p}en.|{r:b}lack {r:b}ag.
+@580
+L: Lesson 7
+T: {p:Phonic story practice}
+H: Say this story aloud :
+P: {r:B}en and {b:P}am {b:p}lay in the {b:p}ark. {b:P}am has a {b:p}ink {r:b}ag. {r:B}en {b:p}uts a
+P: {r:b}ig {r:b}all in the {r:b}ag and jum{b:p}s {r:b}ack.
+@590
+L: Lesson 7
+T: {b:Exercises:}
+P: {p:A\} say aloud these words :
+P: Pink - big
+P: Pen - bag
+P: Back - peak
+P: {p:B\} Odd word out in pronunciation of /p/ - /b/:
+R: Pen|Peak|Pencil|Back
+R: Back|Bike|Book|Peach
+R: Pull|Pit|Pink|Black
+@610
+L: Lesson 8
+T: {b:Consonants /t/} {p:vs} {b:/d/}
+H: {p:You should}
+H: {p:know}
+P: {r:/t/} is voiceless, sharp and clean.
+P: {r:/d/} is voiced and slightly softer.
+P: Both are alveolar stops
+P: (tongue touches upper ridge).
+@620
+L: Lesson 8
+T: {b:Consonant /t/}
+H: {p:How to produce this sound :}
+P: {b:/t/}
+R: 1|{b:Tongue:} touches alveolar ridge
+R: 2|{b:Voice:} off
+R: 3|{b:Air:} strong
+P: alveolar
+P: tongue & alveolar ridge
+P: /t/ team
+P: /d/ dine
+@630
+L: Lesson 8
+T: {b:Consonant /d/}
+H: {p:How to produce this sound :}
+P: {b:/d/}
+R: 1|Same {b:mouth} shape
+R: 2|{b:Voice:} On
+R: 3|{b:Air:} Weak
+P: alveolar
+P: tongue & alveolar ridge
+P: /t/ team
+P: /d/ dine
+@640
+L: Lesson 8
+T: {p:Word Practice}
+H: Say these words aloud
+R: Time|Dime|Tie
+R: Do|Tin|Din
+R: Die|Tear|Deer
+@650
+L: Lesson 8
+T: Sentence {b:practice :}
+H: Say these sentences aloud
+R: 1. {b:T}om {b:t}old {r:D}an {b:t}o|2. {b:T}im ha{r:d} {b:t}en re{r:d}|3. {r:D}an {r:did} it in
+R: {r:d}o the {b:t}ask.|{r:d}o{b:t}s.|{b:t}ime.
+@660
+L: Lesson 8
+T: {p:Phonic story practice}
+H: Say this story aloud :
+P: {b:T}im an{r:d} {r:D}an sa{b:t} on a re{r:d} ma{b:t}. {b:T}im ha{r:d} {b:t}en {r:d}o{b:t}s on his {b:t}in. {r:D}an
+P: {r:did} the {b:t}ask and {b:t}ol{r:d} {b:T}im {b:t}o {r:d}o i{b:t} {b:t}oo.
+@670
+L: Lesson 8
+T: {b:Exercises:}
+P: {p:A\} Say the minimal pairs
+P: aloud:
+P: {b:T}wo – {r:d}o
+P: {b:T}en – {r:d}en
+P: {b:T}aught – {r:d}ot
+P: {b:T}idy – {r:did} he?
+P: {p:B\} Odd word out in pronunciation:
+R: Two|Twice|Did
+R: Do|Die|Tie
+R: Tick|Title|Dome
+R: Dot|Den|Ten
+@690
+L: Lesson 9
+T: {b:Consonants /k/} {p:vs} {b:/g/}
+H: {p:You should}
+H: {p:know}
+P: {r:/k/} is voiceless (no vibration)
+P: {r:/g/} is voiced (vibration exists)
+@700
+L: Lesson 9
+T: {b:Consonant /k/}
+H: {p:How to produce this sound :}
+P: {b:/k/}
+R: 1|Back of the {b:tongue} blocks air-
+R: |flow then releases
+R: 2|No {b:Voice}
+R: 3|Weaker {b:burst}
+P: {o:k}
+@710
+L: Lesson 9
+T: {p:Note}
+H: {p:First : C} = /k/
+P: {p:A\} Before (A, O, U)
+P: {p:Examples :}
+P: Cat – car – cup – cold
+P: {p:C\} at the end of word
+P: {p:Examples :}
+P: Music – public – basic
+P: {p:B\} Before consonant sound
+P: {p:Examples :}
+P: Class – clean – cross
+P: {p:D\} In the middle of word
+P: followed by ( A, O, U)
+P: {p:Examples :}
+P: Class – clean – cross
+@720
+L: Lesson 9
+T: {p:Note}
+H: {p:Second : Kn =  (k) not pronounced}
+H: {p:Examples :}
+P: Knew, knight
+@730
+L: Lesson 9
+T: {b:Consonant /g/}
+H: {p:How to produce this sound :}
+P: {b:/g/}
+R: 1|Same {b:tongue} position
+R: 2|No {b:Voice}
+R: 3|Weaker {b:burst}
+P: {o:g}
+@760
+L: Lesson 9
+T: {p:Word Practice}
+H: Say these words aloud
+R: Cap|Gap|Car
+R: Garden|Coat|Goat
+@770
+L: Lesson 9
+T: Sentence {b:practice :}
+H: Say aloud these Sentences:
+R: 1. The {r:c}ar {r:g}oes to|2. {r:K}en {b:g}ot a bi{b:g}|3. The {b:g}oat {r:c}ame
+R: the {r:g}arden.|{b:g}reen {b:c}oat.|bac{r:k} a{r:g}ain.
+@780
+L: Lesson 9
+T: {p:Phonic story practice}
+H: Say this story aloud :
+P: {r:K}en {r:c}ame bac{r:k} with a bi{b:g} {b:g}reen {r:c}oat. A {b:g}oat ran to {r:K}en’s
+P: {b:g}arden. {r:K}en {b:g}ave the {b:g}oat a {r:c}ake.
+@790
+L: Lesson 9
+T: {b:Exercises:}
+P: {p:A\} Say the minimal pairs aloud:
+R: Core – gore|Coal – goal
+R: Came – game|Coat – goat
+@800
+T: Lesson 10
+@810
+L: Lesson 10
+T: {b:Consonants /f/} {p:vs} {b:/v/}
+H: {p:How to produce this sound :}
+P: {b:/f/}
+P: 1 Upper teeth {b:touches} lower lip
+P: 2 {b:Air flows} with no vibration
+P: 3 Continuous {b:sound}
+R: /f/|/v/
+P: Voice
+@820
+L: Lesson 10
+T: {b:Consonants /f/} {p:vs} {b:/v/}
+H: {p:How to produce this sound :}
+P: {b:/v/}
+P: 1 Same {b:mouth} shape
+P: 2 {b:Voice no} (vibration)
+P: 3 Continuous
+R: /f/|/v/
+P: Voice
+@830
+L: Lesson 10
+T: {p:Remember :}
+P: Place your fingers on your throat → if the
+P: sound vibrates = /v/.
+P: {p:◆} F = نفخة
+P: {p:◆} V = نفخة + اهتزاز
+@840
+L: Lesson 10
+T: {p:Word Practice}
+H: Say these words aloud
+R: {r:F}ive|{r:V}oice|Lau{r:gh}
+R: Do{r:v}e|Lo{r:v}e|{r:F}ix
+@850
+L: Lesson 10
+T: {p:Pair words :}
+H: Say these words aloud
+R: Fan|Van
+R: Fine|Vine
+R: Fail|Veil
+R: Ferry|Very
+R: Leaf|Leave
+@860
+L: Lesson 10
+T: Sentence {b:practice :}
+H: Say aloud these Sentences:
+P: 1. The {b:v}an is {b:v}ery
+P: {r:f}ast.
+P: 2. I ha{b:v}e {r:f}i{b:v}e
+P: books.
+P: 3. He le{r:f}t the lea{r:f}
+P: on the {b:v}ine.
+@870
+L: Lesson 10
+T: {p:Phonic story practice}
+H: Say this phonic Story aloud :
+P: {r:F}i{b:v}e {b:v}ery {r:f}ine {b:v}ans dro{b:v}e {r:f}ast on the {b:v}alley road. A {r:f}at
+P: man le{r:f}t a lea{r:f} on the {b:v}ine and wa{b:v}ed at them.
+@880
+L: Lesson 10
+T: {b:Exercises:}
+H: Read these pairs aloud
+P: Fine / vine
+P: Fan / van
+P: Fat / vat
+@890
+T: Lesson 11
+@900
+L: Lesson 11
+T: {b:Consonants /s/} {p:vs} {b:/z/}
+P: {p:You should} {p:→} {r:/s/} is voiceless, sharp, hiss-like hiss.
+P: {p:know} {p:→} {r:/z/} is voiced, smoother.
+P: Most {r:“s”} endings are pronounced as {r:/z/.}
+H: Notes:
+P: The sounds /s/ and /z/ are similar to Arabic sīn and zāy, but English uses them frequently
+P: in the middle and at the end of words, which often leads to student errors. Students
+P: should be aware that some words end with the letter “s” but are pronounced /z/.
+@910
+L: Lesson 11
+T: {b:Consonant /s/}
+H: {p:How to produce this sound :}
+P: {b:/s/}
+P: 1 {b:Tongue} close to alveolar ridge
+P: 2 {b:Air} passes quickly
+P: 3 No {b:voice}
+R: /s/|/z/
+P: Voice
+@920
+L: Lesson 11
+T: {b:Consonant /z/}
+H: {p:How to produce this sound :}
+P: {b:/z/}
+P: 1 Same {b:tongue shape}
+P: 2 No {b:Voice}
+P: 3 Same {b:airflow}
+R: /s/|/z/
+P: Voice
+@930
+L: Lesson 11
+T: {b:Hint :}
+P: {p:◆} {p:/s/} = snake sound
+P: {p:◆} {p:/z/} = bee sound
+H: Practice saying aloud this sentence:
+P: {b:Z}ara {r:s}ee{b:s} {r:s}even {r:s}nake{r:s}.
+@940
+L: Lesson 11
+T: {b:Things to remember}
+P: {p:1.} (s) between two vowels becomes (z)
+H: {p:Examples :}
+P: I{b:s} - house{b:s} - ro{b:ses}
+P: {p:2.} (s) before and after consonant remains (s)
+H: {p:Examples :}
+P: {r:S}top - cat{r:s} - {r:s}nake
+@950
+L: Lesson 11
+T: {p:Word Practice}
+H: Say these words aloud
+R: {r:S}it|{r:S}ip|{r:S}et
+R: Bee{r:s}|Sea{r:s}|Leave{r:s}
+@960
+L: Lesson 11
+T: Sentence {b:practice :}
+H: Say aloud these Sentences:
+P: 1. Hi{b:s} bag{b:s} are in
+P: the bu{r:s}.
+P: 2. The bee{b:s} bu{b:zz}
+P: near the tree{b:s}.
+P: 3. {r:S}am {r:s}ee{b:s} the
+P: boy{b:s} on the gra{r:ss}.
+@970
+L: Lesson 11
+T: {p:Phonic story practice}
+H: Try to read aloud this phonic Story :
+P: {r:S}am {r:s}ee{b:s} {r:s}ix bee{b:s}. The bee{b:s} bu{b:zz} near hi{b:s} fa{r:c}e. He {r:s}it{r:s} on
+P: the gra{r:ss} and li{r:s}ten{b:s} a{b:s} the bee{b:s} ri{b:s}e up to the tree{b:s}.
+@980
+L: Lesson 11
+T: {b:Exercises:}
+P: {p:A\} odd word out in pronunciation :
+R: Plus|Cats|Bus|Boys
+R: Bees|Feels|His|Shocks
+R: Car|Cup|Clock|City
+P: {p:B\} True or false :
+P: 1. The last letter of word {r:bus} is pronounced \z\
+P: 2. The last letter of word {r:bees} is pronounced \z\
+P: 3. The last letter of word {r:books} is pronounced \s\
+@1040
+L: Lesson 12
+T: {b:Consonant /l/}
+H: {p:How to produce this sound :}
+P: {b:/l/}
+P: 1 {b:Tongue} tip touches alveolar {b:ridge}
+P: 2 {b:Air flows} around the sides
+P: 3 Clear {b:sound}
+P: /l/ law
+@1050
+L: Lesson 12
+T: {b:Consonant /r/}
+H: {p:How to produce this sound :}
+P: {b:/r/}
+P: 1 {b:Tongue} curls slightly backridge
+P: 2 NO {b:contact with the roof}
+P: 3 {b:Lips} slightly rounded
+P: 4 No {b:rolling}
+P: /r/ room
+@1060
+L: Lesson 12
+T: {p:Word Practice}
+H: Say these words aloud
+R: Later|Hair|Star
+R: Rubbish|Park|Red
+R: Light|Round|Wrong
+@1070
+L: Lesson 12
+T: Sentence {b:practice :}
+H: Say aloud these Sentences:
+P: 1. The {b:r}ed {b:r}oad leads
+P: to the {r:l}ong {b:r}ive{b:r}.
+P: 2. {b:R}on {r:l}ikes the
+P: g{b:r}een g{b:r}ass.
+P: 3. {r:L}isa {r:l}eft he{b:r} {b:r}ed
+P: {b:r}ule{b:r} in the {b:r}oom.
+@1080
+L: Lesson 12
+T: {p:Phonic story practice}
+H: Say this phonic Story aloud:
+P: {b:R}on and {r:L}i{r:l}y walk a{r:l}ong {b:r}oad. {r:L}i{r:l}y sees {b:r}ed {b:r}oses nea{b:r} the
+P: {b:r}ive{b:r}. {b:R}on b{b:r}ings a {r:l}a{b:r}ge {b:r}u{r:l}er and d{b:r}aws a {b:r}ed {r:l}ine.
+@1090
+L: Lesson 12
+T: {b:Exercises}
+P: {p:A\} Say aloud these words focusing on (l,r):
+R: 1. Light|-|Right
+R: 2. Led|-|Red
+R: 3. Lake|-|Rake
+R: 4. Long|-|Wrong
+R: 5. Glass|-|Grass
+@1100
+T: Lesson 13
+@1110
+L: Lesson 13
+T: {b:/θ/} {p:vs} {b:/ð/}
+H: {p:How to produce this sound :}
+P: {b:/θ/}
+P: 1 {b:Tongue} tip between teeth
+P: 2 {b:Air} flows
+P: 3 No {b:vibration}
+P: 4 {b:Voiceless}
+P: dental
+P: tongue & top teeth
+P: /θ/ thick
+P: /ð/ these
+@1120
+L: Lesson 13
+T: {b:/θ/} {p:vs} {b:/ð/}
+H: {p:How to produce this sound :}
+P: {b:/ð/}
+P: 1 Same {b:mouth position}
+P: 2 No {b:Voice}
+P: 3 {b:Vibration} in the throat
+P: dental
+P: tongue & top teeth
+P: /θ/ thick
+P: /ð/ these
+@1130
+L: Lesson 13
+T: {b:Test :}
+H: Place your hand on throat and say :
+P: {p:◆} {r:No} vibration → {p:/θ/}
+P: {p:◆} Vibration → {p:/ð/}
+@1140
+L: Lesson 13
+T: {p:Word practice}
+R: This|That
+R: With|Mother
+R: Think|Thin
+R: Tooth|Mouth
+@1150
+L: Lesson 13
+T: {b:Things to remember}
+P: {p:1.} Beside or between vowels, {p:(th)} is pronounced as /ð/:
+H: {p:Examples :}
+P: {b:Th}is - Mo{b:th}er - O{b:th}er
+P: {p:2.} Most of the functional words , {p:th= /ð/}
+H: {p:Examples :}
+P: {b:T}he - {b:th}is - {b:th}at - {b:th}ese - {b:th}ose - {b:th}ere - {b:th}en
+@1160
+L: Lesson 13
+T: {b:Things to remember}
+P: {p:3.} after or before consonant sound , {p:th= /θ/}
+H: {p:Examples :}
+P: {b:Th}ink - {b:th}ree - leng{b:th}
+P: {p:4.} at the end of the word (th) pronounced {p:/θ/}
+P: If it preceded by short or long vowel
+H: {p:Examples :}
+P: Ba{b:th} - too{b:th}
+@1170
+L: Lesson 13
+T: Word Practice
+R: {r:Th}in | {r:Th}ink | Ma{r:th} | Clo{r:th}
+R: {r:Th}is | {r:Th}em | Wi{r:th} | Ba{r:th}
+@1180
+L: Lesson 13
+T: Sentence {b:practice :}
+P: Say aloud these Sentences:
+P: 1. {b:Th}is is {b:th}e ba{r:th}
+P: wi{b:th} {r:th}ick clo{b:th}es.
+P: 2.{b:Th}ey {r:th}ink {b:th}at
+P: {b:th}e ma{r:th} test is easy.
+P: 3.{b:Th}en {b:th}e {r:th}ree boys
+P: went wi{b:th} {b:th}em
+@1190
+L: Lesson 13
+T: Phonic story practice
+P: Say this phonic Story aloud:
+P: Be{r:th} {r:th}inks {b:th}at {b:th}e ma{r:th} test is easy. {b:Th}en she sees {r:th}ree
+P: {r:th}in cats wi{b:th} {b:th}eir mo{b:th}er. {b:Th}ey all sit wi{b:th} {b:th}em in {b:th}e
+P: ba{r:th}.
+@1200
+L: Lesson 13
+T: Exercises:
+P: {p:1.} Sort words with sound \ ð\ and \ θ\ :
+P: This - bath - then - think - thunder - thousands
+P: {p:2.} Say the minimal pairs aloud:
+R: Thin – Then | Thought – Though | Thank – Than
+@1210
+T: Lesson 14
+@1220
+L: Lesson 14
+T: /ʃ/ vs /tʃ/
+H: You should
+H: know
+H: ◆ Sound /ʃ/ has several features:
+P: {p:A.} Long {p:“sh”} sound
+P: {p:B.} Continuous sound like telling someone {p:“Shhhh!”} or
+P: the sound of a hushing baby.
+P: {p:C.} /ʃ/ like the sound of static on a TV (continuous).
+@1230
+L: Lesson 14
+T: /ʃ/ vs /tʃ/
+H: You should
+H: know
+H: ◆ Sound /tʃ/ has several features :
+P: A) Short {p:“t”} {p:+} {p:“sh”} together (affricate sound)
+P: B) A sharper, briefer sound like a sneezing sound
+P: (“achoo!”) or the sound of a train starting (“ch-ch-ch”).
+P: C) /tʃ/ like the sound of a camera shutter clicking (short
+P: and percussive).
+@1240
+L: Lesson 14
+T: /ʃ/ vs /tʃ/
+H: How to produce this sound :
+P: {b:/ʃ/}
+R: 1 | {b:Lips} slightly rounded
+R: 2 | Continuous {b:air}
+R: 3 | No {b:stop}
+P: Features:
+P: unvoiced
+P: {r:postalveolar}
+P: fricative
+P: {p:ʃ}
+@1250
+L: Lesson 14
+T: /ʃ/ vs /tʃ/
+H: How to produce this sound :
+P: {b:/tʃ/}
+R: 1 | {b:Tongue} touches ridge like /t/
+R: 2 | Then releases into {b:/ʃ/}
+R: 3 | Combination {b:sound}
+P: / tʃ /
+P: / tʃ /
+@1260
+L: Lesson 14
+H: Note
+H: English letters give following sounds:
+R: /ʃ/ | /tʃ/
+R: Sh = {r:sh}e | {b:Ch} = {b:ch}alk
+R: {r:Tion} = na{r:tion} | {b:Ture} = fu{b:ture}
+R: {r:Sion} = profes{r:sion} | 
+@1270
+L: Lesson 14
+T: Word Practice
+R: {r:Sh}ip | {r:Ch}ip | {r:Sh}eep | Wat{r:ch}
+R: {r:W}ish | Wit{r:ch} | {r:Sh}are | {r:Ch}air
+@1280
+L: Lesson 14
+T: Sentence {b:practice :}
+P: Say these sentences aloud:
+P: 1. The {r:sh}eep eats
+P: {b:ch}eap {b:ch}ips.
+P: 2. {r:Sh}e will wa{r:sh} the
+P: white {b:ch}air.
+P: 3. The {b:ch}ild {b:ch}ose a
+P: {r:sh}iny {r:sh}ip.
+@1290
+L: Lesson 14
+T: Phonic story practice
+P: Say this phonic Story aloud:
+P: {r:Sh}eila bought {b:ch}eap {b:ch}ips and {r:sh}ared them with the
+P: {b:ch}ildren. The {b:ch}ildren {b:ch}ose a {r:sh}iny {r:sh}ip toy and wi{r:sh}ed
+P: to go on a trip.
+@1300
+L: Lesson 14
+T: Exercises
+P: {p:A\} Choose the odd word in pronunciation
+R: Ship | Chip | Sheep
+R: Charge | Sharp | Chin
+R: She | Sharp | Watch
+P: {p:B\} Read the minimal pairs aloud :
+R: Shop | – | chop
+R: She | – | chill
+R: Shock | – | chalk
+R: Mash | – | match
+@1310
+T: Lesson 15
+@1320
+L: Lesson 15
+T: /dʒ/ vs /ʒ/
+H: You should
+H: know
+P: {p:◆} Based on the International Phonetic Alphabet {p:(IPA)},
+P: the sound {p:/dʒ/} is close to the Arabic {p:“ج”} (jīm), but
+P: they are not always identical.
+P: {p:◆} The sound {p:/ʒ/} is close to {p:“ژ”} (as found in Persian
+P: and Kurdish languages) and does not occur in Iraqi
+P: Arabic language.
+@1330
+L: Lesson 15
+H: Note
+H: The difference between the two sounds:
+P: {p:1.} {p:/dʒ/} voiced post-alveolar affricate
+P: {p:2.} {p:/ʒ/} a soft, non-plosive {p:“ج”} similar to the French
+P: “j” as in the word genre (voiced post-alveolar
+P: fricative).
+P: {p:3.} {p:/ʒ/} voiced fricative (smooth, no stop)
+@1340
+L: Lesson 15
+T: /dʒ/ vs /ʒ/
+H: How to produce this sound :
+P: {b:/dʒ/}
+R: 1 | Start like {b:/d/}
+R: 2 | Release into {b:/ʒ/}
+R: 3 | Stronger {b:sound}
+P: /dʒ/
+@1350
+L: Lesson 15
+T: /dʒ/ vs /ʒ/
+H: How to produce this sound :
+P: {b:/ʒ/}
+R: 1 | {b:Tongue} slightly raised
+R: 2 | {b:No} stop
+R: 3 | {b:Voiced}
+R: 4 | {b:Continuous} smooth sound
+P: /ʃ/ shirt crash
+P: /ʒ/ pleasure
+@1360
+L: Lesson 15
+H: Tips
+H: Some of English letters gives theses sounds:
+R: /dʒ/ | /ʒ/
+R: J = {b:job} | -sion = vis{r:ion}
+R: G+e, I, y = {b:gi}ant , {b:ge}neral, {b:gy}m | -sure = mea{r:sure}
+R: Dge = bri{b:dge} | -si-, -su = u{r:su}ally, a{r:si}a
+R: Age = vill{b:age}, {b:age}, c{b:age} | -ge = mira{r:ge}, gara{r:ge}
+@1380
+L: Lesson 15
+T: Sentence {b:practice :}
+P: Say these sentences aloud:
+P: 1. {b:J}ane had a hu{b:g}e
+P: {b:j}ob in {b:J}une.
+P: 2. The vi{r:sion} of the
+P: trea{r:sure} gave her
+P: plea{r:sure}.
+P: 3. The {b:g}iant {b:j}umped
+P: over the lar{b:g}e rock.
+@1400
+L: Lesson 15
+T: Exercises
+P: {p:A\} Say (True or False) :
+R: 1.Garage \ just \ measure | Garage is the odd one (   )
+R: 2.Gesture\treasure\measure | Gesture is the odd one (   )
+R: 3.Treasure \ January \ job | Job is the odd one (   )
+R: 4. Jump \ pleasure \ vision | Vision is the odd one (   )
+P: {p:B\} Read the minimal pairs aloud :
+R: Major | – measure
+R: Region | – vision
+@1410
+T: Lesson 16
+@1420
+L: Lesson 16
+T: Nasal Sound /ŋ/
+H: You should
+H: know
+P: {p:◆} It resembles the Arabic {p:“انـغ”} sound but without the
+P: {p:[غ]} (ghayn) consonant.
+P: {p:◆} It always occurs at the end of syllables:
+P: Sing – long – wing – bring
+@1440
+L: Lesson 16
+H: Note
+P: The sound being described is the voiced velar
+P: nasal {p:[ŋ]}, as in the final sound of the English
+P: words listed.
+P: {p:/ŋ/} is a nasal sound made at the back of the
+P: tongue.
+P: It NEVER uses the sound {p:/g/} after it unless
+P: spelled {p:“ng + g”} (longer words: anger, finger).
+@1450
+L: Lesson 16
+T: Nasal Sound /ŋ/
+H: How to produce this sound :
+P: {b:/ŋ/}
+R: 1 | Back of {b:tongue} touches soft palate
+R: 2 | {b:Air} goes through the nose
+R: 3 | {b:No} release burst
+R: 4 | {b:Lips} neutral
+@1460
+L: Lesson 16
+H: Simple comparison
+P: {p:N} = tongue front
+P: {p:Ŋ} = tongue back
+H: Tip
+P: {p:\ ŋ\} mostly in ( ng,ing,ong)
+@1470
+L: Lesson 16
+T: Word Practice
+P: Say these words aloud
+R: S{r:ing} | W{r:ing} | L{r:ong}
+R: Str{r:ong} | Br{r:ing} | H{r:ung}ry
+@1480
+L: Lesson 16
+T: Sentence {b:practice :}
+P: Say these sentences aloud:
+P: 1. The str{r:ong} k{r:ing}
+P: s{r:ang} a l{r:ong} s{r:ong}.
+P: 2. I am hu{r:ng}ry and
+P: br{r:ing} food with me.
+P: 3. The bird with the
+P: l{r:ong} w{r:ing} can fly
+P: high.
+@1500
+L: Lesson 16
+T: Exercises
+P: {p:A\} Choose the odd word in pronunciation
+R: Sing | Long | Sin
+R: Finger | Longer | Moon
+R: Nice | Song | Finger
+P: {p:B\} Read the minimal pairs aloud :
+R: Sin | – | Sing
+R: Win | – | Wing
+R: Ran | – | Rang
+R: Bag | – | Bang
+R: Log | – | Long
+@1520
+L: Lesson 17
+T: Consonant Sounds /m/ and /n/
+H: You should
+H: know
+P: {p:◆} The sounds {p:/m/} and {p:/n/} are nasal consonants.
+P: {p:◆} This means that {p:air} comes out through the nose,
+P: not the mouth.
+P: {p:◆} {p:/m/} is made with closed lips.
+P: {p:◆} {p:/n/} is made with the tongue touching behind the
+P: teeth.
+@1530
+L: Lesson 17
+T: /m/ Sound
+H: How to produce this sound :
+P: {b:/m/}
+R: 1 | {b:Lips:} closed completely
+R: 2 | {b:Teeth:} not used
+R: 3 | {b:Air:} comes through the nose
+R: 4 | {b:Voice:} ON (voiced sound)
+P: /m/ mode
+P: /n/ neck
+P: Say {p:مممم} and feel the vibration
+P: in your nose.
+@1540
+L: Lesson 17
+T: /n/ Sound
+H: How to produce this sound :
+P: /n/
+P: 1 {b:Lips:} open
+P: 2 {b:Tongue:} touches the alveolar ridge
+P: (behind the upper teeth)
+P: 3 {b:Air:} comes through the nose
+P: 4 {b:Voice:} ON
+R: bilabial | alveolar
+R: both lips | tongue to alveolar ridge
+R: /m/ mode | /n/ neck
+P: Say {p:ننن} and notice the tongue
+P: position.
+@1550
+L: Lesson 17
+T: Key Differences Between /m/ and /n/
+R: Features | \m\ | \n\
+R: {p:Lips} | Closed | Open
+R: {p:Tongue} | Down | Touches the alveolar ridge
+R: {p:Air} | Through nose | Through nose
+R: {p:Voice} | Yes | Yes
+@1560
+L: Lesson 17
+T: Word Practice
+H: Say these words aloud - {p:/m/} words
+R: {r:M}an | {r:M}oon | {r:M}ilk | {r:M}ap
+P: {p:اسم}
+R: Ti{r:m}e | Na{r:m}e | Ho{r:m}e | S{r:m}ile
+@1570
+L: Lesson 17
+T: Word Practice
+H: Say these words aloud - {p:/n/} words
+R: {r:N}ose | {r:N}et | Su{r:n} | Te{r:n}
+R: {r:N}ice | Pe{r:n} | Ru{r:n} | Ca{r:n}
+@1590
+L: Lesson 17
+T: Sentence {b:practice :}
+H: Say these sentences aloud:
+P: 1. The {r:m}a{b:n} has a {r:m}ap.
+P: 2. The su{b:n} is i{b:n} the sky.
+P: 3. The {r:m}oo{b:n} is {b:n}ice to{b:n}ight.
+@1600
+L: Lesson 17
+T: Sentence {b:practice :}
+H: Say these sentences aloud:
+P: 4. I ra{b:n} to the {r:m}all.
+P: 5. {r:M}y {b:n}a{r:m}e is Sa{r:m}.
+@1610
+L: Lesson 17
+T: Phonic story practice
+H: Say this story aloud :
+P: Sa{r:m} is a {b:n}ice {r:m}a{b:n}. He has a {r:m}ap a{b:n}d a pe{b:n}. I{b:n} the
+P: {r:m}or{b:n}{g:ing}, he ru{b:n}s i{b:n} the garde{b:n}.
+P: At {b:n}ight, he sees the {r:m}oo{b:n} a{b:n}d s{r:m}iles.
+@1620
+L: Lesson 17
+T: Exercises
+P: {p:A\} Choose the odd word in pronunciation
+R: Moon | Nice | Milk
+R: Might | Night | Neck
+R: Foam | Fun | Spoon
+P: {p:B\} Say aloud these words :
+P: 1. Man – moon – milk
+P: 2. Nose – net – night
+P: 3. Ram – ran
+P: 4. Sum – sun
+@1640
+L: Lesson 18
+T: Silent letters ( t, b,g,k,w)
+H: You should know
+P: ◆ A silent letter is a letter that appears in the
+P: spelling of a word but is not pronounced. Silent
+P: letters do not have a sound, help with spelling, not
+P: pronunciation, and are very common in English.
+@1660
+L: Lesson 18
+T: Word Practice
+R: Lis{r:t}en | Fas{r:t}en | Cas{r:t}le
+R: Whis{r:t}le | Ma{r:t}ch | Wa{r:t}ch
+@1680
+L: Lesson 18
+T: Word Practice
+R: Bom{r:b} | Com{r:b} | Lam{r:b}
+R: Clim{r:b} | Thum{r:b} | Dum{r:b}
+@1690
+L: Lesson 18
+T: Notice
+H: Silent G
+P: {p:G} is silent before N
+H: Pattern
+P: {r:G}{p:n– / –}{r:g}{p:n}
+@1700
+L: Lesson 18
+T: Word Practice
+R: {r:G}nome | {r:G}nat | Si{r:g}n
+R: Desi{r:g}n | Forei{r:g}n
+@1710
+L: Lesson 18
+T: Notice
+H: Silent K
+P: {p:K} is silent before N at the beginning
+P: of a word
+P: {p:Pattern:} {r:k}{p:n–}
+@1720
+L: Lesson 18
+T: Word Practice
+R: {r:K}now | {r:K}nife | {r:K}nee
+R: {r:K}nock | {r:K}night
+@1740
+L: Lesson 18
+T: Word Practice
+R: {r:W}rite | {r:W}rong | {r:W}rap
+R: {r:W}rist | {r:W}reck
+@1750
+L: Lesson 18
+T: Sentence {b:practice :}
+H: Say these sentences aloud:
+P: 1. I {r:k}now the ans{r:w}er.
+P: 2. She lis{r:t}ens carefully.
+P: 3. He {r:w}rote a letter.
+@1760
+L: Lesson 18
+T: Exercises
+P: {p:1.} Which word has a silent k?
+R: cat | know
+P: {p:2.} Which word has a silent w?
+R: Write | right
+P: {p:3.} Which word has a silent g?
+R: sign | giant
+P: {p:4.} Which word has a silent b?
+R: Climb | boy
+P: {p:5.} Which word has a silent t?
+R: Listen | fast
+@1770
+T: Lesson 19
+@1880
+L: Lesson 19
+T: Exercises
+P: {p:A\} Choose the correct item.
+P: 1. These words {r:(dogs, bags, chairs)} end with ...
+P: a)/s/ b) /z/ c)/iz/
+P: 2. These words {r:(cats, Fats, Clicks)} end with ...
+P: a)/s/ b)/z/ c)/iz/
+P: 3. These words {r:(watches, dishes, buses)} end with
+P: a)/s/ b) /z/ c)/iz/
+@1900
+L: Lesson 20
+T: Past Ed
+H: You should know
+P: ◆ For regular verbs, we form the past tense by
+P: adding -ed to the base form.
+P: ◆ {p:Basic Rule of Regular Verbs}
+P: Base Form + ed → Past Simple
+@1901
+L: Lesson 20
+T: Word Practice
+R: Work → worked | Play → played | Call → called
+R: Clean → cleaned | Watch → watched
+@1920
+L: Lesson 20
+T: Spelling
+H: Tips:
+P: {p:1.} If the verb ends in ({r:e}), add only {r:-d}
+P: Pattern: verb + d
+@1930
+L: Lesson 20
+T: Word Practice
+R: Lov{r:e} → loved | Lik{r:e} → liked | Liv{r:e} → lived
+@1940
+L: Lesson 20
+T: Spelling
+H: Tips:
+P: {p:2.} If the verb ends in {b:(consonant + y)}, we change {b:(y)}
+P: {b:to (i)} and add {b:( ed)}
+P: {o:Pattern:} {b:consonant + y → ied}
+@1950
+L: Lesson 20
+T: Word Practice
+R: Stu{b:dy} → stud{b:ied} | Car{b:ry} → carr{b:ied}
+R: Hur{b:ry} → hurr{b:ied} | T{b:ry} → tr{b:ied}
+@1960
+L: Lesson 20
+T: Notice
+P: If the verb ends in {o:vowel + y, we do}
+P: {o:NOT change y:}
+P: Pl{o:ay} → pl{o:ayed}
+P: Enj{o:oy} → enj{o:oyed}
+@1980
+L: Lesson 20
+T: Word Practice
+R: St{g:op} → sto{g:pped} | Pl{g:an} → pla{g:nned}
+R: Dr{g:op} → dro{g:pped} | R{g:ub} → ru{g:bbed}
+@2000
+L: Lesson 20
+T: Word Practice
+R: Wor{r:k} → work{r:ed} | Sto{r:p} → sto{r:pped}
+R: Lau{r:gh} → lau{r:ghed} | Wa{r:sh} → wa{r:shed}
+@10000
+P: tops, similar
+P: pronunciation of /g/ differs slightly
+P: (neither like a kāf with kasrah nor like
+P: the Iraqi gāf).
+P: Test: Place your hand on your throat :
+P: /g/ vibrates, /k/ does not vibrate.
+@10001
+P: G + a o u
+H: Examples :
+P: Go - Game - Gone
+P: 4. gh = f
+H: Examples :
+P: Laugh - cough
+H: Examples :
+P: Giraffe - giant - gym
+P: 3. gn= at the beginning or
+P: end of word (g) is silent
+H: Examples :
+P: Gnat - gnome gnaw
+@10002
+P: /ɒ/
+P: 1 {b:Tongue position:} low
+P: and back in the mouth
+P: 2 {b:Lips:} rounded
+P: 3 {b:Jaw:} open
+P: 4 {b:Voice:} voiced (the vocal
+P: cords vibrate)
+P: /ɒ/
+P: Drop the jaw just a little and
+P: round the lips

@@ -1,0 +1,42 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
+android {
+    namespace "com.iqadam.english"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.iqadam.english"
+        minSdk 26
+        targetSdk 34
+        versionCode 98
+        versionName "91.0"
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt")
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = "17" }
+    testOptions { unitTests {
+        includeAndroidResources = true
+        all {
+            // صور الشاشات تُرسم من الكود نفسه بلا هاتف؛ ملفاتها المؤقتة على F لأن C شبه ممتلئ
+            systemProperty "user.home", "F:/tools/robolectric-home"
+            systemProperty "java.io.tmpdir", "F:/tools/tmp"
+            systemProperty "robolectric.graphicsMode", "NATIVE"
+            systemProperty "shots.dir", file("build/screens").absolutePath
+            maxHeapSize = "1200m"
+            jvmArgs '--add-opens=java.base/java.io=ALL-UNNAMED' // حتى يغلق Robolectric ملفات الصوت
+            testLogging { events "failed"; exceptionFormat "full" }
+        }
+    } }
+}
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "org.robolectric:robolectric:4.14.1"
+}

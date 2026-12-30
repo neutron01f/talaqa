@@ -1,0 +1,1486 @@
+@Meeting a New Neighbour|التعرف على جار جديد|محادثة|3
+Ali|Good evening. I think you are our new neighbour. My name is Ali.|مساء الخير. أظن أنك جارنا الجديد. اسمي علي.
+John|Good evening, Ali. Yes, we moved in on Saturday. I am John.|مساء الخير يا علي. نعم، انتقلنا يوم السبت. أنا جون.
+Ali|Welcome to our street. Where are you from, John?|أهلًا بك في شارعنا. من أين أنت؟
+John|I am from Canada. I teach English at the university.|أنا من كندا. أدرّس الإنكليزية في الجامعة.
+Ali|That is great! I am trying to improve my English. Do you like it here?|هذا رائع! أنا أحاول تحسين إنكليزيتي. هل أعجبك المكان؟
+John|Very much. People are kind, and the food is amazing. The summer is a bit hot for me, though.|كثيرًا. الناس طيبون والطعام رائع. لكن الصيف حار قليلًا علي.
+Ali|Everyone says that. You will get used to it. Do you need anything for the house?|الجميع يقول هذا. ستتعود. هل تحتاج شيئًا للبيت؟
+John|Actually, I am looking for a good market and a place to fix my car.|في الحقيقة أبحث عن سوق جيد ومكان لتصليح سيارتي.
+Ali|The market is ten minutes from here. My cousin can fix your car. I will call him tomorrow.|السوق على بعد عشر دقائق. ابن عمي يصلّح سيارتك. سأتصل به غدًا.
+John|That is very generous. How can I thank you?|هذا كرم كبير. كيف أشكرك؟
+Ali|Come and have dinner with us on Friday. Bring your family.|تعال تعشَّ معنا يوم الجمعة، وأحضر عائلتك.
+John|We would love to. What time should we come?|يسعدنا ذلك. في أي ساعة نأتي؟
+Ali|At eight o'clock. And please, come hungry!|في الثامنة. وأرجوك تعال جائعًا!
+John|I promise. See you on Friday.|أعدك. أراك الجمعة.
+@A Job Interview|مقابلة عمل|محادثة|3
+Manager|Please sit down. Can you tell me about yourself?|تفضل اجلس. هل تحدثني عن نفسك؟
+Noor|Thank you. My name is Noor. I studied computer science and I finished last year.|شكرًا. اسمي نور. درست علوم الحاسوب وتخرجت السنة الماضية.
+Manager|What have you done since then?|ماذا فعلت منذ ذلك الوقت؟
+Noor|I have worked in a small company for eight months. I helped customers and fixed problems.|عملت في شركة صغيرة ثمانية أشهر. كنت أساعد الزبائن وأحل المشاكل.
+Manager|Why do you want to work with us?|لماذا تريدين العمل معنا؟
+Noor|Your company builds tools for schools. I believe education can change people's lives.|شركتكم تصنع أدوات للمدارس. أؤمن أن التعليم يغيّر حياة الناس.
+Manager|What is your greatest strength?|ما أكبر نقاط قوتك؟
+Noor|I do not give up easily. When I do not know something, I study it until I understand.|لا أستسلم بسهولة. حين لا أعرف شيئًا أدرسه حتى أفهمه.
+Manager|And your weakness?|وما نقطة ضعفك؟
+Noor|I used to feel nervous when I spoke in front of people, so I have been practising every week.|كنت أتوتر حين أتكلم أمام الناس، لذا أتمرن كل أسبوع.
+Manager|Good answer. Where do you see yourself in five years?|جواب جيد. أين ترين نفسك بعد خمس سنوات؟
+Noor|I would like to lead a small team and keep learning.|أود أن أقود فريقًا صغيرًا وأستمر في التعلم.
+Manager|Do you have any questions for me?|هل عندك سؤال لي؟
+Noor|Yes. What does a normal day look like in this job?|نعم. كيف يكون اليوم العادي في هذا العمل؟
+Manager|We start with a short meeting, then everyone works on their own tasks. We will call you next week.|نبدأ باجتماع قصير ثم يعمل كل واحد على مهامه. سنتصل بك الأسبوع القادم.
+Noor|Thank you for your time. I hope to hear from you.|شكرًا على وقتك. أتمنى أن أسمع منكم.
+@Planning a Family Trip|تخطيط رحلة عائلية|محادثة|3
+Father|The holiday starts next week. Where shall we go?|العطلة تبدأ الأسبوع القادم. أين نذهب؟
+Sara|I want to see the mountains in the north. It is cool there.|أريد رؤية جبال الشمال. الجو لطيف هناك.
+Mother|The north is lovely, but it is a long drive. Your grandmother gets tired in the car.|الشمال جميل لكن الطريق طويل، وجدتك تتعب في السيارة.
+Sara|We could stop on the way and rest for one night.|يمكننا أن نتوقف في الطريق ونرتاح ليلة.
+Father|That is a good idea. How much will it cost?|فكرة جيدة. كم ستكلف؟
+Mother|If we rent one big house, it will be cheaper than two hotel rooms.|إذا استأجرنا بيتًا كبيرًا سيكون أرخص من غرفتين في فندق.
+Sara|I can search for houses tonight and show you the photos.|أستطيع البحث عن بيوت الليلة وأريكم الصور.
+Father|Choose one with a kitchen, so we can cook our own food.|اختاري بيتًا فيه مطبخ لنطبخ بأنفسنا.
+Mother|And it should be near a doctor or a pharmacy, just in case.|وينبغي أن يكون قريبًا من طبيب أو صيدلية احتياطًا.
+Sara|All right. Who will water our plants while we are away?|حسنًا. من سيسقي نباتاتنا ونحن غائبون؟
+Father|I will ask our neighbour. He still has our spare key.|سأطلب من جارنا، فما زال عنده المفتاح الاحتياطي.
+Mother|Then it is settled. We leave on Sunday morning, early!|اتفقنا إذن. نغادر صباح الأحد مبكرًا!
+@Debate: Are Phones Good for Students?|نقاش: هل الهاتف مفيد للطالب؟|نقاش|4
+Teacher|Today we will discuss one question: should students bring phones to school? Huda, you may start.|اليوم نناقش سؤالًا: هل يجلب الطلاب هواتفهم للمدرسة؟ ابدئي يا هدى.
+Huda|I believe they should. A phone is a library in your pocket. You can check a new word in a few seconds.|أرى أن نعم. الهاتف مكتبة في جيبك، تبحث عن كلمة جديدة بثوانٍ.
+Yasir|I see your point, but I disagree. Most students do not open a dictionary. They open games and videos.|أفهم رأيك لكني أختلف. أغلب الطلاب لا يفتحون القاموس بل الألعاب والمقاطع.
+Huda|That is a problem of rules, not of phones. The teacher can ask us to use them only for the lesson.|هذه مشكلة قوانين لا مشكلة هواتف. يمكن للمعلم أن يحدد استعمالها للدرس فقط.
+Yasir|Can one teacher watch thirty screens at the same time? I do not think that is realistic.|هل يراقب معلم واحد ثلاثين شاشة معًا؟ لا أظن ذلك واقعيًا.
+Teacher|Both of you have good reasons. Does anyone have evidence from their own life?|كلاكما عنده حجة. هل عند أحد دليل من تجربته؟
+Huda|Last month I recorded myself reading English. My pronunciation improved because I could hear my mistakes.|الشهر الماضي سجلت قراءتي بالإنكليزية، وتحسن نطقي لأني سمعت أخطائي.
+Yasir|That is excellent, but you did it at home. At school we have something a phone cannot give: each other.|هذا ممتاز لكنك فعلته في البيت. في المدرسة عندنا ما لا يعطيه الهاتف: بعضنا.
+Huda|I agree that talking to people is important. However, some shy students find it easier to practise with a phone first.|أوافق أن الكلام مع الناس مهم، لكن بعض الخجولين يسهل عليهم التمرن مع الهاتف أولًا.
+Yasir|That is true. Perhaps phones could stay in bags and come out only for special activities.|هذا صحيح. ربما تبقى الهواتف في الحقائب وتخرج لأنشطة خاصة فقط.
+Huda|I can accept that, if the activities happen often enough.|أقبل بذلك إذا كانت الأنشطة كافية.
+Teacher|Wonderful. You listened, you disagreed politely, and you found a middle way.|رائع. استمعتما، واختلفتما بأدب، ووجدتما حلًا وسطًا.
+@Debate: City or Village?|نقاش: المدينة أم القرية؟|نقاش|4
+Karim|In my opinion, life in a city is much better. There are good hospitals, universities and many jobs.|برأيي الحياة في المدينة أفضل بكثير. فيها مستشفيات وجامعات ووظائف كثيرة.
+Zainab|Those things matter, but what is the price? Traffic, noise and very high rents.|هذه مهمة، لكن ما الثمن؟ زحام وضجيج وإيجارات عالية جدًا.
+Karim|You can live far from the noisy centre and still use all the services.|يمكنك السكن بعيدًا عن المركز الصاخب وتستفيد من الخدمات.
+Zainab|Then you spend two hours on the road every day. In my village I walk to work in five minutes.|حينها تقضي ساعتين في الطريق يوميًا. في قريتي أمشي للعمل في خمس دقائق.
+Karim|But what if your child wants to study medicine? A village has no college.|لكن ماذا لو أراد ابنك دراسة الطب؟ القرية ليس فيها كلية.
+Zainab|He can study in the city and then return. Villages need doctors more than cities do.|يدرس في المدينة ثم يعود. القرى أحوج للأطباء من المدن.
+Karim|Most young people never return. You know that.|أغلب الشباب لا يعودون، وأنت تعلم.
+Zainab|Because nobody builds anything there. With fast internet and better roads, many would stay.|لأن أحدًا لا يبني شيئًا هناك. بإنترنت سريع وطرق أفضل سيبقى كثيرون.
+Karim|I have to admit that is a strong argument. A person could work for a city company from a village.|أعترف أنها حجة قوية. يمكن للإنسان أن يعمل لشركة في المدينة وهو في قريته.
+Zainab|And I admit that cities give chances we do not have yet. The best place depends on what a person needs.|وأعترف أن المدن تعطي فرصًا ليست عندنا بعد. المكان الأفضل يعتمد على حاجة الإنسان.
+Karim|So which one would you choose for your own family?|إذن أيهما تختارين لعائلتك؟
+Zainab|A small town near a big city. Then we can have quiet nights and good services.|بلدة صغيرة قرب مدينة كبيرة، فنحصل على ليالٍ هادئة وخدمات جيدة.
+@Debate: Should We Learn from Mistakes or Avoid Them?|نقاش: هل الخطأ عيب؟|نقاش|4
+Mona|I never speak English until my sentence is perfect. Mistakes make me feel stupid.|لا أتكلم بالإنكليزية حتى تكون جملتي كاملة الصحة. الخطأ يشعرني بالغباء.
+Sami|Then when do you speak?|ومتى تتكلمين إذن؟
+Mona|Well, not very often.|في الحقيقة، ليس كثيرًا.
+Sami|A child falls many times before walking. Nobody laughs and says, "Stop trying until you can run."|الطفل يسقط مرارًا قبل المشي. لا أحد يقول له: لا تحاول حتى تستطيع الركض.
+Mona|A child is not afraid. Adults are different. People judge us.|الطفل لا يخاف. الكبار مختلفون، الناس تحكم علينا.
+Sami|Some do. But most people are happy when you try to speak their language.|بعضهم نعم، لكن أغلب الناس يفرحون حين تحاول التكلم بلغتهم.
+Mona|What if I repeat the same mistake for years?|وماذا لو كررت الخطأ نفسه سنوات؟
+Sami|That happens only if you do not listen back. Record yourself, correct one thing, and try again.|هذا يحدث فقط إن لم تراجعي. سجلي صوتك وصححي شيئًا واحدًا وأعيدي.
+Mona|So the goal is not to avoid mistakes, but to use them.|إذن الهدف ليس تجنب الخطأ بل الاستفادة منه.
+Sami|Exactly. A mistake that you notice is a lesson that you get for free.|بالضبط. الخطأ الذي تنتبهين له درس مجاني.
+Mona|All right. I will speak for five minutes today, mistakes and all.|حسنًا. سأتكلم اليوم خمس دقائق بأخطائي كلها.
+Mona|Will you listen and tell me one thing to improve?|هل تسمعني وتقول لي شيئًا واحدًا أحسّنه؟
+Sami|With pleasure. And you can do the same for me.|بكل سرور، وأنت تفعلين الشيء نفسه معي.
+@Meeting a New Neighbor|التعرف على جار جديد|محادثة|1
+Ali|Hello, I am your neighbor.|مرحباً، أنا جارك.
+Sam|Hello, nice to meet you.|مرحباً، تشرفت بمعرفتك.
+Ali|My name is Ali.|اسمي علي.
+Sam|I am Sam.|أنا سام.
+Ali|Where are you from?|من أين أنت؟
+Sam|I am from Basra.|أنا من البصرة.
+Ali|Do you have children?|هل لديك أطفال؟
+Sam|Yes, I have two sons.|نعم، لديّ ولدان.
+Ali|That is nice.|هذا جميل.
+Sam|Is the market near here?|هل السوق قريب من هنا؟
+Ali|Yes, it is very close.|نعم، إنه قريب جداً.
+Sam|Thank you for your help.|شكراً على مساعدتك.
+@Buying Vegetables|شراء الخضار|محادثة|1
+Seller|Good morning, what do you need?|صباح الخير، ماذا تحتاجين؟
+Mona|I need tomatoes, please.|أحتاج طماطم من فضلك.
+Seller|How many kilos?|كم كيلو؟
+Mona|Two kilos.|كيلوان.
+Seller|Here you are.|تفضلي.
+Mona|Are the cucumbers fresh?|هل الخيار طازج؟
+Seller|Yes, very fresh.|نعم، طازج جداً.
+Mona|Give me one kilo.|أعطني كيلو واحداً.
+Seller|Anything else?|هل من شيء آخر؟
+Mona|No, how much is it?|لا، كم الحساب؟
+Seller|Four thousand dinars.|أربعة آلاف دينار.
+Mona|Here is the money.|هذا هو المبلغ.
+@Asking the Time|السؤال عن الوقت|محادثة|1
+Omar|Excuse me, what time is it?|عفواً، كم الساعة؟
+Lina|It is nine o'clock.|إنها التاسعة.
+Omar|Oh, I am late.|أوه، أنا متأخر.
+Lina|Where are you going?|إلى أين أنت ذاهب؟
+Omar|I am going to the bank.|أنا ذاهب إلى المصرف.
+Lina|The bank opens at nine.|المصرف يفتح في التاسعة.
+Omar|So it is open now.|إذن هو مفتوح الآن.
+Lina|Yes, it is open.|نعم، إنه مفتوح.
+Omar|Is it far?|هل هو بعيد؟
+Lina|No, only five minutes.|لا، خمس دقائق فقط.
+Omar|Thank you very much.|شكراً جزيلاً.
+Lina|You are welcome.|عفواً.
+@Breakfast at Home|الفطور في البيت|محادثة|1
+Mum|Breakfast is ready.|الفطور جاهز.
+Yusuf|What do we have?|ماذا عندنا؟
+Mum|Eggs and bread.|بيض وخبز.
+Yusuf|Is there any jam?|هل يوجد مربى؟
+Mum|Yes, date syrup and jam.|نعم، دبس ومربى.
+Yusuf|I like date syrup.|أنا أحب الدبس.
+Mum|Wash your hands first.|اغسل يديك أولاً.
+Yusuf|My hands are clean.|يداي نظيفتان.
+Mum|Go and wash them.|اذهب واغسلهما.
+Yusuf|All right, Mum.|حسناً يا أمي.
+Mum|Do you want milk?|هل تريد حليباً؟
+Yusuf|Yes, a small glass.|نعم، قدحاً صغيراً.
+@At the Pharmacy|في الصيدلية|محادثة|1
+Nadia|Good evening.|مساء الخير.
+Doctor|Good evening, can I help you?|مساء الخير، هل أساعدك؟
+Nadia|I have a headache.|عندي صداع.
+Doctor|Do you have a fever?|هل عندك حرارة؟
+Nadia|No, only a headache.|لا، صداع فقط.
+Doctor|Do you sleep well?|هل تنامين جيداً؟
+Nadia|No, not this week.|لا، ليس هذا الأسبوع.
+Doctor|Drink water and rest.|اشربي الماء وارتاحي.
+Nadia|Do I need medicine?|هل أحتاج إلى دواء؟
+Doctor|Take this after food.|خذي هذا بعد الطعام.
+Nadia|How much is it?|كم سعره؟
+Doctor|Three thousand dinars.|ثلاثة آلاف دينار.
+@Where Is My Book|أين كتابي|محادثة|1
+Sara|Where is my book?|أين كتابي؟
+Dad|Which book?|أي كتاب؟
+Sara|My English book.|كتاب الإنكليزي.
+Dad|Is it in your bag?|هل هو في حقيبتك؟
+Sara|No, it is not.|لا، ليس فيها.
+Dad|Look under the bed.|انظري تحت السرير.
+Sara|There is only a shoe.|لا يوجد سوى حذاء.
+Dad|Look on the table.|انظري على المنضدة.
+Sara|It is not there.|ليس هناك.
+Dad|Is this your book?|هل هذا كتابك؟
+Sara|Yes, where was it?|نعم، أين كان؟
+Dad|It was on my chair.|كان على كرسيّ.
+@Taking a Taxi|ركوب التكسي|محادثة|1
+Driver|Where do you want to go?|إلى أين تريد الذهاب؟
+Zaid|To the train station, please.|إلى محطة القطار من فضلك.
+Driver|Please get in.|تفضل اصعد.
+Zaid|How much is it?|كم الأجرة؟
+Driver|Five thousand dinars.|خمسة آلاف دينار.
+Zaid|That is good.|هذا مناسب.
+Driver|Is the air cool enough?|هل التبريد كافٍ؟
+Zaid|Yes, it is fine.|نعم، إنه جيد.
+Driver|The road is busy today.|الطريق مزدحم اليوم.
+Zaid|My train is at ten.|قطاري في العاشرة.
+Driver|Do not worry, we have time.|لا تقلق، لدينا وقت.
+Zaid|Stop here, thank you.|قف هنا، شكراً.
+@A Phone Call to a Friend|مكالمة مع صديق|محادثة|1
+Hadi|Hello, is this Karam?|ألو، هل هذا كرم؟
+Karam|Yes, hello Hadi.|نعم، أهلاً هادي.
+Hadi|How are you?|كيف حالك؟
+Karam|I am fine, and you?|أنا بخير، وأنت؟
+Hadi|I am good.|أنا بخير.
+Karam|Are you at work?|هل أنت في العمل؟
+Hadi|No, I am at home.|لا، أنا في البيت.
+Karam|Come and drink tea with me.|تعال واشرب الشاي معي.
+Hadi|When?|متى؟
+Karam|At six o'clock.|في السادسة.
+Hadi|Good, I can come.|جيد، أستطيع المجيء.
+Karam|See you later.|أراك لاحقاً.
+@The Weather Today|طقس اليوم|محادثة|1
+Rami|It is very hot today.|الجو حار جداً اليوم.
+Dina|Yes, too hot.|نعم، حار أكثر من اللازم.
+Rami|I do not like summer.|أنا لا أحب الصيف.
+Dina|I like summer evenings.|أنا أحب أمسيات الصيف.
+Rami|Why?|لماذا؟
+Dina|We sit on the roof.|نجلس على السطح.
+Rami|That is nice.|هذا جميل.
+Dina|What do you like?|ماذا تحب أنت؟
+Rami|I like winter.|أحب الشتاء.
+Dina|Winter is cold.|الشتاء بارد.
+Rami|I like warm soup.|أحب الحساء الدافئ.
+Dina|I like soup too.|أنا أحب الحساء أيضاً.
+@Visiting Grandmother|زيارة الجدة|محادثة|1
+Grandma|Come in, my dear.|ادخلي يا عزيزتي.
+Reem|Hello, Grandma.|مرحباً يا جدتي.
+Grandma|Are you hungry?|هل أنت جائعة؟
+Reem|A little.|قليلاً.
+Grandma|I have soup and bread.|عندي حساء وخبز.
+Reem|I love your soup.|أحب حساءك.
+Grandma|How is your mother?|كيف حال أمك؟
+Reem|She is very well.|إنها بخير جداً.
+Grandma|Is she busy?|هل هي مشغولة؟
+Reem|Yes, she has work today.|نعم، عندها عمل اليوم.
+Grandma|Sit here next to me.|اجلسي هنا بجانبي.
+Reem|I am happy to be here.|أنا سعيدة بوجودي هنا.
+@My Family|عائلتي|محادثة|1
+Ben|Do you have a big family?|هل عائلتك كبيرة؟
+Huda|Yes, we are seven.|نعم، نحن سبعة.
+Ben|How many brothers?|كم أخاً لديك؟
+Huda|I have three brothers.|لديّ ثلاثة إخوة.
+Ben|And sisters?|والأخوات؟
+Huda|One sister.|أخت واحدة.
+Ben|What does your father do?|ماذا يعمل أبوك؟
+Huda|He is a farmer.|إنه فلاح.
+Ben|And your mother?|وأمك؟
+Huda|She is a nurse.|إنها ممرضة.
+Ben|Do you live together?|هل تعيشون معاً؟
+Huda|Yes, in one house.|نعم، في بيت واحد.
+@At the Bread Oven|عند تنور الخبز|محادثة|1
+Baker|Good morning.|صباح الخير.
+Fadi|Good morning, I want bread.|صباح الخير، أريد خبزاً.
+Baker|How many loaves?|كم رغيفاً؟
+Fadi|Eight loaves, please.|ثمانية أرغفة من فضلك.
+Baker|Please wait a minute.|انتظر دقيقة من فضلك.
+Fadi|No problem.|لا مشكلة.
+Baker|Do you want them crisp?|هل تريده مقرمشاً؟
+Fadi|No, I like it soft.|لا، أحبه طرياً.
+Baker|Here is your bread.|هذا خبزك.
+Fadi|It is very hot.|إنه حار جداً.
+Baker|Take this paper.|خذ هذه الورقة.
+Fadi|Thank you, goodbye.|شكراً، مع السلامة.
+@Homework Time|وقت الواجب|محادثة|1
+Dad|Do you have homework?|هل عندك واجب؟
+Noor|Yes, a little.|نعم، قليل.
+Dad|What is it?|ما هو؟
+Noor|Numbers and colors.|الأرقام والألوان.
+Dad|What color is the sky?|ما لون السماء؟
+Noor|It is blue.|إنها زرقاء.
+Dad|And the grass?|والعشب؟
+Noor|The grass is green.|العشب أخضر.
+Dad|How much is two and three?|كم يساوي اثنان وثلاثة؟
+Noor|It is five.|يساوي خمسة.
+Dad|Very good.|جيد جداً.
+Noor|Can I play now?|هل أستطيع اللعب الآن؟
+@Making Tea for Guests|إعداد الشاي للضيوف|محادثة|1
+Layla|The guests are here.|وصل الضيوف.
+Amir|I can make tea.|أستطيع إعداد الشاي.
+Layla|Use the big pot.|استعمل الإبريق الكبير.
+Amir|Where is it?|أين هو؟
+Layla|It is on the shelf.|إنه على الرف.
+Amir|How many cups?|كم قدحاً؟
+Layla|Five cups.|خمسة أقداح.
+Amir|Do they take sugar?|هل يشربونه بالسكر؟
+Layla|Put the sugar on the tray.|ضع السكر في الصينية.
+Amir|The water is boiling.|الماء يغلي.
+Layla|Add the tea now.|أضف الشاي الآن.
+Amir|It smells very good.|رائحته طيبة جداً.
+@At the Clothes Shop|في محل الملابس|محادثة|1
+Clerk|Can I help you?|هل أساعدك؟
+Tara|I want a shirt.|أريد قميصاً.
+Clerk|What color do you like?|أي لون تحبين؟
+Tara|White, please.|الأبيض من فضلك.
+Clerk|What size?|ما المقاس؟
+Tara|Medium.|وسط.
+Clerk|Try this one.|جربي هذا.
+Tara|It is a bit big.|إنه كبير قليلاً.
+Clerk|Here is a small one.|هذا مقاس صغير.
+Tara|This one is good.|هذا جيد.
+Clerk|Do you want a bag?|هل تريدين كيساً؟
+Tara|Yes, please.|نعم من فضلك.
+@A Day Off|يوم العطلة|محادثة|1
+Jad|Tomorrow is a holiday.|غداً عطلة.
+Maya|What do you want to do?|ماذا تريد أن تفعل؟
+Jad|I want to sleep late.|أريد أن أنام حتى وقت متأخر.
+Maya|Only sleep?|تنام فقط؟
+Jad|No, I want to walk too.|لا، أريد أن أتمشى أيضاً.
+Maya|Where?|أين؟
+Jad|Near the river.|قرب النهر.
+Maya|Can I come?|هل أستطيع المجيء؟
+Jad|Of course you can.|بالطبع تستطيعين.
+Maya|I can bring food.|أستطيع أن أجلب الطعام.
+Jad|And I can bring water.|وأنا أجلب الماء.
+Maya|Great, see you tomorrow.|رائع، أراك غداً.
+@The Sick Child|الطفل المريض|محادثة|1
+Mum|What is wrong, Adam?|ما بك يا آدم؟
+Adam|My stomach hurts.|بطني يؤلمني.
+Mum|What did you eat?|ماذا أكلت؟
+Adam|I ate many sweets.|أكلت حلويات كثيرة.
+Mum|How many?|كم قطعة؟
+Adam|I do not know.|لا أعرف.
+Mum|Drink some warm water.|اشرب بعض الماء الدافئ.
+Adam|I do not want water.|لا أريد ماءً.
+Mum|Please drink a little.|اشرب قليلاً من فضلك.
+Adam|All right.|حسناً.
+Mum|Now lie down and rest.|الآن استلقِ وارتح.
+Adam|No more sweets today.|لا حلويات بعد اليوم.
+@Finding the Way|البحث عن الطريق|محادثة|1
+Visitor|Excuse me, where is the park?|عفواً، أين المتنزه؟
+Kamal|Go straight ahead.|امشِ إلى الأمام مباشرة.
+Visitor|And then?|وبعدها؟
+Kamal|Turn right at the school.|انعطف يميناً عند المدرسة.
+Visitor|Right at the school.|يميناً عند المدرسة.
+Kamal|Yes, then walk a little.|نعم، ثم امشِ قليلاً.
+Visitor|Is it on the left?|هل هو على اليسار؟
+Kamal|Yes, on your left.|نعم، على يسارك.
+Visitor|Is it a long walk?|هل المسافة طويلة؟
+Kamal|No, about ten minutes.|لا، نحو عشر دقائق.
+Visitor|You are very kind.|أنت لطيف جداً.
+Kamal|Have a nice day.|أتمنى لك يوماً سعيداً.
+@What Do You Cook|ماذا تطبخين|محادثة|1
+Salma|What are you cooking?|ماذا تطبخين؟
+Rima|I am cooking bean stew.|أطبخ مرق الفاصوليا.
+Salma|It smells nice.|رائحته طيبة.
+Rima|Do you like it?|هل تحبينه؟
+Salma|Yes, with rice.|نعم، مع الرز.
+Rima|Stay and eat with us.|ابقي وكلي معنا.
+Salma|Thank you, I can stay.|شكراً، أستطيع البقاء.
+Rima|Can you cut the salad?|هل تقطعين السلطة؟
+Salma|Sure, where is the knife?|بالتأكيد، أين السكين؟
+Rima|It is in the drawer.|إنها في الدرج.
+Salma|Do you want lemon?|هل تريدين ليموناً؟
+Rima|Yes, a lot of lemon.|نعم، كثيراً من الليمون.
+@Good Night|تصبحون على خير|محادثة|1
+Dad|It is time for bed.|حان وقت النوم.
+Lara|I am not tired.|لست متعبة.
+Dad|Look at the clock.|انظري إلى الساعة.
+Lara|It is only nine.|إنها التاسعة فقط.
+Dad|You have school tomorrow.|عندك مدرسة غداً.
+Lara|Can I have some water?|هل لي ببعض الماء؟
+Dad|Here is your water.|تفضلي الماء.
+Lara|Where is my doll?|أين دميتي؟
+Dad|She is on your pillow.|إنها على مخدتك.
+Lara|Please leave the light on.|اترك الضوء مشتعلاً من فضلك.
+Dad|A small light, all right.|ضوء صغير، حسناً.
+Lara|Good night, Dad.|تصبح على خير يا أبي.
+@The Late Delivery|الطلبية المتأخرة|محادثة|2
+Majid|Hello, I ordered food an hour ago.|مرحباً، طلبت طعاماً قبل ساعة.
+Agent|I am sorry. What is your name?|أنا آسف. ما اسمك؟
+Majid|My name is Majid.|اسمي ماجد.
+Agent|I found your order. It left ten minutes ago.|وجدت طلبك. خرج قبل عشر دقائق.
+Majid|Why was it so late?|لماذا تأخر هكذا؟
+Agent|We had many orders tonight.|كانت لدينا طلبات كثيرة الليلة.
+Majid|The children are very hungry.|الأطفال جائعون جداً.
+Agent|I understand. The driver is near your street.|أتفهم ذلك. السائق قريب من شارعكم.
+Majid|Did he take the right address?|هل أخذ العنوان الصحيح؟
+Agent|The house next to the bakery, yes?|البيت المجاور للمخبز، صحيح؟
+Majid|Yes, with the green door.|نعم، ذو الباب الأخضر.
+Agent|We will not charge you for delivery.|لن نأخذ منك أجرة التوصيل.
+Majid|Thank you, that is kind.|شكراً، هذا لطف منكم.
+@Planning a Family Trip (2)|التخطيط لسفرة عائلية|محادثة|2
+Dad|We have three free days next week.|عندنا ثلاثة أيام فراغ الأسبوع القادم.
+Mum|Let us visit my sister in Mosul.|لنزر أختي في الموصل.
+Son|I wanted to see the mountains.|كنت أريد رؤية الجبال.
+Dad|We visited your aunt last year.|زرنا خالتك السنة الماضية.
+Mum|Yes, but she was ill then.|نعم، لكنها كانت مريضة حينها.
+Son|Can we do both?|هل يمكننا فعل الاثنين؟
+Dad|How can we do both?|كيف نفعل الاثنين؟
+Son|Two days with her and one in the hills.|يومان عندها ويوم في التلال.
+Mum|That is a good idea.|هذه فكرة جيدة.
+Dad|I need to check the car first.|عليّ أن أفحص السيارة أولاً.
+Mum|I will call her tonight.|سأتصل بها الليلة.
+Son|I will pack my camera.|سأحزم كاميرتي.
+@City or Village|المدينة أم القرية|نقاش|2
+Adel|I think village life is better.|أظن أن حياة القرية أفضل.
+Nour|Why do you think so?|لماذا تظن ذلك؟
+Adel|The air is clean and it is quiet.|الهواء نظيف والمكان هادئ.
+Nour|But the hospital is far away.|لكن المستشفى بعيد.
+Adel|That is true. It is a problem.|هذا صحيح. إنها مشكلة.
+Nour|In the city we have more jobs.|في المدينة لدينا فرص عمل أكثر.
+Adel|You also have more noise.|وعندكم ضجيج أكثر أيضاً.
+Nour|I grew up with the noise.|أنا نشأت مع الضجيج.
+Adel|My neighbors know me like a brother.|جيراني يعرفونني كأخ لهم.
+Nour|Some city neighbors are kind too.|بعض جيران المدينة طيبون أيضاً.
+Adel|Maybe each place has good things.|ربما لكل مكان محاسنه.
+Nour|Yes, it depends on the person.|نعم، الأمر يعتمد على الشخص.
+@A Problem with the Internet|مشكلة في الإنترنت|محادثة|2
+Hala|The internet is not working again.|الإنترنت لا يعمل مرة أخرى.
+Support|When did it stop?|متى توقف؟
+Hala|It stopped this morning.|توقف هذا الصباح.
+Support|Is the small light green?|هل الضوء الصغير أخضر؟
+Hala|No, it is red.|لا، إنه أحمر.
+Support|Please turn the box off.|أطفئي الجهاز من فضلك.
+Hala|I did that twice.|فعلت ذلك مرتين.
+Support|Did anyone move the cable?|هل حرّك أحد السلك؟
+Hala|My son played near it yesterday.|ابني لعب قربه أمس.
+Support|Push the cable in firmly.|ادفعي السلك بقوة.
+Hala|Oh, it was loose.|أوه، كان مرتخياً.
+Support|Is the light green now?|هل صار الضوء أخضر الآن؟
+Hala|Yes, it works. Thank you.|نعم، إنه يعمل. شكراً.
+@Asking for a Day Off|طلب إجازة|محادثة|2
+Ziad|May I speak with you for a minute?|هل لي أن أتحدث معك دقيقة؟
+Boss|Of course. Sit down.|بالتأكيد. اجلس.
+Ziad|I need a day off on Thursday.|أحتاج إلى إجازة يوم الخميس.
+Boss|Is everything all right?|هل كل شيء على ما يرام؟
+Ziad|My mother has a hospital appointment.|عند أمي موعد في المستشفى.
+Boss|I hope she is well.|أتمنى أن تكون بخير.
+Ziad|It is only a routine check.|إنه فحص دوري فقط.
+Boss|Who will finish your report?|من سيكمل تقريرك؟
+Ziad|I finished most of it last night.|أنهيت معظمه ليلة أمس.
+Boss|And the rest?|والباقي؟
+Ziad|Salim agreed to help me.|وافق سليم على مساعدتي.
+Boss|Then you can take the day.|إذن يمكنك أخذ ذلك اليوم.
+Ziad|Thank you very much.|شكراً جزيلاً.
+@Phones at the Dinner Table|الهواتف على مائدة العشاء|نقاش|2
+Mother|No phones at dinner, please.|لا هواتف وقت العشاء من فضلكم.
+Daughter|I only checked one message.|تفقدت رسالة واحدة فقط.
+Mother|One message became twenty minutes yesterday.|الرسالة الواحدة صارت أمس عشرين دقيقة.
+Father|I agree with your mother.|أنا أتفق مع أمك.
+Daughter|But you read the news at lunch.|لكنك قرأت الأخبار وقت الغداء.
+Father|You are right. I did that.|معك حق. لقد فعلت ذلك.
+Mother|Then the rule is for everyone.|إذن القاعدة للجميع.
+Daughter|What if my teacher calls?|وماذا لو اتصلت معلمتي؟
+Mother|She can wait half an hour.|يمكنها الانتظار نصف ساعة.
+Father|We can put the phones in a basket.|يمكننا وضع الهواتف في سلة.
+Daughter|All right, but all three phones.|حسناً، لكن الهواتف الثلاثة كلها.
+Father|Here is mine first.|هذا هاتفي أولاً.
+@Returning a Heater|إرجاع مدفأة|محادثة|2
+Samer|I bought this heater on Saturday.|اشتريت هذه المدفأة يوم السبت.
+Clerk|Is there a problem with it?|هل فيها مشكلة؟
+Samer|It stopped after one hour.|توقفت بعد ساعة.
+Clerk|Did you keep the receipt?|هل احتفظت بالوصل؟
+Samer|Yes, here it is.|نعم، ها هو.
+Clerk|Let me test it first.|دعني أفحصها أولاً.
+Samer|Please take your time.|خذ وقتك.
+Clerk|You are right. It does not heat.|معك حق. إنها لا تسخن.
+Samer|Can I get my money back?|هل أستطيع استرجاع مالي؟
+Clerk|We can give you a new one.|يمكننا أن نعطيك واحدة جديدة.
+Samer|Can you test the new one here?|هل يمكنك فحص الجديدة هنا؟
+Clerk|Sure, we will plug it in now.|بالتأكيد، سنشغلها الآن.
+Samer|Good, I will take that one.|جيد، سآخذ تلك.
+@Weekend Story|حكاية عطلة نهاية الأسبوع|محادثة|2
+Faris|How was your weekend?|كيف كانت عطلتك؟
+Lubna|It was busy but fun.|كانت مزدحمة لكن ممتعة.
+Faris|What did you do?|ماذا فعلتِ؟
+Lubna|We painted my bedroom.|صبغنا غرفة نومي.
+Faris|What color did you choose?|أي لون اخترتِ؟
+Lubna|A light yellow.|أصفر فاتحاً.
+Faris|Did your brother help?|هل ساعدك أخوك؟
+Lubna|He painted his own shoes.|لقد صبغ حذاءه.
+Faris|That is very funny.|هذا مضحك جداً.
+Lubna|And what about you?|وماذا عنك؟
+Faris|I slept and watched a football match.|نمت وشاهدت مباراة كرة قدم.
+Lubna|Your weekend was easier than mine.|عطلتك كانت أسهل من عطلتي.
+@Should Children Do Chores|هل يساعد الأطفال في البيت|نقاش|2
+Wafa|I think children should help at home.|أرى أن على الأطفال المساعدة في البيت.
+Basim|They are busy with school.|إنهم مشغولون بالمدرسة.
+Wafa|Ten minutes a day is not much.|عشر دقائق في اليوم ليست كثيرة.
+Basim|What work can a small child do?|أي عمل يستطيع طفل صغير القيام به؟
+Wafa|He can collect his toys.|يستطيع جمع ألعابه.
+Basim|My daughter broke a plate last week.|كسرت ابنتي صحناً الأسبوع الماضي.
+Wafa|We all broke plates when we learned.|كلنا كسرنا صحوناً حين كنا نتعلم.
+Basim|That is true, I broke a teapot.|هذا صحيح، أنا كسرت إبريق شاي.
+Wafa|Work teaches them to care.|العمل يعلمهم الاهتمام.
+Basim|But they need time to play.|لكنهم يحتاجون وقتاً للعب.
+Wafa|Of course, play comes too.|طبعاً، واللعب له وقته أيضاً.
+Basim|All right, we will start with small jobs.|حسناً، سنبدأ بأعمال صغيرة.
+@At the Car Mechanic|عند مصلّح السيارات|محادثة|2
+Nabil|My car makes a strange noise.|سيارتي تصدر صوتاً غريباً.
+Mechanic|When do you hear it?|متى تسمعه؟
+Nabil|When I turn to the left.|عندما أنعطف إلى اليسار.
+Mechanic|Did it start today?|هل بدأ اليوم؟
+Nabil|No, it started last week.|لا، بدأ الأسبوع الماضي.
+Mechanic|Let me look under the car.|دعني أنظر تحت السيارة.
+Nabil|Is it something serious?|هل هو أمر خطير؟
+Mechanic|One part is old and loose.|إحدى القطع قديمة ومرتخية.
+Nabil|How much will it cost?|كم سيكلف؟
+Mechanic|About forty thousand dinars.|نحو أربعين ألف دينار.
+Nabil|Can you finish it today?|هل تنهيها اليوم؟
+Mechanic|Come back at four o'clock.|عد في الرابعة.
+Nabil|Fine, I will leave the key.|حسناً، سأترك المفتاح.
+@Choosing a Gift|اختيار هدية|محادثة|2
+Shams|Our friend Ola got a new job.|صديقتنا علا حصلت على وظيفة جديدة.
+Iman|That is great news. Let us buy a gift.|هذا خبر رائع. لنشترِ لها هدية.
+Shams|What about flowers?|ما رأيك بالورد؟
+Iman|Flowers are nice but they die fast.|الورد جميل لكنه يذبل بسرعة.
+Shams|She liked my notebook last month.|أعجبها دفتري الشهر الماضي.
+Iman|We can get her a good notebook.|يمكننا أن نأتيها بدفتر جيد.
+Shams|And a pen with her name.|وقلم عليه اسمها.
+Iman|Is that expensive?|هل هذا غالٍ؟
+Shams|Not if we share the price.|ليس إذا تقاسمنا الثمن.
+Iman|Good. Which color does she like?|جيد. أي لون تحب؟
+Shams|She always wears green.|إنها ترتدي الأخضر دائماً.
+Iman|Then a green notebook it is.|إذن دفتر أخضر.
+@Walking or Driving|المشي أم السيارة|نقاش|2
+Ayman|I walked to work this morning.|ذهبت إلى العمل مشياً هذا الصباح.
+Saad|Why? You have a car.|لماذا؟ لديك سيارة.
+Ayman|The traffic was terrible yesterday.|كان الزحام فظيعاً أمس.
+Saad|Walking takes too long.|المشي يستغرق وقتاً طويلاً.
+Ayman|It took only twenty five minutes.|استغرق خمساً وعشرين دقيقة فقط.
+Saad|In summer you will melt.|في الصيف ستذوب من الحر.
+Ayman|In summer I can leave early.|في الصيف يمكنني الخروج باكراً.
+Saad|I like my car and my music.|أنا أحب سيارتي وموسيقاي.
+Ayman|I like the fresh air.|وأنا أحب الهواء النقي.
+Saad|Did you feel better at work?|هل شعرت بتحسن في العمل؟
+Ayman|Yes, I felt awake all day.|نعم، شعرت بالنشاط طوال اليوم.
+Saad|Maybe I will try it once.|ربما أجرب ذلك مرة.
+@Booking a Doctor Visit|حجز موعد طبيب|محادثة|2
+Secretary|Good morning, this is the clinic.|صباح الخير، هنا العيادة.
+Suha|I would like to see the dentist.|أود مراجعة طبيب الأسنان.
+Secretary|Is it your first visit?|هل هذه زيارتك الأولى؟
+Suha|No, I came last year.|لا، جئت السنة الماضية.
+Secretary|What is the problem?|ما المشكلة؟
+Suha|A tooth hurts when I drink cold water.|سني تؤلمني عندما أشرب الماء البارد.
+Secretary|We have a time on Monday.|لدينا موعد يوم الاثنين.
+Suha|Do you have anything sooner?|هل لديكم موعد أقرب؟
+Secretary|Someone cancelled today at five.|ألغى أحدهم موعد اليوم في الخامسة.
+Suha|Five is perfect for me.|الخامسة مناسبة لي تماماً.
+Secretary|Please come ten minutes early.|احضري قبل عشر دقائق من فضلك.
+Suha|I will. Thank you.|سأفعل. شكراً.
+@The Noisy Night|الليلة الصاخبة|محادثة|2
+Kareem|Sorry to knock so late.|آسف لأني أطرق في وقت متأخر.
+Waleed|No problem. What happened?|لا بأس. ماذا حدث؟
+Kareem|The music is very loud.|صوت الموسيقى عالٍ جداً.
+Waleed|My cousins came to celebrate.|جاء أبناء عمي للاحتفال.
+Kareem|Congratulations. What is the occasion?|مبروك. ما المناسبة؟
+Waleed|My brother finished college.|أخي تخرج من الكلية.
+Kareem|That is wonderful, but my baby is awake.|هذا رائع، لكن طفلي مستيقظ.
+Waleed|I did not think about that.|لم أنتبه إلى ذلك.
+Kareem|Could you lower the sound?|هل يمكنك خفض الصوت؟
+Waleed|Of course, I will do it now.|بالطبع، سأفعل ذلك الآن.
+Kareem|Thank you for understanding.|شكراً على تفهمك.
+Waleed|Come tomorrow and eat some cake.|تعال غداً وكل من الكعك.
+@Learning English Together|نتعلم الإنكليزية معاً|محادثة|2
+Ruba|I started an English course last month.|بدأت دورة إنكليزية الشهر الماضي.
+Tamer|Is it difficult?|هل هي صعبة؟
+Ruba|Speaking was hard at first.|كان التحدث صعباً في البداية.
+Tamer|Why was it hard?|لماذا كان صعباً؟
+Ruba|I was afraid of mistakes.|كنت أخاف من الأخطاء.
+Tamer|I have the same problem.|عندي المشكلة نفسها.
+Ruba|Our teacher says mistakes are useful.|معلمتنا تقول إن الأخطاء مفيدة.
+Tamer|How do you practice at home?|كيف تتدربين في البيت؟
+Ruba|I read short stories aloud.|أقرأ قصصاً قصيرة بصوت عالٍ.
+Tamer|Can we practice together?|هل يمكننا التدرب معاً؟
+Ruba|Yes, on Tuesday evenings.|نعم، مساء كل ثلاثاء.
+Tamer|I will bring the tea.|سأجلب الشاي.
+@Cooking or Restaurant|الطبخ أم المطعم|نقاش|2
+Lamia|Let us eat out tonight.|لنأكل خارج البيت الليلة.
+Haider|We have food in the fridge.|عندنا طعام في الثلاجة.
+Lamia|I cooked all week.|طبختُ طوال الأسبوع.
+Haider|That is true, and it was good.|هذا صحيح، وكان لذيذاً.
+Lamia|So I deserve a rest.|إذن أستحق الراحة.
+Haider|Restaurants are expensive this month.|المطاعم غالية هذا الشهر.
+Lamia|We saved money on electricity.|وفرنا من مصروف الكهرباء.
+Haider|What if I cook dinner?|ماذا لو طبختُ أنا العشاء؟
+Lamia|Last time you burned the pan.|في المرة الماضية أحرقت المقلاة.
+Haider|I only burned it a little.|أحرقتها قليلاً فقط.
+Lamia|Let us go out this time.|لنخرج هذه المرة.
+Haider|All right, but I choose the place.|حسناً، لكنني أختار المكان.
+@Lost at the Market|ضائع في السوق|محادثة|2
+Mother|Excuse me, I cannot find my son.|عفواً، لا أجد ابني.
+Guard|Stay calm. How old is he?|اهدئي. كم عمره؟
+Mother|He is six years old.|عمره ست سنوات.
+Guard|What was he wearing?|ماذا كان يلبس؟
+Mother|A red shirt and blue trousers.|قميصاً أحمر وبنطالاً أزرق.
+Guard|Where did you see him last?|أين رأيته آخر مرة؟
+Mother|Near the toy shop.|قرب محل الألعاب.
+Guard|I will tell the other guards.|سأبلغ بقية الحراس.
+Seller|A boy in red is sitting with me.|يجلس عندي ولد يلبس الأحمر.
+Mother|Is he crying?|هل يبكي؟
+Seller|No, he is eating a biscuit.|لا، إنه يأكل البسكويت.
+Guard|Come, we will go together.|تعالي، سنذهب معاً.
+Mother|Thank you both so much.|شكراً جزيلاً لكما.
+@Watering the Plants|سقي النباتات|محادثة|2
+Jamal|I will travel for one week.|سأسافر أسبوعاً.
+Rasha|Where are you going?|إلى أين أنت ذاهب؟
+Jamal|To Erbil, to see my uncle.|إلى أربيل لزيارة عمي.
+Rasha|Who will water your plants?|من سيسقي نباتاتك؟
+Jamal|I wanted to ask you.|كنت أريد أن أطلب منك.
+Rasha|I can do it. How often?|أستطيع ذلك. كم مرة؟
+Jamal|Every two days in the evening.|كل يومين في المساء.
+Rasha|I killed my own flower last year.|أنا أمتّ زهرتي السنة الماضية.
+Jamal|Just do not give them too much.|فقط لا تكثري عليها الماء.
+Rasha|Can you write it on paper?|هل تكتب ذلك على ورقة؟
+Jamal|Yes, and here is the key.|نعم، وهذا هو المفتاح.
+Rasha|Have a safe trip.|رافقتك السلامة.
+@Morning or Night|الصباح أم الليل|نقاش|2
+Sinan|I study best at night.|أنا أدرس أفضل في الليل.
+Aya|I study best in the morning.|وأنا أدرس أفضل في الصباح.
+Sinan|The house is quiet at night.|البيت هادئ ليلاً.
+Aya|It is quiet at five in the morning too.|وهو هادئ أيضاً في الخامسة صباحاً.
+Sinan|I cannot wake up so early.|لا أستطيع الاستيقاظ باكراً هكذا.
+Aya|Do you sleep enough?|هل تنام بما يكفي؟
+Sinan|Not really. I slept four hours yesterday.|ليس تماماً. نمت أمس أربع ساعات.
+Aya|Then you forget what you read.|إذن ستنسى ما تقرأ.
+Sinan|Sometimes I do forget.|أحياناً أنسى فعلاً.
+Aya|Try one morning this week.|جرب صباحاً واحداً هذا الأسبوع.
+Sinan|Will you call me at six?|هل تتصلين بي في السادسة؟
+Aya|Yes, and you must answer.|نعم، وعليك أن ترد.
+@Renting a Flat|استئجار شقة|محادثة|2
+Yasir|I saw your sign about the flat.|رأيت إعلانكم عن الشقة.
+Owner|It is on the second floor.|إنها في الطابق الثاني.
+Yasir|How many rooms does it have?|كم غرفة فيها؟
+Owner|Two bedrooms and a small kitchen.|غرفتا نوم ومطبخ صغير.
+Yasir|Did anyone live there recently?|هل سكنها أحد مؤخراً؟
+Owner|A teacher lived there for three years.|سكنها معلم ثلاث سنوات.
+Yasir|Is the water supply good?|هل تجهيز الماء جيد؟
+Owner|Yes, we have a large tank.|نعم، لدينا خزان كبير.
+Yasir|What is the monthly rent?|كم الإيجار الشهري؟
+Owner|Two hundred and fifty thousand dinars.|مئتان وخمسون ألف دينار.
+Yasir|May I see it today?|هل يمكنني رؤيتها اليوم؟
+Owner|Come after four o'clock.|تعال بعد الساعة الرابعة.
+Yasir|I will bring my wife.|سأجلب زوجتي معي.
+@Renting a Flat (2)|استئجار شقة|محادثة|3
+Ali|Good evening, I saw your sign about a flat for rent.|مساء الخير، رأيت إعلانك عن شقة للإيجار.
+Samir|Welcome, it is on the second floor.|أهلًا بك، إنها في الطابق الثاني.
+Ali|How many bedrooms does it have?|كم غرفة نوم فيها؟
+Samir|It has two bedrooms and a large kitchen.|فيها غرفتا نوم ومطبخ كبير.
+Ali|Is there a balcony?|هل فيها شرفة؟
+Samir|Yes, a small one facing the garden.|نعم، شرفة صغيرة تطل على الحديقة.
+Ali|What is the monthly rent?|كم الإيجار الشهري؟
+Samir|It is three hundred thousand dinars.|ثلاثمئة ألف دينار.
+Ali|Does that include water and electricity?|هل يشمل ذلك الماء والكهرباء؟
+Samir|Water is included, but you pay for electricity.|الماء مشمول، أما الكهرباء فتدفعها أنت.
+Ali|Could I see it tomorrow afternoon?|هل يمكنني أن أراها غدًا بعد الظهر؟
+Samir|Of course, come after four o'clock.|بالتأكيد، تعال بعد الساعة الرابعة.
+Ali|Great, I will bring my wife with me.|ممتاز، سأحضر زوجتي معي.
+@City or Village (2)|المدينة أم القرية|نقاش|3
+Noor|I would love to live in a village one day.|أتمنى أن أعيش في قرية يومًا ما.
+Zaid|Really? I think village life is boring.|حقًا؟ أظن أن حياة القرية مملة.
+Noor|It is quiet, not boring.|إنها هادئة وليست مملة.
+Zaid|But there are not many shops or cinemas.|لكن ليس فيها كثير من المحلات أو دور السينما.
+Noor|I do not need them every day.|لا أحتاج إليها كل يوم.
+Zaid|What about hospitals and universities?|وماذا عن المستشفيات والجامعات؟
+Noor|That is a good point, they are usually far away.|هذه نقطة وجيهة، فهي بعيدة عادةً.
+Zaid|In the city, everything is close.|في المدينة كل شيء قريب.
+Noor|Yes, but the traffic makes it feel far.|نعم، لكن الزحام يجعله يبدو بعيدًا.
+Zaid|You are right about the traffic.|أنت محق بشأن الزحام.
+Noor|And the air in a village is much cleaner.|والهواء في القرية أنظف بكثير.
+Zaid|Maybe the best choice is a small town.|ربما الخيار الأفضل بلدة صغيرة.
+Noor|I can agree with that.|أوافق على ذلك.
+@At the Pharmacy (2)|في الصيدلية|محادثة|3
+Sara|Good morning, I have a sore throat.|صباح الخير، حلقي يؤلمني.
+Huda|Good morning, how long have you had it?|صباح الخير، منذ متى وأنت تشعرين به؟
+Sara|Since yesterday evening.|منذ مساء أمس.
+Huda|Do you have a fever or a cough?|هل لديك حمى أو سعال؟
+Sara|I have a slight cough, but no fever.|لدي سعال خفيف دون حمى.
+Huda|Are you allergic to any medicine?|هل لديك حساسية من أي دواء؟
+Sara|No, I am not.|لا، ليست لدي.
+Huda|Take these lozenges and drink warm water.|خذي أقراص المص هذه واشربي ماءً دافئًا.
+Sara|How often should I take them?|كم مرة آخذها؟
+Huda|One every four hours.|قرصًا كل أربع ساعات.
+Sara|And if it does not get better?|وإذا لم أتحسن؟
+Huda|Then see a doctor after two days.|عندها راجعي طبيبًا بعد يومين.
+Sara|Thank you, how much is it?|شكرًا، كم السعر؟
+@Should Children Have Phones|هل ينبغي أن يملك الأطفال هواتف|نقاش|3
+Maha|My son is nine and he wants a phone.|ابني في التاسعة ويريد هاتفًا.
+Rami|I think nine is too young.|أظن أن التاسعة سن مبكرة جدًا.
+Maha|But he says all his friends have one.|لكنه يقول إن كل أصدقائه لديهم هواتف.
+Rami|Children often say that.|الأطفال يقولون ذلك كثيرًا.
+Maha|A phone could keep him safe outside.|قد يحميه الهاتف خارج البيت.
+Rami|Then give him a simple phone for calls only.|إذن أعطيه هاتفًا بسيطًا للمكالمات فقط.
+Maha|He will be disappointed.|سيصاب بخيبة أمل.
+Rami|Maybe, but games can steal his study time.|ربما، لكن الألعاب قد تسرق وقت دراسته.
+Maha|I could limit the time to one hour.|يمكنني تحديد الوقت بساعة واحدة.
+Rami|Will you really be able to do that?|وهل ستقدرين على ذلك فعلًا؟
+Maha|It will be hard, I admit.|سيكون صعبًا، أعترف.
+Rami|Start with rules that you can follow too.|ابدئي بقواعد تستطيعين أنت أيضًا الالتزام بها.
+@Ordering at a Restaurant|الطلب في المطعم|محادثة|3
+Waiter|Good evening, are you ready to order?|مساء الخير، هل أنتم مستعدون للطلب؟
+Omar|Almost, what do you recommend?|تقريبًا، بماذا تنصحنا؟
+Waiter|Our grilled fish is very fresh today.|السمك المشوي عندنا طازج جدًا اليوم.
+Dina|I do not like fish very much.|أنا لا أحب السمك كثيرًا.
+Waiter|Then try the chicken with rice.|إذن جربي الدجاج مع الأرز.
+Dina|That sounds good to me.|يبدو لي هذا جيدًا.
+Omar|I will have the fish, please.|سآخذ السمك من فضلك.
+Waiter|Would you like any soup first?|هل تريدان حساءً أولًا؟
+Omar|Two bowls of lentil soup.|طبقين من حساء العدس.
+Waiter|And what would you like to drink?|وماذا تحبان أن تشربا؟
+Dina|A glass of orange juice for me.|كأس عصير برتقال لي.
+Omar|Just water for me, thank you.|ماء فقط لي، شكرًا.
+Waiter|Your food will be ready in twenty minutes.|سيكون طعامكما جاهزًا بعد عشرين دقيقة.
+@Morning or Night Study|الدراسة صباحًا أم ليلًا|نقاش|3
+Lina|I always study late at night.|أنا أدرس دائمًا في وقت متأخر من الليل.
+Hadi|I prefer the early morning.|أنا أفضل الصباح الباكر.
+Lina|The house is quiet at night.|البيت هادئ في الليل.
+Hadi|It is also quiet at five in the morning.|وهو هادئ كذلك في الخامسة صباحًا.
+Lina|I cannot think clearly when I wake up.|لا أستطيع التفكير بوضوح حين أستيقظ.
+Hadi|That is because you sleep very late.|ذلك لأنك تنامين متأخرة جدًا.
+Lina|Perhaps, but the habit is strong.|ربما، لكن العادة قوية.
+Hadi|My memory is better after a good sleep.|ذاكرتي أفضل بعد نوم جيد.
+Lina|I often forget what I read at midnight.|كثيرًا ما أنسى ما أقرؤه في منتصف الليل.
+Hadi|Try the morning for one week.|جربي الصباح أسبوعًا واحدًا.
+Lina|And if I hate it?|وإن لم أحبه؟
+Hadi|Then go back, but sleep at least seven hours.|عودي إلى عادتك، لكن نامي سبع ساعات على الأقل.
+Lina|All right, I will start on Sunday.|حسنًا، سأبدأ يوم الأحد.
+@Asking for Directions|السؤال عن الطريق|محادثة|3
+Karim|Excuse me, is there a bank near here?|عذرًا، هل يوجد مصرف قريب من هنا؟
+Yasmin|Yes, there is one on Palm Street.|نعم، يوجد واحد في شارع النخيل.
+Karim|How can I get there?|كيف أصل إليه؟
+Yasmin|Walk straight until the traffic lights.|امشِ إلى الأمام حتى الإشارة الضوئية.
+Karim|Then what should I do?|ثم ماذا أفعل؟
+Yasmin|Turn left and pass the big mosque.|انعطف يسارًا وتجاوز الجامع الكبير.
+Karim|Is it next to the mosque?|هل هو بجانب الجامع؟
+Yasmin|No, it is opposite the school.|لا، إنه مقابل المدرسة.
+Karim|How long does it take on foot?|كم يستغرق الوصول مشيًا؟
+Yasmin|About ten minutes.|نحو عشر دقائق.
+Karim|Do you know when it closes?|هل تعرفين متى يغلق؟
+Yasmin|At two o'clock, so you should hurry.|في الساعة الثانية، فعليك أن تسرع.
+Karim|Thank you very much for your help.|شكرًا جزيلًا على مساعدتك.
+@Online Shopping or Market|التسوق الإلكتروني أم السوق|نقاش|3
+Reem|I buy almost everything online now.|صرت أشتري كل شيء تقريبًا عبر الإنترنت.
+Jamal|I still like walking in the market.|ما زلت أحب التجول في السوق.
+Reem|Online shopping saves a lot of time.|التسوق الإلكتروني يوفر وقتًا كثيرًا.
+Jamal|But you cannot touch the things.|لكنك لا تستطيعين لمس الأشياء.
+Reem|I can return them if they are bad.|أستطيع إرجاعها إن كانت سيئة.
+Jamal|Returning things takes time too.|الإرجاع يأخذ وقتًا أيضًا.
+Reem|That happened to me last month.|حدث لي ذلك الشهر الماضي.
+Jamal|In the market, I can ask for a lower price.|في السوق أستطيع المساومة على السعر.
+Reem|Some websites have big discounts.|بعض المواقع تقدم خصومات كبيرة.
+Jamal|I also enjoy talking to the sellers.|وأستمتع أيضًا بالحديث مع الباعة.
+Reem|I agree that it is more friendly.|أوافقك أنه أكثر ودًا.
+Jamal|So each way has its good side.|إذن لكل طريقة حسناتها.
+@Booking a Doctor's Appointment|حجز موعد عند الطبيب|محادثة|3
+Nada|Hello, this is Doctor Adel's clinic.|مرحبًا، هنا عيادة الدكتور عادل.
+Faris|Hello, I would like to book an appointment.|مرحبًا، أود حجز موعد.
+Nada|What is your name, please?|ما اسمك من فضلك؟
+Faris|My name is Faris Salim.|اسمي فارس سالم.
+Nada|Have you visited us before?|هل زرتنا من قبل؟
+Faris|No, this is my first time.|لا، هذه أول مرة.
+Nada|What is the problem?|ما المشكلة؟
+Faris|I have pain in my back.|أشعر بألم في ظهري.
+Nada|We have a free time on Monday at five.|لدينا موعد شاغر يوم الاثنين في الخامسة.
+Faris|I work until six on Monday.|أعمل حتى السادسة يوم الاثنين.
+Nada|How about Tuesday at seven?|ما رأيك بالثلاثاء في السابعة؟
+Faris|That suits me very well.|هذا يناسبني جدًا.
+Nada|Please arrive fifteen minutes early.|احضر من فضلك قبل الموعد بربع ساعة.
+@Is Breakfast Necessary|هل الفطور ضروري|نقاش|3
+Dalia|I never eat breakfast before work.|لا أتناول الفطور أبدًا قبل العمل.
+Sinan|How can you work without food?|كيف تعملين دون طعام؟
+Dalia|I am not hungry in the morning.|لا أشعر بالجوع صباحًا.
+Sinan|I feel tired if I skip it.|أنا أشعر بالتعب إن تركته.
+Dalia|I just drink a cup of coffee.|أكتفي بكوب قهوة.
+Sinan|Coffee is not a meal.|القهوة ليست وجبة.
+Dalia|I do eat a big lunch.|لكنني أتناول غداءً دسمًا.
+Sinan|Do you feel sleepy after that?|وهل تشعرين بالنعاس بعده؟
+Dalia|Yes, very sleepy.|نعم، بنعاس شديد.
+Sinan|Perhaps you eat too much at once.|ربما تأكلين كثيرًا دفعة واحدة.
+Dalia|What would you suggest?|وماذا تقترح؟
+Sinan|Start with yogurt and a few dates.|ابدئي باللبن وبضع تمرات.
+Dalia|That is light, so I can try it.|هذا خفيف، يمكنني تجربته.
+@At the Car Mechanic (2)|عند ميكانيكي السيارات|محادثة|3
+Bashar|My car makes a strange noise.|سيارتي تصدر صوتًا غريبًا.
+Mazin|When do you hear it?|متى تسمعه؟
+Bashar|Mostly when I use the brakes.|غالبًا حين أضغط على المكابح.
+Mazin|How long has this been happening?|منذ متى يحدث هذا؟
+Bashar|For about a week.|منذ أسبوع تقريبًا.
+Mazin|Let me look at the front wheels.|دعني أفحص العجلتين الأماميتين.
+Bashar|Is it something serious?|هل الأمر خطير؟
+Mazin|The brake pads are very old.|بطانات المكابح قديمة جدًا.
+Bashar|Can you change them today?|هل تستطيع تبديلها اليوم؟
+Mazin|Yes, it will take one hour.|نعم، سيستغرق ذلك ساعة.
+Bashar|How much will it cost?|كم سيكلف؟
+Mazin|Forty thousand dinars with the parts.|أربعين ألف دينار مع القطع.
+Bashar|Fine, I will wait in the tea shop.|حسنًا، سأنتظر في المقهى.
+@Summer or Winter|الصيف أم الشتاء|نقاش|3
+Hala|I cannot wait for winter.|أنتظر الشتاء بفارغ الصبر.
+Majid|I like summer much more.|أنا أحب الصيف أكثر بكثير.
+Hala|But it is so hot here in August.|لكن الجو حار جدًا هنا في آب.
+Majid|I enjoy the long evenings outside.|أستمتع بالأمسيات الطويلة في الخارج.
+Hala|You cannot go out at noon.|لا يمكنك الخروج ظهرًا.
+Majid|True, but I can sleep then.|صحيح، لكن يمكنني النوم حينها.
+Hala|In winter, hot soup tastes wonderful.|في الشتاء يكون الحساء الساخن رائعًا.
+Majid|And your feet are always cold.|وتبقى قدماك باردتين دائمًا.
+Hala|Warm socks solve that problem.|الجوارب الدافئة تحل المشكلة.
+Majid|Rain makes the roads muddy.|المطر يجعل الطرق موحلة.
+Hala|Rain is also good for the farmers.|والمطر نافع للمزارعين أيضًا.
+Majid|I agree, we really need it.|أوافقك، نحن بحاجة ماسة إليه.
+@A Job Interview (2)|مقابلة عمل|محادثة|3
+Manager|Please sit down and tell me about yourself.|تفضل بالجلوس وحدثني عن نفسك.
+Amir|My name is Amir and I studied accounting.|اسمي أمير ودرست المحاسبة.
+Manager|Have you worked before?|هل عملت من قبل؟
+Amir|I worked in a supermarket for two years.|عملت في متجر كبير سنتين.
+Manager|What did you do there?|ماذا كان عملك هناك؟
+Amir|I was responsible for the daily accounts.|كنت مسؤولًا عن الحسابات اليومية.
+Manager|Can you use computer programs?|هل تجيد استعمال برامج الحاسوب؟
+Amir|Yes, I use spreadsheets very well.|نعم، أجيد الجداول الإلكترونية.
+Manager|Why do you want this job?|لماذا تريد هذه الوظيفة؟
+Amir|I want to learn and improve my skills.|أريد أن أتعلم وأطور مهاراتي.
+Manager|When can you start?|متى يمكنك أن تبدأ؟
+Amir|I can start next Sunday.|يمكنني البدء يوم الأحد القادم.
+Manager|Thank you, we will call you this week.|شكرًا، سنتصل بك هذا الأسبوع.
+@Keeping Pets at Home|تربية الحيوانات في البيت|نقاش|3
+Rasha|My daughter wants a puppy.|ابنتي تريد جروًا.
+Tariq|Do you have enough space for it?|هل لديك مكان كافٍ له؟
+Rasha|We only have a small flat.|ليس لدينا سوى شقة صغيرة.
+Tariq|A dog needs to run and play.|الكلب يحتاج إلى الجري واللعب.
+Rasha|What about a cat instead?|وماذا عن قطة بدلًا منه؟
+Tariq|Cats are easier to look after.|العناية بالقطط أسهل.
+Rasha|I am worried about the furniture.|أخشى على الأثاث.
+Tariq|Some cats scratch chairs, that is true.|بعض القطط تخدش الكراسي، هذا صحيح.
+Rasha|Fish might be a better choice.|ربما يكون السمك خيارًا أفضل.
+Tariq|But a child cannot play with fish.|لكن الطفلة لا تستطيع اللعب مع السمك.
+Rasha|She can still learn to feed them.|يمكنها على الأقل أن تتعلم إطعامه.
+Tariq|That is a good way to teach responsibility.|هذه طريقة جيدة لتعليمها المسؤولية.
+@Buying a Bus Ticket|شراء تذكرة حافلة|محادثة|3
+Clerk|Good morning, where are you going?|صباح الخير، إلى أين وجهتك؟
+Salma|I would like to go to Erbil.|أود الذهاب إلى أربيل.
+Clerk|Would you like to travel today?|هل تريدين السفر اليوم؟
+Salma|No, on Thursday morning.|لا، صباح الخميس.
+Clerk|There is a bus at seven and one at ten.|هناك حافلة في السابعة وأخرى في العاشرة.
+Salma|How long is the journey?|كم تستغرق الرحلة؟
+Clerk|It takes about five hours.|نحو خمس ساعات.
+Salma|I will take the seven o'clock bus.|سآخذ حافلة السابعة.
+Clerk|Do you want a seat near the window?|هل تريدين مقعدًا قرب النافذة؟
+Salma|Yes, please, near the front.|نعم من فضلك، في المقدمة.
+Clerk|How many bags do you have?|كم حقيبة لديك؟
+Salma|Only one small suitcase.|حقيبة سفر صغيرة واحدة فقط.
+Clerk|Here is your ticket, have a safe trip.|تفضلي تذكرتك، رحلة موفقة.
+@Cooking at Home or Eating Out|الطبخ في البيت أم الأكل خارجًا|نقاش|3
+Waleed|Let us eat out tonight.|لنأكل خارج البيت الليلة.
+Iman|We ate out twice this week.|أكلنا خارجًا مرتين هذا الأسبوع.
+Waleed|I am too tired to cook.|أنا متعب جدًا ولا أقدر على الطبخ.
+Iman|We can make something simple.|يمكننا إعداد شيء بسيط.
+Waleed|Then someone has to wash the dishes.|وعندها يجب أن يغسل أحدنا الصحون.
+Iman|I will cook and you will wash.|أنا أطبخ وأنت تغسل.
+Waleed|That does not sound very fair.|لا يبدو هذا عادلًا جدًا.
+Iman|Restaurant food is expensive, you know.|طعام المطاعم مكلف كما تعلم.
+Waleed|Yes, and we want to save for a holiday.|نعم، ونحن نريد الادخار لرحلة.
+Iman|So eggs and tomatoes tonight?|إذن بيض وطماطم الليلة؟
+Waleed|Fine, but with fresh bread.|حسنًا، لكن مع خبز طازج.
+Iman|You can buy it from the corner.|يمكنك شراؤه من رأس الشارع.
+Waleed|You always win these talks.|أنت تفوزين دائمًا في هذه النقاشات.
+@At the Bank|في المصرف|محادثة|3
+Clerk|How can I help you today?|كيف أستطيع مساعدتك اليوم؟
+Hamid|I want to open a savings account.|أريد فتح حساب توفير.
+Clerk|Do you have your identity card?|هل لديك بطاقة هويتك؟
+Hamid|Yes, here it is.|نعم، تفضل.
+Clerk|We also need proof of your address.|نحتاج أيضًا إلى ما يثبت عنوانك.
+Hamid|Is an electricity bill enough?|هل تكفي قائمة الكهرباء؟
+Clerk|No, please bring a housing card.|لا، أحضر بطاقة السكن من فضلك.
+Hamid|I can bring it tomorrow.|يمكنني إحضارها غدًا.
+Clerk|You can fill in the form now.|يمكنك ملء الاستمارة الآن.
+Hamid|Is there a minimum amount?|هل هناك حد أدنى للمبلغ؟
+Clerk|You need fifty thousand dinars to start.|تحتاج إلى خمسين ألف دينار للبدء.
+Hamid|Will I get a bank card?|هل سأحصل على بطاقة مصرفية؟
+Clerk|Yes, it will be ready in two weeks.|نعم، ستكون جاهزة خلال أسبوعين.
+@Watching Television|مشاهدة التلفاز|نقاش|3
+Asma|We watch too much television in this house.|نشاهد التلفاز كثيرًا في هذا البيت.
+Nizar|I only watch it after work.|أنا لا أشاهده إلا بعد العمل.
+Asma|That means four hours every evening.|وهذا يعني أربع ساعات كل مساء.
+Nizar|Is it really that much?|أهو كثير إلى هذا الحد؟
+Asma|Yes, and we hardly talk.|نعم، ولا نكاد نتحدث.
+Nizar|Some programs teach us new things.|بعض البرامج تعلمنا أشياء جديدة.
+Asma|I agree about the nature programs.|أوافقك بشأن برامج الطبيعة.
+Nizar|What do you want us to do instead?|وماذا تريدين أن نفعل بدلًا من ذلك؟
+Asma|We could walk after dinner.|يمكننا أن نتمشى بعد العشاء.
+Nizar|The weather is nice this month.|الجو لطيف هذا الشهر.
+Asma|And the screen stays off during meals.|وتبقى الشاشة مطفأة أثناء الأكل.
+Nizar|All right, except for big matches.|حسنًا، ما عدا المباريات الكبيرة.
+@Inviting a Friend|دعوة صديق|محادثة|3
+Rafid|Are you free on Friday evening?|هل أنت متفرغ مساء الجمعة؟
+Munir|I think so, why do you ask?|أظن ذلك، لماذا تسأل؟
+Rafid|We are having a small party for my brother.|سنقيم حفلة صغيرة لأخي.
+Munir|What are you celebrating?|بماذا تحتفلون؟
+Rafid|He has just graduated from college.|لقد تخرج في الكلية للتو.
+Munir|That is wonderful news.|هذا خبر رائع.
+Rafid|Can you come at eight?|هل يمكنك المجيء في الثامنة؟
+Munir|I may be a little late.|قد أتأخر قليلًا.
+Rafid|No problem, dinner is at nine.|لا بأس، العشاء في التاسعة.
+Munir|Should I bring anything?|هل أحضر شيئًا معي؟
+Rafid|Just bring yourself.|يكفي أن تحضر أنت.
+Munir|I will bring some sweets anyway.|سأجلب بعض الحلوى على أي حال.
+Rafid|Wonderful, I will send you the location.|رائع، سأرسل لك الموقع.
+@Walking or Driving (2)|المشي أم قيادة السيارة|نقاش|3
+Suha|Why do you drive to the shop?|لماذا تذهب إلى المحل بالسيارة؟
+Basim|It is faster than walking.|هذا أسرع من المشي.
+Suha|The shop is only five minutes away.|المحل على بعد خمس دقائق فقط.
+Basim|I often carry heavy bags.|كثيرًا ما أحمل أكياسًا ثقيلة.
+Suha|You bought only bread yesterday.|أمس لم تشترِ سوى الخبز.
+Basim|You noticed that?|هل لاحظتِ ذلك؟
+Suha|Walking is good for your health.|المشي مفيد لصحتك.
+Basim|The pavements are broken in our street.|أرصفة شارعنا مكسرة.
+Suha|That is true, you have to be careful.|هذا صحيح، ينبغي الحذر.
+Basim|And it is very hot at noon.|والجو حار جدًا ظهرًا.
+Suha|Then walk in the evening.|إذن امشِ مساءً.
+Basim|I will try it for short trips.|سأجرب ذلك في المشاوير القصيرة.
+@Working from Home|العمل من المنزل|نقاش|4
+Layth|My company is offering us the chance to work from home permanently.|شركتي تعرض علينا العمل من المنزل بشكل دائم.
+Rana|That sounds like a dream, especially with the traffic we have.|يبدو هذا حلمًا، خاصة مع الزحام الذي عندنا.
+Layth|I thought so too, but I am starting to have doubts.|ظننت ذلك أيضًا، لكن بدأت تساورني الشكوك.
+Rana|What exactly is worrying you?|ما الذي يقلقك بالتحديد؟
+Layth|I learn a lot just by listening to experienced colleagues.|أتعلم الكثير بمجرد الإصغاء إلى الزملاء ذوي الخبرة.
+Rana|You could always call them when you have a question.|يمكنك دائمًا الاتصال بهم إن كان لديك سؤال.
+Layth|It is not the same, because people hesitate to interrupt each other.|الأمر مختلف، فالناس يترددون في مقاطعة بعضهم.
+Rana|Fair enough, although you would save two hours every day.|معك حق، مع أنك ستوفر ساعتين كل يوم.
+Layth|True, but my house is noisy and the electricity is unreliable.|صحيح، لكن بيتي صاخب والكهرباء غير مستقرة.
+Rana|Those are practical problems that money and planning can solve.|هذه مشكلات عملية يحلها المال والتخطيط.
+Layth|Perhaps, yet I am afraid work would follow me into every room.|ربما، لكني أخشى أن يلاحقني العمل إلى كل غرفة.
+Rana|You would need a fixed place and a clear finishing time.|ستحتاج إلى مكان ثابت ووقت انتهاء واضح.
+Layth|What if I asked for three days at home and two in the office?|ماذا لو طلبت ثلاثة أيام في البيت ويومين في المكتب؟
+Rana|That seems to be the most sensible arrangement of all.|يبدو هذا أعقل ترتيب على الإطلاق.
+@Is a University Degree Necessary|هل الشهادة الجامعية ضرورية|نقاش|4
+Hasan|My brother wants to leave university and open a phone repair shop.|أخي يريد ترك الجامعة وفتح محل لتصليح الهواتف.
+Dina|How do your parents feel about that?|وما موقف والديك من ذلك؟
+Hasan|They are upset, and honestly I agree with them.|هما منزعجان، وبصراحة أنا أوافقهما.
+Dina|Many successful people have learned a trade without a degree.|كثير من الناجحين تعلموا حرفة دون شهادة.
+Hasan|A degree still opens doors that stay closed otherwise.|لكن الشهادة تفتح أبوابًا تبقى مغلقة بغيرها.
+Dina|It does, provided there are jobs behind those doors.|هذا صحيح، بشرط أن تكون خلف تلك الأبواب وظائف.
+Hasan|Are you saying that study is a waste of time?|هل تقولين إن الدراسة مضيعة للوقت؟
+Dina|Not at all, but it is not the only kind of learning.|أبدًا، لكنها ليست النوع الوحيد من التعلم.
+Hasan|He has only two years left, so why not finish first?|لم يبقَ له سوى عامين، فلماذا لا يكمل أولًا؟
+Dina|That is a strong argument, I must admit.|هذه حجة قوية، عليّ أن أعترف.
+Hasan|He could repair phones in the evenings and test the idea.|يمكنه تصليح الهواتف مساءً واختبار الفكرة.
+Dina|Then he would discover whether people are really willing to pay him.|عندها سيعرف إن كان الناس مستعدين فعلًا للدفع له.
+Hasan|And if it succeeds, nobody can call it a foolish dream.|وإن نجح فلن يستطيع أحد أن يسميه حلمًا أحمق.
+Dina|Suggest it to him as a partner, not as a judge.|اقترح عليه ذلك كشريك لا كقاضٍ.
+@Returning a Faulty Product|إرجاع سلعة معيبة|محادثة|4
+Seller|Good afternoon, is there something wrong with your purchase?|مساء الخير، هل هناك مشكلة في ما اشتريته؟
+Zeina|I bought this blender last week and it has already stopped working.|اشتريت هذا الخلاط الأسبوع الماضي وقد توقف عن العمل.
+Seller|I am sorry to hear that. Do you still have the receipt?|يؤسفني ذلك. هل ما زلتِ تحتفظين بالوصل؟
+Zeina|Yes, and I have kept the box as well.|نعم، وقد احتفظت بالعلبة أيضًا.
+Seller|Could you tell me what happened when it stopped?|هل يمكنك إخباري بما حدث حين توقف؟
+Zeina|I was making juice when I noticed a burning smell.|كنت أعمل عصيرًا حين شممت رائحة احتراق.
+Seller|Were you blending anything very hard, such as ice?|هل كنتِ تخلطين شيئًا صلبًا جدًا كالثلج؟
+Zeina|No, only bananas and milk.|لا، موز وحليب فقط.
+Seller|In that case, the motor is probably faulty.|في هذه الحالة يكون المحرك معيبًا على الأغلب.
+Zeina|I would rather have my money back than a repair.|أفضل استرداد مالي على التصليح.
+Seller|We can give a refund or a different model within ten days.|يمكننا إرجاع المبلغ أو إعطاؤك طرازًا آخر خلال عشرة أيام.
+Zeina|Is there a more reliable one at a similar price?|هل هناك طراز أكثر متانة بسعر مقارب؟
+Seller|This one costs slightly more, but it has a two-year guarantee.|هذا أغلى قليلًا لكن ضمانه سنتان.
+Zeina|All right, I will take it if you test it before I leave.|حسنًا، سآخذه إن جربته قبل أن أغادر.
+@Social Media and Friendship|مواقع التواصل والصداقة|نقاش|4
+Sama|I have hundreds of friends online but I feel rather lonely.|لدي مئات الأصدقاء على الإنترنت ومع ذلك أشعر بالوحدة.
+Yaser|Perhaps they are contacts rather than friends.|ربما هم معارف أكثر من كونهم أصدقاء.
+Sama|Some of them have supported me when I was unwell.|بعضهم ساندني حين كنت مريضة.
+Yaser|Did any of them actually visit you?|وهل زارك أحد منهم فعلًا؟
+Sama|Only two, and they were already close to me.|اثنان فقط، وكانا قريبين مني أصلًا.
+Yaser|That is exactly what I mean.|هذا بالضبط ما أقصده.
+Sama|Still, I would have lost touch with my cousins abroad without it.|ومع ذلك لولاها لانقطعت صلتي بأبناء عمي في الخارج.
+Yaser|I do not deny that it is useful for keeping in touch.|لا أنكر أنها نافعة للتواصل.
+Sama|So what is the real problem, in your opinion?|إذن ما المشكلة الحقيقية برأيك؟
+Yaser|We look at other people's best moments and compare them with our ordinary days.|ننظر إلى أجمل لحظات الآخرين ونقارنها بأيامنا العادية.
+Sama|I do that more often than I like to admit.|أفعل ذلك أكثر مما أحب أن أعترف.
+Yaser|Try replacing one hour of scrolling with a single visit.|جربي استبدال ساعة تصفح بزيارة واحدة.
+Sama|I could invite my old classmates for tea on Friday.|يمكنني دعوة زميلات الدراسة القدامى لشرب الشاي يوم الجمعة.
+Yaser|Send the invitation now, before you find an excuse.|أرسلي الدعوة الآن قبل أن تجدي عذرًا.
+@Public Transport|النقل العام|نقاش|4
+Akram|The city plans to add new buses on the main roads.|المدينة تخطط لإضافة حافلات جديدة في الشوارع الرئيسية.
+Nour|I will believe it when I see one arriving on time.|سأصدق حين أرى واحدة تصل في موعدها.
+Akram|You sound unconvinced.|تبدين غير مقتنعة.
+Nour|Buses will be stuck in the same traffic as everyone else.|الحافلات ستعلق في الزحام نفسه كغيرها.
+Akram|Not if they are given a lane of their own.|ليس إن خُصص لها مسار.
+Nour|Drivers would ignore it unless it were strictly controlled.|سيتجاهله السائقون ما لم تكن الرقابة صارمة.
+Akram|Other crowded cities have managed to make it work.|مدن مزدحمة أخرى نجحت في ذلك.
+Nour|What would persuade people to leave their cars at home?|وما الذي يقنع الناس بترك سياراتهم؟
+Akram|Cheap tickets, safe stops and a service they can rely on.|تذاكر رخيصة ومواقف آمنة وخدمة يمكن الاعتماد عليها.
+Nour|Shade would matter too, considering our summers.|والظل مهم أيضًا بالنظر إلى صيفنا.
+Akram|I had not thought of that, but you are absolutely right.|لم أفكر في هذا، لكنك محقة تمامًا.
+Nour|Would you personally give up your car?|وهل ستتخلى أنت عن سيارتك؟
+Akram|For the journey to work, I certainly would.|في مشوار العمل سأتخلى عنها بالتأكيد.
+Nour|Then I hope they ask people like us before designing the routes.|إذن أرجو أن يسألوا أمثالنا قبل تصميم الخطوط.
+@A Complaint at the Hotel|شكوى في الفندق|محادثة|4
+Guest|Excuse me, I am afraid there is a problem with my room.|عذرًا، أخشى أن هناك مشكلة في غرفتي.
+Clerk|I am sorry, sir. What seems to be wrong?|آسف يا سيدي، ما المشكلة؟
+Guest|The air conditioner is extremely loud and barely cools.|المكيف صاخب جدًا ولا يكاد يبرّد.
+Clerk|Have you tried changing the settings?|هل جربت تغيير الإعدادات؟
+Guest|I have tried everything, including switching it off and on again.|جربت كل شيء، حتى إطفاءه وتشغيله.
+Clerk|I will send a technician up within half an hour.|سأرسل فنيًا خلال نصف ساعة.
+Guest|I have an early meeting, so I really need to sleep.|لدي اجتماع مبكر، ولذا أحتاج فعلًا إلى النوم.
+Clerk|In that case, I could move you to another room.|في هذه الحالة يمكنني نقلك إلى غرفة أخرى.
+Guest|Is there one that does not face the street?|هل هناك غرفة لا تطل على الشارع؟
+Clerk|There is a quiet one on the fourth floor.|هناك غرفة هادئة في الطابق الرابع.
+Guest|Would I have to pay anything extra?|هل عليّ دفع مبلغ إضافي؟
+Clerk|Certainly not, since the fault is ours.|بالتأكيد لا، فالخلل من جهتنا.
+Guest|I appreciate the way you have handled this.|أقدر طريقة تعاملك مع الأمر.
+Clerk|Breakfast will also be on us tomorrow morning.|وسيكون فطور الغد على حساب الفندق.
+@Should Schools Give Homework|هل ينبغي أن تعطي المدارس واجبات|نقاش|4
+Teacher|Some parents have asked me to stop setting homework.|طلب مني بعض الأهالي التوقف عن إعطاء الواجبات.
+Parent|I am one of those who think there is far too much of it.|أنا ممن يرون أنها أكثر من اللازم بكثير.
+Teacher|Without practice, pupils forget what they learned in class.|دون تمرين ينسى التلاميذ ما تعلموه في الصف.
+Parent|My daughter spends three hours a night copying exercises.|ابنتي تقضي ثلاث ساعات كل ليلة في نسخ التمارين.
+Teacher|Copying is certainly not the kind of work I want.|النسخ ليس قطعًا نوع العمل الذي أريده.
+Parent|By the time she finishes, she is too tired to play or read.|وحين تنتهي تكون أتعب من أن تلعب أو تقرأ.
+Teacher|What if the tasks took no more than thirty minutes?|ماذا لو لم تستغرق المهام أكثر من نصف ساعة؟
+Parent|That would be reasonable, as long as other teachers did the same.|هذا معقول، ما دام المعلمون الآخرون يفعلون الشيء نفسه.
+Teacher|We would need to agree on a shared timetable.|سنحتاج إلى الاتفاق على جدول مشترك.
+Parent|Could some homework involve helping at home, like measuring ingredients?|هل يمكن أن يتضمن بعضها المساعدة في البيت، كقياس المكونات؟
+Teacher|That is a lovely way to practise fractions.|هذه طريقة جميلة للتمرن على الكسور.
+Parent|Children remember what they actually use.|الأطفال يتذكرون ما يستعملونه فعلًا.
+Teacher|I will raise the idea at the next staff meeting.|سأطرح الفكرة في اجتماع الكادر القادم.
+Parent|Thank you for listening instead of simply defending the system.|شكرًا لأنك أصغيت ولم تكتفِ بالدفاع عن النظام.
+@Lending Money to Relatives|إقراض المال للأقارب|نقاش|4
+Saad|My cousin has asked me for a large loan.|طلب مني ابن عمي قرضًا كبيرًا.
+Maysa|Has he paid back what he borrowed before?|هل سدد ما اقترضه سابقًا؟
+Saad|Partly, but he was going through a difficult time.|جزءًا منه، لكنه كان يمر بظروف صعبة.
+Maysa|I would be careful, because money can damage a family.|كنت سأحذر، فالمال قد يفسد العلاقات العائلية.
+Saad|Refusing him could damage it just as much.|ورفض طلبه قد يفسدها بالقدر نفسه.
+Maysa|Only lend what you can afford never to see again.|لا تقرض إلا ما تتحمل ألا تراه ثانية.
+Saad|That is harsh, yet it makes sense.|كلام قاسٍ، لكنه منطقي.
+Maysa|What does he need the money for?|ولماذا يحتاج المال؟
+Saad|He wants to buy equipment for a car wash.|يريد شراء معدات لمغسل سيارات.
+Maysa|Has he worked out how much he is likely to earn?|هل حسب كم يتوقع أن يربح؟
+Saad|I doubt it, to be honest.|بصراحة أشك في ذلك.
+Maysa|Offer to go through the figures with him first.|اعرض عليه أن تراجعا الأرقام معًا أولًا.
+Saad|If the plan is sound, we could write down the repayment dates.|وإن كانت الخطة سليمة نكتب مواعيد السداد.
+Maysa|That way you are helping him without being careless.|بهذا تساعده دون تهور.
+@Old Buildings or New|المباني القديمة أم الجديدة|نقاش|4
+Ziad|They are going to pull down the old houses near the river.|سيهدمون البيوت القديمة قرب النهر.
+Hiba|Some of them look as if they might fall down anyway.|بعضها يبدو أنه سيسقط من تلقاء نفسه.
+Ziad|They could be repaired, though.|لكن يمكن ترميمها.
+Hiba|At what cost, and who is supposed to pay?|بأي كلفة، ومن يفترض أن يدفع؟
+Ziad|Visitors would come to see them if they were restored.|سيأتي الزوار لرؤيتها لو رُممت.
+Hiba|Families need modern homes more than tourists need pretty windows.|حاجة الأسر إلى بيوت حديثة أكبر من حاجة السياح إلى نوافذ جميلة.
+Ziad|Why should we have to choose between the two?|ولماذا علينا أن نختار بينهما؟
+Hiba|Because land in the centre is limited and expensive.|لأن الأرض في المركز محدودة وغالية.
+Ziad|The fronts could be kept while the insides are rebuilt.|يمكن الإبقاء على الواجهات وإعادة بناء الداخل.
+Hiba|I have seen that done well, but it requires skilled workers.|رأيت ذلك ينجح، لكنه يحتاج إلى عمال مهرة.
+Ziad|Training them would create jobs for young people.|وتدريبهم يوفر فرص عمل للشباب.
+Hiba|You almost persuade me, as long as nobody is forced to leave.|تكاد تقنعني، بشرط ألا يُجبر أحد على الرحيل.
+Ziad|The residents ought to have the strongest voice.|ينبغي أن يكون لأهلها الصوت الأقوى.
+Hiba|On that point we agree completely.|في هذه النقطة نتفق تمامًا.
+@Planning a Family Trip (2) (2)|التخطيط لرحلة عائلية|محادثة|4
+Father|We have five days off next month, so where shall we go?|لدينا خمسة أيام عطلة الشهر القادم، فإلى أين نذهب؟
+Mother|I was hoping for somewhere cool in the mountains.|كنت أتمنى مكانًا باردًا في الجبال.
+Daughter|Could we go somewhere with a boat?|هل يمكننا الذهاب إلى مكان فيه قوارب؟
+Father|There is a lake near Dukan that offers both.|هناك بحيرة قرب دوكان تجمع الأمرين.
+Mother|How long would the drive take?|كم يستغرق الطريق بالسيارة؟
+Father|About six hours if we set off early.|نحو ست ساعات إن انطلقنا مبكرين.
+Daughter|That is a very long time to sit still.|هذه مدة طويلة جدًا للجلوس دون حركة.
+Mother|We can stop for breakfast on the way.|يمكننا التوقف للفطور في الطريق.
+Father|I will have the car checked before we leave.|سأفحص السيارة قبل الانطلاق.
+Mother|Have you thought about where we will stay?|هل فكرت أين سنقيم؟
+Father|A colleague recommended a small guest house by the water.|أوصاني زميل ببيت ضيافة صغير على الماء.
+Mother|Book it soon, before the holiday crowds take every room.|احجزه سريعًا قبل أن تملأ زحمة العطلة كل الغرف.
+Daughter|May I invite my cousin to come with us?|هل أدعو ابنة عمي لتأتي معنا؟
+Father|If her parents agree, there is room for one more.|إن وافق أهلها فهناك متسع لواحدة.
+@Healthy Eating on a Budget|الأكل الصحي بميزانية محدودة|نقاش|4
+Raed|Eating healthy food is simply too expensive for most people.|الأكل الصحي ببساطة مكلف جدًا على أغلب الناس.
+Aya|I am not sure that is true.|لست متأكدة من صحة ذلك.
+Raed|Have you seen the price of diet products lately?|هل رأيتِ أسعار منتجات الحمية مؤخرًا؟
+Aya|Those are not what I mean by healthy food.|ليست هذه ما أقصده بالأكل الصحي.
+Raed|Then what do you have in mind?|إذن ماذا تقصدين؟
+Aya|Lentils, vegetables in season, eggs and yogurt.|العدس وخضار الموسم والبيض واللبن.
+Raed|Those take time to prepare, unlike a sandwich from the street.|هذه تحتاج وقتًا للتحضير بخلاف لفة من الشارع.
+Aya|A pot of soup can last for two days.|قدر حساء يكفي ليومين.
+Raed|My children would refuse to eat it twice.|أطفالي سيرفضون أكله مرتين.
+Aya|Let them help you cook, and they may change their minds.|دعهم يساعدونك في الطبخ وقد يغيرون رأيهم.
+Raed|I suppose cutting out soft drinks would save money too.|أظن أن ترك المشروبات الغازية يوفر المال أيضًا.
+Aya|It would, and your dentist would be delighted.|صحيح، وسيسعد طبيب أسنانك.
+Raed|Changing everything at once sounds impossible.|تغيير كل شيء دفعة واحدة يبدو مستحيلًا.
+Aya|Then change one meal a week and see what happens.|إذن غيّر وجبة واحدة أسبوعيًا وراقب النتيجة.
+@Reporting a Water Leak|الإبلاغ عن تسرب ماء|محادثة|4
+Officer|Water department, how may I help you?|دائرة الماء، كيف أساعدك؟
+Muna|A pipe has burst in our street and water is pouring out.|انفجر أنبوب في شارعنا والماء يتدفق.
+Officer|When did you first notice it?|متى لاحظتِ ذلك أول مرة؟
+Muna|Early this morning, although it may have started during the night.|صباح اليوم الباكر، وقد يكون بدأ ليلًا.
+Officer|Could you give me the exact location?|هل يمكنك إعطائي الموقع بدقة؟
+Muna|It is opposite the girls' school in the Zahra district.|مقابل مدرسة البنات في حي الزهراء.
+Officer|Is the water entering any houses?|هل يدخل الماء إلى أي بيت؟
+Muna|It has reached two doorsteps and is still rising.|وصل إلى عتبتي بيتين وما زال يرتفع.
+Officer|Are there any electric cables nearby?|هل توجد أسلاك كهرباء قريبة؟
+Muna|There is one hanging low near the corner.|هناك سلك متدلٍّ قرب الزاوية.
+Officer|Please keep everyone away from it until our team arrives.|أبعدوا الجميع عنه رجاءً حتى يصل فريقنا.
+Muna|How long are they likely to be?|كم سيتأخرون تقريبًا؟
+Officer|Within an hour, and I will mark this as urgent.|خلال ساعة، وسأسجل البلاغ على أنه عاجل.
+Muna|I will wait outside and warn the neighbors.|سأنتظر في الخارج وأنبه الجيران.
+@Learning English with Films|تعلم الإنكليزية بالأفلام|نقاش|4
+Ruba|I have been watching films to improve my English.|أشاهد الأفلام منذ مدة لأحسن إنكليزيتي.
+Kamal|Do you watch them with Arabic subtitles?|هل تشاهدينها بترجمة عربية؟
+Ruba|Of course, otherwise I would understand very little.|طبعًا، وإلا لفهمت القليل جدًا.
+Kamal|In that case you are probably reading rather than listening.|إذن أنت تقرئين على الأغلب ولا تصغين.
+Ruba|I had not considered it that way.|لم أنظر إلى الأمر هكذا.
+Kamal|English subtitles would help you connect sounds with words.|الترجمة الإنكليزية تساعدك على ربط الأصوات بالكلمات.
+Ruba|Would that not take the pleasure out of the story?|ألا يُذهب ذلك متعة القصة؟
+Kamal|It might at first, so choose something you have already seen.|ربما في البداية، فاختاري شيئًا شاهدته من قبل.
+Ruba|Some actors speak so fast that I give up.|بعض الممثلين يتكلمون بسرعة تجعلني أستسلم.
+Kamal|Repeat one short scene several times instead of finishing the whole film.|أعيدي مشهدًا قصيرًا عدة مرات بدل إنهاء الفيلم كله.
+Ruba|Should I write down every new word?|هل أدوّن كل كلمة جديدة؟
+Kamal|Five useful expressions are better than fifty forgotten ones.|خمسة تعابير نافعة خير من خمسين منسية.
+Ruba|I could try saying the lines along with the characters.|يمكنني أن أحاول ترديد الجمل مع الشخصيات.
+Kamal|That will improve your pronunciation more than you expect.|سيحسن ذلك نطقك أكثر مما تتوقعين.
+@Choosing a Gift (2)|اختيار هدية|محادثة|4
+Lubna|I have no idea what to get my father for his retirement.|لا أدري ماذا أهدي أبي بمناسبة تقاعده.
+Firas|What does he usually do when he has free time?|ماذا يفعل عادةً في وقت فراغه؟
+Lubna|He has never had much of it, which is part of the problem.|لم يكن لديه منه الكثير يومًا، وهذا جزء من المشكلة.
+Firas|Has he mentioned anything he wishes he could do?|هل ذكر شيئًا يتمنى لو استطاع فعله؟
+Lubna|He once said he would like to grow grapes.|قال مرة إنه يود زراعة العنب.
+Firas|There is your answer, surely.|هذا هو الجواب بالتأكيد.
+Lubna|A young vine seems rather small for such an occasion.|شتلة عنب تبدو صغيرة على مناسبة كهذه.
+Firas|You could add some tools and a frame for it to climb.|يمكنك إضافة بعض الأدوات وعريشة تتسلق عليها.
+Lubna|My brothers might share the cost if I ask them.|قد يشاركني إخوتي الكلفة إن طلبت منهم.
+Firas|Better still, you could all build the frame together.|والأفضل أن تبنوا العريشة معًا.
+Lubna|He would enjoy that more than anything we could buy.|سيستمتع بذلك أكثر من أي شيء نشتريه.
+Firas|Take a photograph every year as the vine grows.|التقطوا صورة كل عام مع نمو الكرمة.
+Lubna|That is such a thoughtful idea.|هذه فكرة لطيفة جدًا.
+Firas|Just remember to invite me when the grapes are ready.|فقط تذكري دعوتي حين ينضج العنب.
+@Machines and Jobs|الآلات وفرص العمل|نقاش|4
+Ahmed|Soon computers will be doing most of our jobs.|قريبًا ستقوم الحواسيب بمعظم أعمالنا.
+Sabah|People said something similar about earlier machines.|قال الناس شيئًا مشابهًا عن آلات سابقة.
+Ahmed|This time they can write, draw and answer questions.|هذه المرة تستطيع الكتابة والرسم والإجابة عن الأسئلة.
+Sabah|They can, but they also make mistakes with great confidence.|نعم، لكنها تخطئ أيضًا بثقة كبيرة.
+Ahmed|Those mistakes will become rarer every year.|ستقل هذه الأخطاء عامًا بعد عام.
+Sabah|Perhaps, although someone will still have to check the results.|ربما، لكن لا بد من شخص يدقق النتائج.
+Ahmed|One person could check the work of ten.|يمكن لشخص واحد أن يدقق عمل عشرة.
+Sabah|That is a genuine concern, and I will not pretend otherwise.|هذا قلق حقيقي ولن أزعم غير ذلك.
+Ahmed|So what would you advise a young person to study?|إذن بماذا تنصح شابًا أن يدرس؟
+Sabah|Something that combines knowledge with judgement and dealing with people.|شيئًا يجمع المعرفة بحسن التقدير والتعامل مع الناس.
+Ahmed|Nurses and good mechanics are unlikely to disappear.|الممرضون والميكانيكيون المهرة لن يختفوا على الأرجح.
+Sabah|The important thing is to be willing to learn again and again.|المهم أن يكون المرء مستعدًا للتعلم مرة بعد مرة.
+Ahmed|I suppose the tools could be helpers rather than rivals.|أظن أن هذه الأدوات قد تكون مساعدة لا منافسة.
+Sabah|That depends largely on whether we learn how to use them.|يتوقف ذلك كثيرًا على تعلمنا استعمالها.
+@Noise in the Neighborhood|الضوضاء في الحي|نقاش|4
+Jasim|The wedding music next door lasted until three in the morning.|استمرت موسيقى العرس عند الجيران حتى الثالثة فجرًا.
+Wisal|It is only once in a lifetime, so try to be patient.|إنها مرة في العمر، فحاول أن تصبر.
+Jasim|There has been a wedding or a party almost every week.|يكاد لا يمر أسبوع دون عرس أو حفلة.
+Wisal|People have always celebrated in the street here.|الناس هنا يحتفلون في الشارع منذ القدم.
+Jasim|Speakers were not as powerful in the past.|لم تكن مكبرات الصوت بهذه القوة سابقًا.
+Wisal|That is true, my windows were shaking last night.|هذا صحيح، كانت نوافذي تهتز ليلة أمس.
+Jasim|Sick people and babies suffer the most.|المرضى والرضع أكثر من يعاني.
+Wisal|Calling the police would only create bad feelings.|الاتصال بالشرطة لن يولد إلا الضغينة.
+Jasim|I would prefer the neighbors to agree on a finishing time.|أفضل أن يتفق الجيران على وقت للانتهاء.
+Wisal|Midnight seems fair to both sides.|منتصف الليل يبدو منصفًا للطرفين.
+Jasim|Who will suggest it without sounding like a complainer?|ومن يقترح ذلك دون أن يبدو متذمرًا؟
+Wisal|The elder of the street could raise it gently over tea.|يمكن لكبير الحي أن يطرحه بلطف على فنجان شاي.
+Jasim|People rarely argue with him.|قلما يعترض عليه أحد.
+Wisal|Then let us visit him this evening together.|إذن لنزره معًا هذا المساء.
+@Asking for a Day Off (2)|طلب إجازة|محادثة|4
+Employee|Could I have a word with you, if you are not too busy?|هل يمكنني التحدث إليك إن لم تكن مشغولًا؟
+Boss|Of course, what is on your mind?|بالتأكيد، ما الأمر؟
+Employee|I was wondering whether I could take next Tuesday off.|كنت أتساءل إن كان يمكنني أخذ إجازة الثلاثاء القادم.
+Boss|That is the day the new shipment arrives.|هذا يوم وصول الشحنة الجديدة.
+Employee|I realise that, and I am sorry about the timing.|أعلم ذلك، وآسف على التوقيت.
+Boss|Is it something that cannot be postponed?|هل هو أمر لا يمكن تأجيله؟
+Employee|My mother is having a minor operation and needs me there.|ستجري والدتي عملية بسيطة وتحتاج إلى وجودي.
+Boss|In that case, family must come first.|في هذه الحالة العائلة أولًا.
+Employee|I have asked Samer to receive the goods in my place.|طلبت من سامر استلام البضاعة مكاني.
+Boss|Does he know how to check them against the list?|هل يعرف كيف يطابقها مع القائمة؟
+Employee|I will show him on Monday and leave written notes.|سأريه يوم الاثنين وأترك ملاحظات مكتوبة.
+Boss|You have thought this through, so I have no objection.|لقد رتبت الأمر جيدًا، فلا مانع لدي.
+Employee|I can stay late on Wednesday to catch up.|يمكنني البقاء متأخرًا يوم الأربعاء لتعويض العمل.
+Boss|We will see, and I hope the operation goes well.|سنرى، وأتمنى أن تمر العملية بسلام.
+@Tourism and Nature|السياحة والطبيعة|نقاش|4
+Shaima|I went to the waterfall last week and there was rubbish everywhere.|ذهبت إلى الشلال الأسبوع الماضي فوجدت القمامة في كل مكان.
+Basil|The more popular a place becomes, the worse it gets.|كلما ازداد المكان شهرة ساء حاله.
+Shaima|Should visitor numbers be limited, then?|إذن هل ينبغي تحديد عدد الزوار؟
+Basil|The local families depend on those visitors for their income.|الأسر المحلية تعتمد على هؤلاء الزوار في رزقها.
+Shaima|They will lose it anyway if the place is ruined.|ستخسره على أي حال إن خرب المكان.
+Basil|A small entrance fee could pay for cleaners.|رسم دخول صغير قد يغطي أجور عمال النظافة.
+Shaima|Some people would object to paying for nature.|سيعترض بعضهم على الدفع مقابل الطبيعة.
+Basil|They would not be paying for nature, only for looking after it.|لن يدفعوا ثمن الطبيعة بل ثمن العناية بها.
+Shaima|Bins alone are useless if nobody empties them.|الحاويات وحدها لا تنفع إن لم يفرغها أحد.
+Basil|Visitors could also be asked to take their rubbish home.|ويمكن أن يُطلب من الزوار أخذ قمامتهم معهم.
+Shaima|Would they actually do it without someone watching?|وهل سيفعلون ذلك فعلًا دون رقيب؟
+Basil|Many would, if they saw that the place was already clean.|كثيرون سيفعلون إن رأوا المكان نظيفًا أصلًا.
+Shaima|Our group could organise a cleaning day next month.|يمكن لمجموعتنا تنظيم يوم تنظيف الشهر القادم.
+Basil|Count me in, and I will bring the bags.|احسبيني معكم، وسأجلب الأكياس.
+@Buying a Used Car|شراء سيارة مستعملة|محادثة|4
+Buyer|I saw your advertisement and I am interested in the white car.|رأيت إعلانك وأنا مهتم بالسيارة البيضاء.
+Owner|It is in excellent condition for its age.|حالتها ممتازة قياسًا بعمرها.
+Buyer|How long have you had it?|منذ متى وهي عندك؟
+Owner|Nearly five years, and I am the second owner.|نحو خمس سنوات، وأنا مالكها الثاني.
+Buyer|Has it ever been in an accident?|هل تعرضت لحادث؟
+Owner|Only a small knock on the rear door, which was repaired.|ضربة صغيرة في الباب الخلفي فقط وقد أُصلحت.
+Buyer|Do you mind if a mechanic examines it?|هل تمانع أن يفحصها ميكانيكي؟
+Owner|Not at all, I would do the same in your place.|أبدًا، لو كنت مكانك لفعلت الشيء نفسه.
+Buyer|Why are you selling it?|ولماذا تبيعها؟
+Owner|We have had another baby and need something larger.|رُزقنا بطفل آخر ونحتاج إلى سيارة أكبر.
+Buyer|The price is a little higher than I expected.|السعر أعلى قليلًا مما توقعت.
+Owner|I could reduce it slightly if you pay the full amount at once.|يمكنني تخفيضه قليلًا إن دفعت المبلغ كاملًا.
+Buyer|Let us discuss that after the inspection.|لنتحدث في ذلك بعد الفحص.
+Owner|That is fair, so shall we say Saturday at ten?|هذا منصف، فهل نقول السبت في العاشرة؟
+@Reading Paper or Screens|القراءة على الورق أم الشاشة|نقاش|4
+Alaa|I cannot understand why you still buy printed books.|لا أفهم لماذا ما زلت تشتري الكتب المطبوعة.
+Widad|I remember more when I read on paper.|أتذكر أكثر حين أقرأ على الورق.
+Alaa|My tablet holds hundreds of books and weighs almost nothing.|جهازي اللوحي يحمل مئات الكتب ولا يكاد يزن شيئًا.
+Widad|How many of those hundreds have you finished?|كم من تلك المئات أنهيت؟
+Alaa|Not as many as I would like.|ليس بقدر ما أتمنى.
+Widad|The messages on the screen keep pulling you away.|إشعارات الشاشة تسحبك باستمرار.
+Alaa|I could switch them off, although I usually forget.|يمكنني إيقافها، مع أني أنسى عادةً.
+Widad|Besides, a book can be lent to a friend.|ثم إن الكتاب يمكن إعارته لصديق.
+Alaa|And it can easily never come back.|ويمكن بسهولة ألا يعود أبدًا.
+Widad|That has happened to me more than once.|حدث لي ذلك أكثر من مرة.
+Alaa|Screens are a great help to people with weak eyes.|الشاشات عون كبير لضعاف البصر.
+Widad|I admit that enlarging the letters is a real advantage.|أعترف أن تكبير الحروف ميزة حقيقية.
+Alaa|Perhaps the best format is whichever one you actually read.|ربما أفضل شكل هو الذي تقرأ به فعلًا.
+Widad|For once, you have said something I cannot argue with.|هذه المرة قلت شيئًا لا أستطيع الاعتراض عليه.
+@Working From Home or the Office|العمل من البيت أم من المكتب|نقاش|5
+Sara|I honestly think our team would achieve more if we worked from home three days a week.|أعتقد بصراحة أن فريقنا سينجز أكثر لو عملنا من البيت ثلاثة أيام في الأسبوع.
+Adam|That may be true for you, but not everyone has a quiet room to work in.|قد يصح هذا عليك، لكن ليس لدى الجميع غرفة هادئة للعمل.
+Sara|Fair point, although the office could stay open for anyone who prefers it.|ملاحظة وجيهة، وإن كان بالإمكان إبقاء المكتب مفتوحاً لمن يفضله.
+Adam|Then we would have half a team in the room and half on a screen.|عندها سيكون نصف الفريق في الغرفة والنصف الآخر على الشاشة.
+Sara|Only if we choose the days randomly, which nobody is suggesting.|هذا فقط إذا اخترنا الأيام عشوائياً، ولا أحد يقترح ذلك.
+Adam|What about the new employees who learn by watching the rest of us?|وماذا عن الموظفين الجدد الذين يتعلمون بمراقبتنا؟
+Sara|I hadn't considered that, and it is probably the strongest argument against my idea.|لم أفكر في ذلك، وربما هي أقوى حجة ضد فكرتي.
+Adam|A lot of what I know came from questions I asked casually across the desk.|كثير مما أعرفه جاء من أسئلة طرحتها عرضاً عبر المكتب.
+Sara|Could we require experienced staff to be present on the newcomers' days?|هل يمكننا أن نلزم أصحاب الخبرة بالحضور في أيام الموظفين الجدد؟
+Adam|That would work, provided it doesn't always fall on the same two people.|ينجح ذلك، بشرط ألا يقع العبء دائماً على الشخصين نفسيهما.
+Sara|We could rotate the duty monthly and review it after a trial period.|يمكننا تدوير المهمة شهرياً ومراجعتها بعد فترة تجريبية.
+Adam|How would we know whether the trial had succeeded?|وكيف سنعرف إن كانت التجربة قد نجحت؟
+Sara|We agree on the measures now, such as deadlines met and how supported people feel.|نتفق على المقاييس من الآن، مثل الالتزام بالمواعيد ومدى شعور الناس بأنهم مدعومون.
+Adam|In that case I'm willing to try two days first rather than three.|في هذه الحالة أنا مستعد لتجربة يومين أولاً بدلاً من ثلاثة.
+@Should Phones Stay Out of Meetings|هل نُبعد الهواتف عن الاجتماعات|نقاش|5
+Omar|I'd like to propose that everyone leaves their phone outside the meeting room.|أود أن أقترح أن يترك الجميع هواتفهم خارج قاعة الاجتماع.
+Rana|Isn't that treating adults like schoolchildren?|أليس في هذا معاملة للكبار كأنهم تلاميذ؟
+Omar|Perhaps, but yesterday I repeated the same question three times.|ربما، لكنني أمس كررت السؤال نفسه ثلاث مرات.
+Rana|Some of us have children or elderly parents who may need us urgently.|بعضنا لديه أطفال أو والدان مسنان قد يحتاجون إلينا بصورة عاجلة.
+Nada|I'm one of them, and an hour without my phone would make me anxious.|أنا واحدة منهم، وساعة دون هاتفي ستجعلني قلقة.
+Omar|Then urgent family calls should obviously be an exception.|إذن يجب طبعاً استثناء مكالمات العائلة العاجلة.
+Rana|Once there are exceptions, everyone will claim to have one.|ما إن توجد استثناءات حتى يدّعي كل واحد أن لديه واحداً.
+Nada|Not necessarily, if we simply keep phones face down with one number allowed to ring.|ليس بالضرورة، إذا أبقينا الهواتف مقلوبة وسمحنا لرقم واحد بالرنين.
+Omar|I can live with that, though I doubt it will stop the scrolling.|يمكنني قبول ذلك، مع أنني أشك في أنه سيوقف التصفح.
+Rana|Frankly, people scroll because half of our meetings don't concern them.|بصراحة، الناس يتصفحون لأن نصف اجتماعاتنا لا تعنيهم.
+Nada|That's the real problem, and banning phones would only hide it.|هذه هي المشكلة الحقيقية، ومنع الهواتف لن يفعل سوى إخفائها.
+Omar|So you want shorter meetings with fewer people in them?|إذن تريدان اجتماعات أقصر بعدد أقل من الأشخاص؟
+Rana|Exactly, with a clear agenda sent the day before.|بالضبط، مع جدول أعمال واضح يُرسل قبل يوم.
+Omar|All right, let's try that for a month and see whether the phones still matter.|حسناً، لنجرب ذلك شهراً ونرَ إن كانت الهواتف ستبقى مشكلة.
+@Repair It or Replace It|نصلّحها أم نستبدلها|نقاش|5
+Huda|The washing machine has broken down again, and I think we've reached the end.|تعطلت الغسالة مرة أخرى، وأظن أننا وصلنا إلى النهاية.
+Ali|The technician says it only needs a new pump.|يقول الفني إنها لا تحتاج إلا إلى مضخة جديدة.
+Huda|He said something similar about the belt six months ago.|قال شيئاً مشابهاً عن الحزام قبل ستة أشهر.
+Ali|A pump costs a fraction of what a new machine would cost.|المضخة تكلف جزءاً يسيراً من ثمن غسالة جديدة.
+Huda|Today, yes, but what about the next fault and the one after it?|اليوم نعم، لكن ماذا عن العطل القادم والذي بعده؟
+Ali|We can't know that there will be another one.|لا يمكننا أن نعرف أنه سيكون هناك عطل آخر.
+Huda|The machine is eleven years old, so it's hardly a wild guess.|عمر الغسالة إحدى عشرة سنة، فالأمر ليس تخميناً جزافياً.
+Ali|Throwing away a working frame and motor seems wasteful to me.|رمي هيكل ومحرك صالحين يبدو لي إسرافاً.
+Huda|I agree, although old machines also use far more water and electricity.|أتفق معك، وإن كانت الغسالات القديمة تستهلك ماءً وكهرباء أكثر بكثير.
+Ali|Do you have figures, or is that what the advertisement told you?|هل لديك أرقام، أم أن هذا ما قاله لك الإعلان؟
+Huda|I compared the labels, and ours uses nearly twice as much water.|قارنت بين البطاقات، وغسالتنا تستهلك ضعف الماء تقريباً.
+Ali|That changes things, especially with the water cuts in summer.|هذا يغير الأمر، خصوصاً مع انقطاع الماء صيفاً.
+Huda|Let's set a limit: we repair it now, but not a second time this year.|لنضع حداً: نصلحها الآن، لكن ليس مرة ثانية هذا العام.
+Ali|Agreed, and meanwhile we'll put a little aside for the replacement.|موافق، وفي الأثناء ندخر شيئاً من أجل البديلة.
+@Asking for a Deadline Extension|طلب تمديد الموعد النهائي|محادثة|5
+Zainab|Do you have ten minutes to discuss the schedule for the annual report?|هل لديك عشر دقائق لمناقشة جدول التقرير السنوي؟
+Kareem|Of course, although I hope you're not about to tell me it will be late.|طبعاً، وإن كنت آمل ألا تخبريني بأنه سيتأخر.
+Zainab|It can be on time or it can be accurate, but at the moment I doubt it can be both.|يمكن أن يأتي في موعده أو أن يكون دقيقاً، لكنني أشك حالياً في إمكان الاثنين معاً.
+Kareem|What has happened since last week?|ما الذي حدث منذ الأسبوع الماضي؟
+Zainab|Two departments sent figures that contradict each other.|أرسل قسمان أرقاماً يناقض بعضها بعضاً.
+Kareem|Couldn't you use the older figures and add a note?|ألا يمكنك استعمال الأرقام الأقدم وإضافة ملاحظة؟
+Zainab|I could, but the board would be making decisions on information we know is doubtful.|يمكنني، لكن المجلس سيتخذ قرارات بناءً على معلومات نعلم أنها مشكوك فيها.
+Kareem|How much more time would you need?|كم تحتاجين من وقت إضافي؟
+Zainab|Four working days, assuming both departments reply by Monday.|أربعة أيام عمل، على فرض أن القسمين سيردان قبل الاثنين.
+Kareem|The board meets before that.|المجلس يجتمع قبل ذلك.
+Zainab|I can deliver the finished sections on time and send the financial part afterwards.|أستطيع تسليم الأقسام المكتملة في موعدها وإرسال القسم المالي لاحقاً.
+Kareem|That's better than a simple delay, so I'll explain it to them.|هذا أفضل من تأخير مجرد، سأشرح لهم الأمر.
+Zainab|Thank you, and could you ask the two departments to treat my questions as urgent?|شكراً لك، وهل يمكنك أن تطلب من القسمين التعامل مع أسئلتي كأمر عاجل؟
+Kareem|I'll write to them this afternoon and copy you in.|سأكتب إليهما عصر اليوم وأضيفك في المراسلة.
+@Can We Trust Online Reviews|هل نثق بتقييمات الإنترنت|نقاش|5
+Maha|This restaurant has nearly five stars, so booking it should be a safe choice.|لهذا المطعم قرابة خمس نجوم، فالحجز فيه خيار مأمون.
+Yusuf|I stopped trusting stars after seeing twenty reviews written in identical words.|كففت عن الوثوق بالنجوم بعد أن رأيت عشرين تقييماً مكتوبة بالكلمات نفسها.
+Maha|Some are fake, but surely not all of them.|بعضها مزيف، لكن ليس كلها بالتأكيد.
+Yusuf|The difficulty is knowing which ones are real.|الصعوبة في معرفة أيها الحقيقي.
+Maha|I read the three-star reviews, because they usually mention specific details.|أنا أقرأ تقييمات النجوم الثلاث، لأنها تذكر عادة تفاصيل محددة.
+Yusuf|That's sensible, yet even honest people mostly write when they're angry.|هذا معقول، لكن حتى الصادقين يكتبون غالباً وهم غاضبون.
+Maha|Or when they're delighted, so the two extremes may balance each other.|أو وهم مسرورون جداً، فقد يوازن الطرفان أحدهما الآخر.
+Yusuf|They don't balance; they just leave out everyone who thought it was ordinary.|لا يتوازنان، بل يغفلان كل من رآه عادياً.
+Maha|What do you suggest, then, choosing with your eyes closed?|فماذا تقترح إذن، أن نختار مغمضي العينين؟
+Yusuf|I ask two people I know whose taste I understand.|أسأل شخصين أعرفهما وأفهم ذوقهما.
+Maha|That works at home but not in a city where you know nobody.|هذا ينفع في مدينتك لا في مدينة لا تعرف فيها أحداً.
+Yusuf|True, and there I'd look at recent photographs uploaded by customers.|صحيح، وهناك أنظر إلى الصور الحديثة التي رفعها الزبائن.
+Maha|So reviews are useful evidence, just not a final verdict.|إذن التقييمات دليل مفيد، لكنها ليست الحكم النهائي.
+Yusuf|I can accept that, as long as we read before we count the stars.|أقبل بهذا، ما دمنا نقرأ قبل أن نعد النجوم.
+@A Family Budget Discussion|نقاش في ميزانية الأسرة|نقاش|5
+Lina|We've spent more than we earned for two months in a row.|أنفقنا أكثر مما كسبنا شهرين متتاليين.
+Hasan|That was mostly the school fees and the car, which won't happen every month.|كان ذلك في معظمه أقساط المدرسة والسيارة، وهي لا تتكرر كل شهر.
+Lina|Something unusual happens almost every month, if you look back.|يحدث شيء غير معتاد كل شهر تقريباً إذا نظرت إلى الوراء.
+Hasan|Are you saying we should cancel the summer trip?|هل تقصدين أن نلغي رحلة الصيف؟
+Lina|I'm saying we should decide now rather than borrow later.|أقصد أن نقرر الآن بدلاً من أن نستدين لاحقاً.
+Hasan|The children have been looking forward to it since winter.|الأولاد ينتظرونها منذ الشتاء.
+Lina|A shorter trip would still give them something to remember.|رحلة أقصر ستمنحهم أيضاً ذكرى جميلة.
+Hasan|We could also reduce the money we spend on food delivery.|يمكننا أيضاً تقليل ما ننفقه على توصيل الطعام.
+Lina|That's a larger sum than I realised when I added it up.|إنه مبلغ أكبر مما كنت أظن حين جمعته.
+Hasan|Then why not cut that first and keep the trip as planned?|فلماذا لا نقلص ذلك أولاً ونبقي الرحلة كما خططنا؟
+Lina|Because a promise to cook more is easy to make and hard to keep.|لأن الوعد بالطبخ أكثر سهل قوله صعب الالتزام به.
+Hasan|We can test it for six weeks before we book anything.|يمكننا اختبار ذلك ستة أسابيع قبل أن نحجز أي شيء.
+Lina|If the savings are real by then, I'll happily agree.|إذا تحقق التوفير فعلاً حتى ذلك الحين، سأوافق بكل سرور.
+Hasan|And if they aren't, we'll choose the shorter trip together.|وإن لم يتحقق، نختار الرحلة القصيرة معاً.
+@Cars in the Old Market Street|السيارات في شارع السوق القديم|نقاش|5
+Nabil|Closing the market street to cars would be the best thing for the neighbourhood.|إغلاق شارع السوق أمام السيارات أفضل ما يمكن أن يحدث للحي.
+Salma|Have you asked the shopkeepers who depend on people stopping outside?|هل سألت أصحاب المحال الذين يعتمدون على توقف الناس أمام محالهم؟
+Nabil|Shoppers who walk tend to stay longer and notice more.|المتسوقون المشاة يمكثون عادة أطول ويلاحظون أكثر.
+Salma|That helps a sweet shop, but not someone selling heavy bags of rice.|هذا ينفع محل الحلويات، لا من يبيع أكياس الرز الثقيلة.
+Nabil|Delivery vehicles could still enter early in the morning.|يمكن لمركبات التجهيز أن تدخل في الصباح الباكر.
+Salma|I'm talking about customers who need to carry things home.|أنا أتحدث عن الزبائن الذين عليهم حمل أغراضهم إلى البيت.
+Nabil|Small electric carts could take purchases to a parking area.|يمكن لعربات كهربائية صغيرة أن تنقل المشتريات إلى موقف للسيارات.
+Salma|Who would pay for them, and who would repair them?|ومن سيدفع ثمنها، ومن سيصلحها؟
+Nabil|I don't have a full answer, though a small shared fee might cover it.|ليس لدي جواب كامل، وإن كان رسم مشترك صغير قد يغطيها.
+Salma|And where would the displaced traffic go, past the primary school?|وأين تذهب حركة السير المحوَّلة، أمام المدرسة الابتدائية؟
+Nabil|That is a serious concern that the plan would have to solve first.|هذا قلق جدي يجب أن تحله الخطة أولاً.
+Salma|I'm not against cleaner air; I'm against deciding without a trial.|لست ضد هواء أنظف، أنا ضد اتخاذ القرار دون تجربة.
+Nabil|Would you support closing it on Fridays for three months?|هل تؤيدين إغلاقه أيام الجمعة لثلاثة أشهر؟
+Salma|Yes, if we record sales and traffic before and during the trial.|نعم، إذا سجلنا المبيعات وحركة السير قبل التجربة وأثناءها.
+@Giving Difficult Feedback|تقديم ملاحظات صعبة|محادثة|5
+Amal|Could I speak to you about the presentation you gave this morning?|هل يمكنني أن أكلمك عن العرض الذي قدمته هذا الصباح؟
+Faris|Go ahead, although I have a feeling it didn't go as well as I hoped.|تفضلي، مع أنني أشعر بأنه لم يسر كما أملت.
+Amal|Your research was thorough, and the client could see that.|كان بحثك وافياً، وقد لمس الزبون ذلك.
+Faris|I suspect there's a but coming.|أظن أن هناك كلمة لكن في الطريق.
+Amal|There is: the main recommendation appeared only on the eighteenth slide.|صحيح: التوصية الرئيسية لم تظهر إلا في الشريحة الثامنة عشرة.
+Faris|I wanted them to understand the evidence before hearing the conclusion.|أردت أن يفهموا الأدلة قبل أن يسمعوا النتيجة.
+Amal|I see the logic, but two of them had stopped listening by then.|أفهم المنطق، لكن اثنين منهم كانا قد توقفا عن الإصغاء عندئذ.
+Faris|I noticed one of them checking the time and assumed he was busy.|لاحظت أن أحدهما ينظر إلى الساعة وافترضت أنه مشغول.
+Amal|Next time, try stating the recommendation in the first minute.|في المرة القادمة، جرب أن تذكر التوصية في الدقيقة الأولى.
+Faris|Wouldn't they start objecting immediately?|ألن يبدؤوا بالاعتراض فوراً؟
+Amal|Possibly, and then your evidence would answer a question they care about.|ربما، وعندها ستجيب أدلتك عن سؤال يهمهم.
+Faris|I hadn't thought of objections as something useful.|لم أفكر في الاعتراضات على أنها شيء مفيد.
+Amal|Send me the new version on Sunday, and we'll rehearse it together.|أرسل لي النسخة الجديدة يوم الأحد ونتمرن عليها معاً.
+Faris|I appreciate you telling me directly instead of just saying it was fine.|أقدر أنك صارحتني بدلاً من أن تقولي إنه كان جيداً فحسب.
+@Should Students Use AI Tools|هل يستعمل الطلاب أدوات الذكاء الاصطناعي|نقاش|5
+Teacher|I received thirty essays this week, and many of them sound strangely alike.|استلمت ثلاثين مقالاً هذا الأسبوع، وكثير منها متشابه بصورة غريبة.
+Parent|My son says the tool only helps him organise his ideas.|يقول ابني إن الأداة تساعده على تنظيم أفكاره فقط.
+Teacher|Organising ideas is precisely the skill I'm trying to teach him.|تنظيم الأفكار هو تحديداً المهارة التي أحاول تعليمه إياها.
+Parent|People said similar things about calculators, and we survived.|قيل كلام مشابه عن الآلات الحاسبة، ولم يحدث شيء.
+Teacher|We still teach arithmetic before handing children a calculator.|ما زلنا نعلم الحساب قبل أن نعطي الأطفال آلة حاسبة.
+Parent|Banning it won't work, because they will use it at home anyway.|المنع لن ينجح، لأنهم سيستعملونها في البيت على أي حال.
+Teacher|I agree, so I'm not convinced a ban is the answer.|أتفق معك، لذلك لست مقتنعاً بأن المنع هو الحل.
+Parent|Then what would you have us do?|فماذا تريد منا أن نفعل؟
+Teacher|Let them write the first draft alone and use the tool to question it.|دعوهم يكتبون المسودة الأولى وحدهم ويستعملون الأداة لمساءلتها.
+Parent|How would you know which came first?|وكيف ستعرف أيهما جاء أولاً؟
+Teacher|The draft would be written in class, on paper.|ستُكتب المسودة في الصف على الورق.
+Parent|What if the tool gives him information that is simply wrong?|وماذا لو أعطته الأداة معلومات خاطئة ببساطة؟
+Teacher|That could become part of the lesson, checking every claim against a source.|يمكن أن يصبح ذلك جزءاً من الدرس، بالتحقق من كل ادعاء بالرجوع إلى مصدر.
+Parent|I'd support that, since he believes anything written confidently.|سأؤيد ذلك، فهو يصدق أي شيء مكتوب بثقة.
+@Changing Careers at Forty|تغيير المهنة في الأربعين|نقاش|5
+Jamal|I'm thinking of leaving accounting to train as a physiotherapist.|أفكر في ترك المحاسبة للتدرب على العلاج الطبيعي.
+Dina|At forty, with a mortgage and two children?|في الأربعين، ومعك قرض بيت وطفلان؟
+Jamal|I knew you'd start there, and it's a reasonable place to start.|كنت أعرف أنك ستبدأ من هنا، وهي بداية معقولة.
+Dina|I'm not trying to discourage you; I'm asking how you'd pay the bills.|لا أحاول تثبيطك، بل أسأل كيف ستدفع الفواتير.
+Jamal|The course can be taken in the evenings over four years.|يمكن أخذ الدراسة مساءً على مدى أربع سنوات.
+Dina|Four years of work all day and study all evening is exhausting.|أربع سنوات من العمل نهاراً والدراسة مساءً أمر مرهق.
+Jamal|Staying where I am for twenty more years sounds more exhausting.|البقاء حيث أنا عشرين سنة أخرى يبدو لي أكثر إرهاقاً.
+Dina|Are you attracted to the new job, or mainly escaping the old one?|هل تجذبك المهنة الجديدة، أم أنك تهرب من القديمة أساساً؟
+Jamal|I've asked myself that, and honestly it was escape at first.|سألت نفسي ذلك، وبصراحة كان هروباً في البداية.
+Dina|So what changed?|وما الذي تغير؟
+Jamal|I spent my holiday volunteering at a clinic and didn't want to leave.|أمضيت إجازتي متطوعاً في عيادة ولم أرغب في المغادرة.
+Dina|That's better evidence than a daydream.|هذا دليل أقوى من حلم يقظة.
+Jamal|I'll still finish one term before deciding anything permanent.|ومع ذلك سأكمل فصلاً دراسياً واحداً قبل أي قرار نهائي.
+Dina|Do that, and I'll stop calling it a crisis.|افعل ذلك، وسأكف عن تسميتها أزمة.
+@At the Customer Service Desk|في مكتب خدمة الزبائن|محادثة|5
+Customer|I've been charged twice for the same internet subscription.|استُوفي مني اشتراك الإنترنت نفسه مرتين.
+Agent|I'm sorry about that; may I have your account number?|أعتذر عن ذلك، هل تعطيني رقم حسابك؟
+Customer|Here it is, and I've already explained this twice on the phone.|تفضل، وقد شرحت الأمر مرتين على الهاتف.
+Agent|I can see both calls, but neither was passed to the billing team.|أرى المكالمتين، لكن لم تُحوَّل أي منهما إلى قسم الحسابات.
+Customer|So nothing has actually been done for eight days?|إذن لم يُفعل شيء فعلياً منذ ثمانية أيام؟
+Agent|That appears to be the case, and it shouldn't have happened.|يبدو الأمر كذلك، وما كان ينبغي أن يحدث.
+Customer|I'd like the money returned today.|أريد استرجاع المبلغ اليوم.
+Agent|I can submit the refund today, but the bank usually takes three working days.|أستطيع رفع طلب الاسترجاع اليوم، لكن المصرف يستغرق عادة ثلاثة أيام عمل.
+Customer|And if it doesn't arrive, do I start again from the beginning?|وإذا لم يصل، هل أبدأ من جديد؟
+Agent|No, I'll give you a reference number linked to everything we've discussed.|لا، سأعطيك رقماً مرجعياً مرتبطاً بكل ما تحدثنا عنه.
+Customer|What prevents the same charge next month?|وما الذي يمنع تكرار الاستقطاع الشهر القادم؟
+Agent|There was a duplicate subscription on your account, which I'm cancelling now.|كان في حسابك اشتراك مكرر، وأنا ألغيه الآن.
+Customer|Could I have that in writing, please?|هل يمكنني الحصول على ذلك مكتوباً من فضلك؟
+Agent|Certainly, you'll receive a message before you leave this desk.|بالتأكيد، ستصلك رسالة قبل أن تغادر هذا المكتب.
+@Is Competition Good for Children|هل المنافسة مفيدة للأطفال|نقاش|5
+Rasha|The school wants to stop announcing the top ten students.|تريد المدرسة التوقف عن إعلان العشرة الأوائل.
+Tariq|I think that's a mistake, because recognition motivates people.|أظن أن هذا خطأ، فالتقدير يحفز الناس.
+Rasha|It motivates the ten who have a chance of being named.|إنه يحفز العشرة الذين لديهم فرصة أن تُذكر أسماؤهم.
+Tariq|The others can work towards it the following term.|يمكن للآخرين أن يعملوا للوصول إليه في الفصل التالي.
+Rasha|My daughter concluded long ago that it was never going to be her.|ابنتي توصلت منذ زمن إلى أنها لن تكون منهم أبداً.
+Tariq|Hiding results won't make the differences disappear.|إخفاء النتائج لن يزيل الفروق.
+Rasha|Nobody wants to hide them from the student concerned.|لا أحد يريد إخفاءها عن الطالب المعني.
+Tariq|Adult life is competitive, and they need to get used to it.|حياة الكبار تنافسية، وعليهم أن يعتادوها.
+Rasha|Adults usually choose their competitions, while children can't.|الكبار يختارون منافساتهم عادة، أما الأطفال فلا.
+Tariq|What about recognising improvement as well as high marks?|ماذا عن تكريم التحسن إلى جانب الدرجات العالية؟
+Rasha|That I could support, since anyone can improve.|هذا أستطيع تأييده، فأي طالب يمكنه أن يتحسن.
+Tariq|Some will deliberately start badly in order to improve later.|بعضهم سيبدأ بشكل سيئ عمداً ليتحسن لاحقاً.
+Rasha|A few might, but we shouldn't design the whole system around them.|قد يفعل ذلك قليلون، لكن لا ينبغي أن نبني النظام كله على أساسهم.
+Tariq|Then let's suggest both kinds of award and ask the students too.|فلنقترح إذن النوعين من الجوائز ونسأل الطلاب أيضاً.
+@Planning a Science Stall|التخطيط لجناح علمي|محادثة|5
+Mona|We have one table at the science day and far too many ideas.|لدينا طاولة واحدة في يوم العلوم وأفكار أكثر مما ينبغي.
+Bashir|I vote for the model volcano because children love it.|أصوت لنموذج البركان لأن الأطفال يحبونه.
+Huda|Every year there are at least three volcanoes.|كل سنة هناك ثلاثة براكين على الأقل.
+Mona|Could we show how water is cleaned using sand and charcoal?|هل يمكننا أن نعرض كيف يُنقى الماء بالرمل والفحم؟
+Bashir|It's useful, but watching water drip is hardly exciting.|إنه مفيد، لكن مشاهدة الماء يتقاطر ليست مثيرة.
+Huda|It would be if visitors built their own filters and compared them.|ستكون كذلك لو صنع الزوار مرشحاتهم وقارنوا بينها.
+Mona|We'd need to make it clear that the result isn't safe to drink.|علينا أن نوضح أن الماء الناتج غير صالح للشرب.
+Bashir|Absolutely, a large sign and no cups anywhere near the table.|بالتأكيد، لافتة كبيرة ولا أكواب قرب الطاولة.
+Huda|How long would one visitor need?|كم يحتاج الزائر الواحد من الوقت؟
+Mona|About five minutes if we prepare the bottles in advance.|نحو خمس دقائق إذا جهزنا القناني مسبقاً.
+Bashir|Then one of us explains, one helps, and one cleans up.|إذن واحد منا يشرح، وآخر يساعد، وثالث ينظف.
+Huda|I'd rather not clean for four hours.|أفضل ألا أنظف أربع ساعات متواصلة.
+Mona|We'll change roles every hour, which also keeps the explanations fresh.|سنتبادل الأدوار كل ساعة، وهذا يبقي الشرح حيوياً أيضاً.
+Bashir|Fine, I'll give up my volcano and collect the bottles.|حسناً، سأتخلى عن بركاني وأجمع القناني.
+@Paper Books or Screens|الكتب الورقية أم الشاشات|نقاش|5
+Kamal|I've given away most of my printed books and I don't miss them.|تبرعت بمعظم كتبي المطبوعة ولا أفتقدها.
+Suha|I can't imagine reading anything serious on a phone.|لا أتخيل قراءة أي شيء جاد على الهاتف.
+Kamal|A phone, perhaps not, but a proper reading device is comfortable.|على الهاتف ربما لا، لكن جهاز القراءة المخصص مريح.
+Suha|I remember where things were on a printed page, which helps me study.|أتذكر موضع الأشياء في الصفحة المطبوعة، وهذا يساعدني في الدراسة.
+Kamal|I can search a whole library for one sentence in seconds.|أستطيع البحث عن جملة في مكتبة كاملة خلال ثوانٍ.
+Suha|Searching is excellent for finding, but weaker for wandering.|البحث ممتاز للعثور على الأشياء، لكنه أضعف للتجول بينها.
+Kamal|What do you mean by wandering?|ماذا تقصدين بالتجول؟
+Suha|Looking for one book on a shelf and discovering the one beside it.|أن تبحث عن كتاب على الرف فتكتشف الكتاب الذي بجانبه.
+Kamal|Fair, although my shelves only held books I had already chosen.|صحيح، وإن كانت رفوفي لا تضم إلا كتباً اخترتها من قبل.
+Suha|Libraries and friends' houses aren't like that.|المكتبات العامة وبيوت الأصدقاء ليست كذلك.
+Kamal|For my father, being able to enlarge the letters matters more than any of this.|بالنسبة إلى أبي، إمكانية تكبير الحروف أهم من هذا كله.
+Suha|I can't argue with that; it gave him reading back.|لا أستطيع الجدال في هذا، فقد أعاد إليه القراءة.
+Kamal|So the better format depends on the reader and the purpose.|إذن الصيغة الأفضل تعتمد على القارئ وغرضه.
+Suha|Agreed, but I'm keeping my dictionaries.|موافقة، لكنني سأحتفظ بقواميسي.
+@Sharing Care for an Elderly Parent|تقاسم رعاية والد مسن|نقاش|5
+Nour|Dad can't manage the stairs any more, and we need to talk about it.|لم يعد أبي يقوى على السلم، وعلينا أن نتحدث في الأمر.
+Sami|You live nearest, so I assumed you'd keep looking in on him.|أنت الأقرب إليه، فافترضت أنك ستستمرين في تفقده.
+Nour|Looking in has turned into three hours every day.|تحول التفقد إلى ثلاث ساعات يومياً.
+Sami|I didn't know it had become that much.|لم أكن أعرف أنه صار بهذا القدر.
+Nour|You didn't ask, and I didn't want to complain.|لم تسأل، ولم أرغب في الشكوى.
+Sami|I send money every month; doesn't that count?|أنا أرسل مالاً كل شهر، ألا يُحسب ذلك؟
+Nour|It counts, but money can't take him to the doctor.|يُحسب، لكن المال لا يأخذه إلى الطبيب.
+Sami|I can't leave work in the middle of the week.|لا أستطيع ترك العمل في منتصف الأسبوع.
+Nour|Then take the weekends, so I have two days to myself.|فخذ إذن نهاية الأسبوع، ليكون لي يومان لنفسي.
+Sami|Two every week is difficult; could I do three weekends a month?|كل أسبوع صعب، هل أتولى ثلاثة أسابيع في الشهر؟
+Nour|Yes, if the fourth is covered by a paid helper.|نعم، إذا غطى الأسبوع الرابع مساعد مدفوع الأجر.
+Sami|I'll pay for that, and we should ask Dad what he wants.|سأدفع أجره، وينبغي أن نسأل أبي عما يريد.
+Nour|He'll say he needs nobody.|سيقول إنه لا يحتاج إلى أحد.
+Sami|He may, but it's his life we're arranging, so let's ask him together.|قد يقول ذلك، لكنها حياته التي نرتبها، فلنسأله معاً.
+@A Job Interview (2) (2)|مقابلة عمل|محادثة|5
+Manager|Your application says you left your last position after eight months.|يقول طلبك إنك تركت وظيفتك السابقة بعد ثمانية أشهر.
+Applicant|Yes, the project I was hired for was cancelled and the team was reduced.|نعم، أُلغي المشروع الذي وُظفت من أجله وقُلص الفريق.
+Manager|What did you manage to achieve in that time?|ماذا استطعت أن تنجز خلال تلك المدة؟
+Applicant|I rebuilt the stock records, which cut counting errors considerably.|أعدت بناء سجلات المخزن، فقلّت أخطاء الجرد كثيراً.
+Manager|Did you do that alone?|هل فعلت ذلك وحدك؟
+Applicant|No, I designed it, and two warehouse workers told me what was wrong with it.|لا، أنا صممته، وأخبرني عاملان في المخزن بما فيه من عيوب.
+Manager|Tell me about a mistake you made there.|حدثني عن خطأ ارتكبته هناك.
+Applicant|I changed a form without consulting the night shift, and they stopped using it.|غيرت استمارة دون استشارة المناوبة الليلية، فتوقفوا عن استعمالها.
+Manager|How did you fix that?|وكيف أصلحت ذلك؟
+Applicant|I stayed for two nights, watched how they worked, and redesigned it with them.|بقيت ليلتين أراقب طريقة عملهم وأعدت تصميمها معهم.
+Manager|This job involves pressure; how do you cope with it?|هذه الوظيفة فيها ضغط، كيف تتعامل معه؟
+Applicant|I list what is truly urgent and say early when something cannot be done.|أحصر ما هو عاجل فعلاً وأبلغ مبكراً حين يتعذر إنجاز شيء.
+Manager|Do you have any questions for me?|هل لديك أسئلة لي؟
+Applicant|Yes, what would you expect me to have improved after six months?|نعم، ما الذي تتوقع أن أكون قد حسنته بعد ستة أشهر؟
+@Saving Water at Home|ترشيد الماء في البيت|نقاش|5
+Mother|Our water tank was empty again by noon.|فرغ خزان مائنا مرة أخرى قبل الظهر.
+Son|The supply has been weak all week, so it isn't our fault.|التجهيز ضعيف طوال الأسبوع، فالذنب ليس ذنبنا.
+Mother|The supply isn't, but what we do with it is.|التجهيز ليس ذنبنا، لكن تصرفنا بالماء مسؤوليتنا.
+Daughter|He washes the car with the hose running the whole time.|هو يغسل السيارة والخرطوم مفتوح طوال الوقت.
+Son|Once a week, while you take showers that last half an hour.|مرة في الأسبوع، وأنت تستحمين نصف ساعة.
+Mother|I didn't start this to find out who is guiltiest.|لم أفتح الموضوع لمعرفة من المذنب الأكبر.
+Daughter|Then what about the leaking tap we've ignored since spring?|فماذا عن الحنفية التي تسرب ونتجاهلها منذ الربيع؟
+Son|A few drops can't make much difference.|بضع قطرات لا تصنع فرقاً كبيراً.
+Mother|Put a bowl under it for an hour and tell me that again.|ضع وعاءً تحتها ساعة ثم أعد عليّ هذا الكلام.
+Son|All right, I'll repair it if someone buys the part.|حسناً، سأصلحها إذا اشترى أحد القطعة.
+Daughter|I'll buy it, and I can limit my showers to ten minutes.|أنا أشتريها، ويمكنني قصر استحمامي على عشر دقائق.
+Son|And I'll use a bucket for the car, although it takes longer.|وأنا أستعمل الدلو للسيارة، وإن استغرق وقتاً أطول.
+Mother|I'll run the washing machine only when it's full.|وأنا لن أشغل الغسالة إلا وهي ممتلئة.
+Daughter|Let's mark the tank level every evening and see who was right.|لنؤشر منسوب الخزان كل مساء ونرَ من كان محقاً.
+@Who Should Own a Good Idea|لمن تُنسب الفكرة الجيدة|نقاش|5
+Reem|Did you notice that the manager presented my idea as his own?|هل لاحظت أن المدير عرض فكرتي على أنها فكرته؟
+Waleed|He said the team had developed it, which isn't quite the same.|قال إن الفريق طورها، وهذا ليس الشيء نفسه تماماً.
+Reem|The team heard about it from me last Tuesday.|الفريق سمع بها مني يوم الثلاثاء الماضي.
+Waleed|You did suggest it, but Ahmed worked out how to make it affordable.|أنت من اقترحها فعلاً، لكن أحمد هو من وجد طريقة لجعلها بكلفة مقبولة.
+Reem|Then both our names should have been mentioned.|إذن كان ينبغي ذكر اسمينا معاً.
+Waleed|I agree, though I doubt he left them out deliberately.|أتفق معك، وإن كنت أشك في أنه أغفلهما عمداً.
+Reem|Whether it was deliberate or not, the directors now think it was his.|متعمداً كان أو لا، المدراء يظنون الآن أنها فكرته.
+Waleed|Sending an angry message to everyone would hurt you more than him.|إرسال رسالة غاضبة إلى الجميع سيضرك أكثر مما يضره.
+Reem|I wasn't going to, but staying silent teaches him it's acceptable.|لم أكن سأفعل، لكن السكوت يعلمه أن الأمر مقبول.
+Waleed|Speak to him privately and ask him to correct it in the next report.|كلميه على انفراد واطلبي منه تصحيح ذلك في التقرير القادم.
+Reem|And if he says credit doesn't matter as long as the work gets done?|وإذا قال إن نسبة الفضل لا تهم ما دام العمل يُنجز؟
+Waleed|Ask whether he'd be happy for the directors to forget his contributions.|اسأليه إن كان سيرضى بأن ينسى المدراء إسهاماته.
+Reem|That's direct without being rude.|هذا مباشر دون وقاحة.
+Waleed|If it helps, I'll confirm that I first heard it from you.|وإن كان ذلك يفيد، فسأؤكد أنني سمعتها منك أولاً.
+@Space Research or Local Needs|أبحاث الفضاء أم الحاجات المحلية|نقاش|5
+Layla|I find it hard to justify spending money on space when towns lack clean water.|يصعب عليّ تبرير إنفاق المال على الفضاء وهناك بلدات ينقصها الماء النظيف.
+Mazin|Satellites help find underground water and track droughts.|الأقمار الصناعية تساعد في العثور على المياه الجوفية وتتبع الجفاف.
+Layla|Those satellites are practical, but what about missions to distant planets?|تلك الأقمار عملية، لكن ماذا عن الرحلات إلى الكواكب البعيدة؟
+Mazin|Nobody knows in advance which discovery will turn out to be useful.|لا أحد يعرف مسبقاً أي اكتشاف سيتبين أنه مفيد.
+Layla|That argument could justify almost any expense.|بهذه الحجة يمكن تبرير أي إنفاق تقريباً.
+Mazin|It could, so there must be limits and honest reviews.|ممكن، لذلك لا بد من حدود ومراجعات نزيهة.
+Layla|A thirsty family can't wait thirty years for an indirect benefit.|العائلة العطشى لا تستطيع انتظار فائدة غير مباشرة ثلاثين سنة.
+Mazin|They shouldn't have to, and water projects need their own funding now.|ولا ينبغي لها ذلك، ومشاريع المياه تحتاج إلى تمويلها الآن.
+Layla|But every budget is limited, so one choice affects the other.|لكن كل ميزانية محدودة، فالخيار الواحد يؤثر في الآخر.
+Mazin|True, although cutting research also means losing trained engineers.|صحيح، وإن كان تقليص البحث يعني أيضاً خسارة مهندسين مدربين.
+Layla|Couldn't those engineers work on water instead?|ألا يمكن لهؤلاء المهندسين العمل على الماء بدلاً من ذلك؟
+Mazin|Many could, but some were drawn to science precisely by space.|كثيرون يستطيعون، لكن بعضهم انجذب إلى العلم بسبب الفضاء تحديداً.
+Layla|I'd accept a modest share for exploration once basic needs have priority.|أقبل بحصة متواضعة للاستكشاف بعد منح الحاجات الأساسية الأولوية.
+Mazin|Then we disagree about the size of the share, not about its existence.|إذن خلافنا على حجم الحصة لا على وجودها.
+@Do Exams Measure Real Ability|هل تقيس الامتحانات القدرة الحقيقية|نقاش|5
+Samira|My cousin understands machines better than anyone, yet he keeps failing written exams.|ابن عمي يفهم الآلات أكثر من أي أحد، ومع ذلك يرسب في الامتحانات التحريرية باستمرار.
+Fadi|Perhaps he hasn't learned how to prepare for them.|لعله لم يتعلم كيف يستعد لها.
+Samira|Why should preparing for exams matter if the goal is repairing engines?|ولماذا يهم الاستعداد للامتحان إذا كان الهدف تصليح المحركات؟
+Fadi|Because a certificate must mean the same thing for everyone who holds it.|لأن الشهادة يجب أن تعني الشيء نفسه لكل من يحملها.
+Samira|A practical test could be just as strict.|يمكن أن يكون الاختبار العملي صارماً بالقدر نفسه.
+Fadi|Could it, when one examiner is generous and another is harsh?|أحقاً، حين يكون ممتحن متساهلاً وآخر متشدداً؟
+Samira|Written answers are also marked by people.|الأجوبة التحريرية يصححها بشر أيضاً.
+Fadi|True, but a paper can be checked again, unlike a performance nobody recorded.|صحيح، لكن الورقة يمكن إعادة تدقيقها، بخلاف أداء لم يسجله أحد.
+Samira|Then use two examiners and a clear checklist.|إذن نستعين بممتحنين اثنين وقائمة تدقيق واضحة.
+Fadi|That costs more time and money than a single hall full of papers.|هذا يكلف وقتاً ومالاً أكثر من قاعة واحدة مليئة بالأوراق.
+Samira|Failing capable people has a cost too, though it's harder to count.|ورسوب الأكفاء له كلفة أيضاً، وإن كان حسابها أصعب.
+Fadi|I'll grant that, especially in trades where the hands matter most.|أسلم بذلك، ولا سيما في المهن التي تكون فيها مهارة اليد هي الأهم.
+Samira|So would you accept a mixture of both?|فهل تقبل بمزيج من الاثنين؟
+Fadi|Yes, provided the written part tests safety and not memorised phrases.|نعم، بشرط أن يختبر الجزء التحريري السلامة لا العبارات المحفوظة.
